@@ -45,11 +45,11 @@
 
   <title>چینی‌نگار · Mandarin World</title>
   <meta name="claude:search" content="A Persian right-to-left mobile app for learning Mandarin Chinese: flashcards with spaced repetition, stroke-order writing practice, quizzes, pronunciation drills, sentences and a short story. Ink-and-gold design with a painted landscape, plus day, forest and picture themes. Similar to a vocabulary trainer or HSK study app.">
-  <style>html,body{margin:0;background:#FBF7EF}#boot{position:fixed;inset:0;display:grid;place-items:center;background:#FBF7EF}#boot i{width:26px;height:26px;border:2.5px solid #0E8A8633;border-top-color:#0E8A86;border-radius:50%;animation:r .8s linear infinite}@keyframes r{to{transform:rotate(1turn)}}</style>
+  <style>html,body{margin:0;background:#FBF7EF}#boot{position:fixed;z-index:9;inset:0;display:grid;place-items:center;background:#FBF7EF}#boot i{width:26px;height:26px;border:2.5px solid #0E8A8633;border-top-color:#0E8A86;border-radius:50%;animation:r .8s linear infinite}@keyframes r{to{transform:rotate(1turn)}}</style>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
-  <div id="boot" role="progressbar" aria-label="در حال بارگذاری"><i></i></div>
+  <div id="boot" role="progressbar" aria-label="در حال بارگذاری"><div style="display:grid;justify-items:center;gap:14px"><i></i><small id="bootmsg" style="font:14px sans-serif;color:#6b6152;direction:rtl"></small></div></div>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
@@ -59,6 +59,31 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script>addEventListener("flutter-first-frame",()=>document.getElementById("boot")?.remove())</script>
+<script>
+(function(){
+  var msg=document.getElementById("bootmsg");
+  if(msg&&!(navigator.serviceWorker&&navigator.serviceWorker.controller)) msg.textContent="بار اول کمی طول می‌کشد؛ دفعه‌های بعد سریع‌تر باز می‌شود.";
+  if(!("serviceWorker" in navigator)) return;
+  var t0=Date.now(), had=!!navigator.serviceWorker.controller, done=false;
+  navigator.serviceWorker.addEventListener("controllerchange",function(){ if(had&&!done){done=true;location.reload();} });
+  function toast(w){
+    var d=document.createElement("div");
+    d.dir="rtl";
+    d.style.cssText="position:fixed;z-index:10;left:12px;right:12px;top:12px;margin:auto;max-width:420px;background:#1f2a2a;color:#fff;border-radius:12px;padding:10px 14px;font:14px sans-serif;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 4px 16px #0004";
+    d.innerHTML='<span>نسخه‌ی تازه آماده است.</span><button style="background:#0E8A86;color:#fff;border:0;border-radius:8px;padding:8px 12px;font:inherit">به‌روزرسانی</button>';
+    d.querySelector("button").onclick=function(){w.postMessage("skip");};
+    document.body.appendChild(d);
+  }
+  function ready(w){ if(Date.now()-t0<5000) w.postMessage("skip"); else toast(w); }
+  navigator.serviceWorker.register("sw.js").then(function(reg){
+    if(reg.waiting&&had) ready(reg.waiting);
+    reg.addEventListener("updatefound",function(){
+      var w=reg.installing; if(!w) return;
+      w.addEventListener("statechange",function(){ if(w.state==="installed"&&had) ready(w); });
+    });
+  }).catch(function(){});
+})();
+</script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
