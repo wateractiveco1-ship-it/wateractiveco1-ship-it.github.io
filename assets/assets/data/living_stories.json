@@ -1,0 +1,4953 @@
+{
+ "_about": "Living picture stories. Every story here is an original, simplified retelling of a traditional folk tale, written for ChiniNegar (not the text of any printed edition); scene pictures are supplied by the app owner; a scene whose picture is not in the app yet shows its Chinese text instead. Mandarin audio files are listed per sentence (tool/build_zh_audio.py, Kokoro voice zm_yunjian, Apache-2.0); the Persian of each scene has a file made by tool/build_story_fa_audio.py (Piper voice ganji_adabi, CC0) (words are read by the device voice: the voice model gives wrong tones on isolated words, see docs/VOICE_ENGINES.md); when a file is missing the device's Mandarin voice reads the text.",
+ "stories": [
+  {
+   "id": "three_monks",
+   "zh": "三个和尚",
+   "py": "Sān ge héshang",
+   "fa": "سه راهب",
+   "en": "The Three Monks",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "团结就是力量。",
+    "py": "Tuánjié jiù shì lìliàng.",
+    "fa": "اتحاد، قدرت است."
+   },
+   "cover": "assets/stories/three_monks/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/three_monks/scene_01.webp",
+     "sentences": [
+      {
+       "zh": "从前，有一个小和尚住在山上的寺庙里。",
+       "py": "Cóngqián, yǒu yí ge xiǎo héshang zhù zài shān shàng de sìmiào lǐ.",
+       "fa": "روزی روزگاری، راهب کوچکی در معبدی روی کوه زندگی می‌کرد.",
+       "audio": "assets/stories/three_monks/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "从前",
+       "py": "cóngqián",
+       "fa": "روزی روزگاری؛ در گذشته"
+      },
+      {
+       "zh": "和尚",
+       "py": "héshang",
+       "fa": "راهب"
+      },
+      {
+       "zh": "山",
+       "py": "shān",
+       "fa": "کوه"
+      },
+      {
+       "zh": "寺庙",
+       "py": "sìmiào",
+       "fa": "معبد"
+      },
+      {
+       "zh": "住",
+       "py": "zhù",
+       "fa": "زندگی کردن؛ ساکن بودن"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa01.mp3"
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/three_monks/scene_02.webp",
+     "sentences": [
+      {
+       "zh": "每天，他都下山去河边挑水。",
+       "py": "Měitiān, tā dōu xià shān qù hébiān tiāo shuǐ.",
+       "fa": "او هر روز از کوه پایین می‌رفت و از کنار رودخانه آب می‌آورد.",
+       "audio": "assets/stories/three_monks/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "每天",
+       "py": "měitiān",
+       "fa": "هر روز"
+      },
+      {
+       "zh": "下山",
+       "py": "xià shān",
+       "fa": "از کوه پایین رفتن"
+      },
+      {
+       "zh": "河边",
+       "py": "hébiān",
+       "fa": "کنار رودخانه"
+      },
+      {
+       "zh": "挑水",
+       "py": "tiāo shuǐ",
+       "fa": "آب آوردن با چوب‌دوش"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa02.mp3"
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/three_monks/scene_03.webp",
+     "sentences": [
+      {
+       "zh": "有一天，另一个和尚来到寺庙。",
+       "py": "Yǒu yì tiān, lìng yí ge héshang lái dào sìmiào.",
+       "fa": "یک روز، راهب دیگری به معبد آمد.",
+       "audio": "assets/stories/three_monks/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "有一天",
+       "py": "yǒu yì tiān",
+       "fa": "یک روز"
+      },
+      {
+       "zh": "另",
+       "py": "lìng",
+       "fa": "دیگر"
+      },
+      {
+       "zh": "来到",
+       "py": "lái dào",
+       "fa": "رسیدن به؛ آمدن به"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa03.mp3"
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/three_monks/scene_04.webp",
+     "sentences": [
+      {
+       "zh": "从那以后，他们一起去挑水，一起做饭。",
+       "py": "Cóng nà yǐhòu, tāmen yìqǐ qù tiāo shuǐ, yìqǐ zuò fàn.",
+       "fa": "از آن روز به بعد، آن‌ها با هم آب می‌آوردند و با هم غذا می‌پختند.",
+       "audio": "assets/stories/three_monks/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "从那以后",
+       "py": "cóng nà yǐhòu",
+       "fa": "از آن به بعد"
+      },
+      {
+       "zh": "一起",
+       "py": "yìqǐ",
+       "fa": "با هم"
+      },
+      {
+       "zh": "做饭",
+       "py": "zuò fàn",
+       "fa": "غذا پختن"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa04.mp3"
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/three_monks/scene_05.webp",
+     "sentences": [
+      {
+       "zh": "不久，第三个和尚也来了。",
+       "py": "Bù jiǔ, dì sān ge héshang yě lái le.",
+       "fa": "مدتی بعد، راهب سومی هم آمد.",
+       "audio": "assets/stories/three_monks/audio/s05_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "不久",
+       "py": "bù jiǔ",
+       "fa": "مدتی بعد؛ چندی نگذشت"
+      },
+      {
+       "zh": "第三",
+       "py": "dì sān",
+       "fa": "سوم"
+      },
+      {
+       "zh": "也",
+       "py": "yě",
+       "fa": "هم؛ نیز"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa05.mp3"
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/three_monks/scene_06.webp",
+     "sentences": [
+      {
+       "zh": "三个人都想休息，谁也不想去挑水。",
+       "py": "Sān ge rén dōu xiǎng xiūxi, shéi yě bù xiǎng qù tiāo shuǐ.",
+       "fa": "هر سه نفر می‌خواستند استراحت کنند و هیچ‌کس نمی‌خواست برای آوردن آب برود.",
+       "audio": "assets/stories/three_monks/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "想",
+       "py": "xiǎng",
+       "fa": "خواستن"
+      },
+      {
+       "zh": "休息",
+       "py": "xiūxi",
+       "fa": "استراحت کردن"
+      },
+      {
+       "zh": "谁也不",
+       "py": "shéi yě bù",
+       "fa": "هیچ‌کس … نه"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa06.mp3"
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/three_monks/scene_07.webp",
+     "sentences": [
+      {
+       "zh": "水缸里的水越来越少，大家都很着急。",
+       "py": "Shuǐgāng lǐ de shuǐ yuèláiyuè shǎo, dàjiā dōu hěn zháojí.",
+       "fa": "آب داخل خمره کمتر و کمتر می‌شد و همه بسیار نگران بودند.",
+       "audio": "assets/stories/three_monks/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "水缸",
+       "py": "shuǐgāng",
+       "fa": "خمره‌ی آب"
+      },
+      {
+       "zh": "越来越",
+       "py": "yuèláiyuè",
+       "fa": "هر چه بیشتر؛ روزبه‌روز"
+      },
+      {
+       "zh": "少",
+       "py": "shǎo",
+       "fa": "کم"
+      },
+      {
+       "zh": "大家",
+       "py": "dàjiā",
+       "fa": "همه"
+      },
+      {
+       "zh": "着急",
+       "py": "zháojí",
+       "fa": "نگران؛ دلواپس"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa07.mp3"
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/three_monks/scene_08.webp",
+     "sentences": [
+      {
+       "zh": "一天晚上，寺庙突然着火了！",
+       "py": "Yì tiān wǎnshang, sìmiào tūrán zháo huǒ le!",
+       "fa": "یک شب، ناگهان معبد آتش گرفت!",
+       "audio": "assets/stories/three_monks/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "晚上",
+       "py": "wǎnshang",
+       "fa": "شب؛ شامگاه"
+      },
+      {
+       "zh": "突然",
+       "py": "tūrán",
+       "fa": "ناگهان"
+      },
+      {
+       "zh": "着火",
+       "py": "zháo huǒ",
+       "fa": "آتش گرفتن"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa08.mp3"
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/three_monks/scene_09.webp",
+     "sentences": [
+      {
+       "zh": "三个和尚一起去河边打水，大家互相帮助，终于把火扑灭了。",
+       "py": "Sān ge héshang yìqǐ qù hébiān dǎ shuǐ, dàjiā hùxiāng bāngzhù, zhōngyú bǎ huǒ pūmiè le.",
+       "fa": "سه راهب با هم به کنار رودخانه رفتند تا آب بیاورند. همه به یکدیگر کمک کردند و سرانجام آتش را خاموش کردند.",
+       "audio": "assets/stories/three_monks/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "打水",
+       "py": "dǎ shuǐ",
+       "fa": "آب برداشتن؛ آب آوردن"
+      },
+      {
+       "zh": "互相",
+       "py": "hùxiāng",
+       "fa": "یکدیگر؛ متقابلاً"
+      },
+      {
+       "zh": "帮助",
+       "py": "bāngzhù",
+       "fa": "کمک کردن"
+      },
+      {
+       "zh": "终于",
+       "py": "zhōngyú",
+       "fa": "سرانجام"
+      },
+      {
+       "zh": "扑灭",
+       "py": "pūmiè",
+       "fa": "خاموش کردن (آتش)"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa09.mp3"
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/three_monks/scene_10.webp",
+     "sentences": [
+      {
+       "zh": "从那以后，三个和尚学会了一起做事。",
+       "py": "Cóng nà yǐhòu, sān ge héshang xuéhuì le yìqǐ zuò shì.",
+       "fa": "از آن روز به بعد، سه راهب یاد گرفتند که با هم کار کنند.",
+       "audio": "assets/stories/three_monks/audio/s10_1.mp3"
+      },
+      {
+       "zh": "他们明白了：团结就是力量。",
+       "py": "Tāmen míngbai le: tuánjié jiù shì lìliàng.",
+       "fa": "آن‌ها فهمیدند که اتحاد، قدرت است.",
+       "audio": "assets/stories/three_monks/audio/s10_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "学会",
+       "py": "xuéhuì",
+       "fa": "یاد گرفتن"
+      },
+      {
+       "zh": "做事",
+       "py": "zuò shì",
+       "fa": "کار کردن"
+      },
+      {
+       "zh": "明白",
+       "py": "míngbai",
+       "fa": "فهمیدن"
+      },
+      {
+       "zh": "团结",
+       "py": "tuánjié",
+       "fa": "اتحاد؛ متحد بودن"
+      },
+      {
+       "zh": "力量",
+       "py": "lìliàng",
+       "fa": "قدرت؛ نیرو"
+      }
+     ],
+     "fa_audio": "assets/stories/three_monks/audio/fa10.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "zh": "小和尚住在哪里？",
+     "py": "Xiǎo héshang zhù zài nǎlǐ?",
+     "fa": "راهب کوچک کجا زندگی می‌کرد؟",
+     "options": [
+      {
+       "zh": "山上的寺庙里",
+       "py": "shān shàng de sìmiào lǐ",
+       "fa": "در معبدی روی کوه"
+      },
+      {
+       "zh": "河边",
+       "py": "hébiān",
+       "fa": "کنار رودخانه"
+      },
+      {
+       "zh": "山下",
+       "py": "shān xià",
+       "fa": "پایین کوه"
+      }
+     ]
+    },
+    {
+     "zh": "小和尚每天做什么？",
+     "py": "Xiǎo héshang měitiān zuò shénme?",
+     "fa": "راهب کوچک هر روز چه می‌کرد؟",
+     "options": [
+      {
+       "zh": "挑水",
+       "py": "tiāo shuǐ",
+       "fa": "آب می‌آورد"
+      },
+      {
+       "zh": "做饭",
+       "py": "zuò fàn",
+       "fa": "غذا می‌پخت"
+      },
+      {
+       "zh": "休息",
+       "py": "xiūxi",
+       "fa": "استراحت می‌کرد"
+      }
+     ]
+    },
+    {
+     "zh": "三个和尚都想做什么？",
+     "py": "Sān ge héshang dōu xiǎng zuò shénme?",
+     "fa": "هر سه راهب می‌خواستند چه کنند؟",
+     "options": [
+      {
+       "zh": "休息",
+       "py": "xiūxi",
+       "fa": "استراحت کنند"
+      },
+      {
+       "zh": "挑水",
+       "py": "tiāo shuǐ",
+       "fa": "آب بیاورند"
+      },
+      {
+       "zh": "做饭",
+       "py": "zuò fàn",
+       "fa": "غذا بپزند"
+      }
+     ]
+    },
+    {
+     "zh": "一天晚上，寺庙怎么了？",
+     "py": "Yì tiān wǎnshang, sìmiào zěnme le?",
+     "fa": "یک شب، چه اتفاقی برای معبد افتاد؟",
+     "options": [
+      {
+       "zh": "着火了",
+       "py": "zháo huǒ le",
+       "fa": "آتش گرفت"
+      },
+      {
+       "zh": "下雨了",
+       "py": "xià yǔ le",
+       "fa": "باران آمد"
+      },
+      {
+       "zh": "来了很多人",
+       "py": "lái le hěn duō rén",
+       "fa": "آدم‌های زیادی آمدند"
+      }
+     ]
+    },
+    {
+     "zh": "最后，三个和尚明白了什么？",
+     "py": "Zuìhòu, sān ge héshang míngbai le shénme?",
+     "fa": "در آخر، سه راهب چه چیزی را فهمیدند؟",
+     "options": [
+      {
+       "zh": "团结就是力量",
+       "py": "tuánjié jiù shì lìliàng",
+       "fa": "اتحاد، قدرت است"
+      },
+      {
+       "zh": "一个人更好",
+       "py": "yí ge rén gèng hǎo",
+       "fa": "تنهایی بهتر است"
+      },
+      {
+       "zh": "挑水很累",
+       "py": "tiāo shuǐ hěn lèi",
+       "fa": "آب آوردن خسته‌کننده است"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shou_zhu_dai_tu",
+   "zh": "守株待兔",
+   "py": "Shǒu zhū dài tù",
+   "fa": "کشاورز و خرگوش",
+   "en": "The farmer and the rabbit",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "不努力，什么也得不到。",
+    "py": "Bù nǔlì, shénme yě dé bu dào.",
+    "fa": "بدون تلاش، هیچ چیز به دست نمی‌آید."
+   },
+   "cover": "assets/stories/shou_zhu_dai_tu/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_01.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "从前，有一个农民，每天都在田里干活。",
+       "py": "Cóngqián, yǒu yí ge nóngmín, měitiān dōu zài tián lǐ gàn huó.",
+       "fa": "روزی روزگاری، کشاورزی بود که هر روز در مزرعه کار می‌کرد.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "农民",
+       "py": "nóngmín",
+       "fa": "کشاورز"
+      },
+      {
+       "zh": "田",
+       "py": "tián",
+       "fa": "مزرعه"
+      },
+      {
+       "zh": "干活",
+       "py": "gàn huó",
+       "fa": "کار کردن"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_02.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "田边有一棵大树，树下有一个树桩。",
+       "py": "Tián biān yǒu yì kē dà shù, shù xià yǒu yí ge shùzhuāng.",
+       "fa": "کنار مزرعه درخت بزرگی بود و زیر درخت، یک کُنده‌ی درخت.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "树",
+       "py": "shù",
+       "fa": "درخت"
+      },
+      {
+       "zh": "树桩",
+       "py": "shùzhuāng",
+       "fa": "کُنده‌ی درخت"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_03.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "有一天，一只兔子跑得很快，撞在树桩上。",
+       "py": "Yǒu yì tiān, yì zhī tùzi pǎo de hěn kuài, zhuàng zài shùzhuāng shang.",
+       "fa": "یک روز، خرگوشی خیلی تند می‌دوید و به کُنده خورد.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      },
+      {
+       "zh": "跑",
+       "py": "pǎo",
+       "fa": "دویدن"
+      },
+      {
+       "zh": "快",
+       "py": "kuài",
+       "fa": "تند"
+      },
+      {
+       "zh": "撞",
+       "py": "zhuàng",
+       "fa": "برخورد کردن"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_04.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "兔子倒在地上，再也起不来了。",
+       "py": "Tùzi dǎo zài dì shang, zài yě qǐ bu lái le.",
+       "fa": "خرگوش روی زمین افتاد و دیگر نتوانست بلند شود.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "倒",
+       "py": "dǎo",
+       "fa": "افتادن"
+      },
+      {
+       "zh": "地上",
+       "py": "dì shang",
+       "fa": "روی زمین"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_05.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "农民高兴地说：“太好了！我不用干活，也有兔子吃！”",
+       "py": "Nóngmín gāoxìng de shuō: “Tài hǎo le! Wǒ bú yòng gàn huó, yě yǒu tùzi chī!”",
+       "fa": "کشاورز با خوشحالی گفت: «چه عالی! بدون کار کردن هم خرگوش برای خوردن دارم!»",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "高兴",
+       "py": "gāoxìng",
+       "fa": "خوشحال"
+      },
+      {
+       "zh": "不用",
+       "py": "bú yòng",
+       "fa": "لازم نبودن"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_06.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "从那天起，他不去田里干活了，每天坐在树桩旁边等兔子。",
+       "py": "Cóng nà tiān qǐ, tā bú qù tián lǐ gàn huó le, měitiān zuò zài shùzhuāng pángbiān děng tùzi.",
+       "fa": "از آن روز، دیگر به مزرعه نرفت و هر روز کنار کُنده می‌نشست و منتظر خرگوش می‌ماند.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "坐",
+       "py": "zuò",
+       "fa": "نشستن"
+      },
+      {
+       "zh": "旁边",
+       "py": "pángbiān",
+       "fa": "کنار"
+      },
+      {
+       "zh": "等",
+       "py": "děng",
+       "fa": "منتظر ماندن"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_07.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "一天过去了，没有兔子。",
+       "py": "Yì tiān guòqu le, méiyǒu tùzi.",
+       "fa": "یک روز گذشت؛ خرگوشی نیامد.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s07_1.mp3"
+      },
+      {
+       "zh": "一个月过去了，还是没有兔子。",
+       "py": "Yí ge yuè guòqu le, háishi méiyǒu tùzi.",
+       "fa": "یک ماه گذشت؛ باز هم خرگوشی نیامد.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s07_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "过去",
+       "py": "guòqu",
+       "fa": "گذشتن"
+      },
+      {
+       "zh": "还是",
+       "py": "háishi",
+       "fa": "باز هم"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_08.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "他的田里长满了草，什么也没有了。",
+       "py": "Tā de tián lǐ zhǎng mǎn le cǎo, shénme yě méiyǒu le.",
+       "fa": "مزرعه‌اش پر از علف هرز شد و هیچ محصولی نماند.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "草",
+       "py": "cǎo",
+       "fa": "علف"
+      },
+      {
+       "zh": "什么也没有",
+       "py": "shénme yě méiyǒu",
+       "fa": "هیچ چیز نیست"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/shou_zhu_dai_tu/scene_09.webp",
+     "fa_audio": "assets/stories/shou_zhu_dai_tu/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "别人都笑他。",
+       "py": "Biérén dōu xiào tā.",
+       "fa": "همه به او خندیدند.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s09_1.mp3"
+      },
+      {
+       "zh": "他明白了：不努力，什么也得不到。",
+       "py": "Tā míngbai le: bù nǔlì, shénme yě dé bu dào.",
+       "fa": "او فهمید: بدون تلاش، هیچ چیز به دست نمی‌آید.",
+       "audio": "assets/stories/shou_zhu_dai_tu/audio/s09_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "别人",
+       "py": "biérén",
+       "fa": "دیگران"
+      },
+      {
+       "zh": "笑",
+       "py": "xiào",
+       "fa": "خندیدن"
+      },
+      {
+       "zh": "努力",
+       "py": "nǔlì",
+       "fa": "تلاش کردن"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "兔子撞在什么上？",
+     "py": "Tùzi zhuàng zài shénme shang?",
+     "fa": "خرگوش به چه چیزی خورد؟",
+     "options": [
+      {
+       "zh": "树桩",
+       "py": "shùzhuāng",
+       "fa": "کُنده‌ی درخت"
+      },
+      {
+       "zh": "房子",
+       "py": "fángzi",
+       "fa": "خانه"
+      },
+      {
+       "zh": "农民",
+       "py": "nóngmín",
+       "fa": "کشاورز"
+      }
+     ]
+    },
+    {
+     "zh": "农民后来每天做什么？",
+     "py": "Nóngmín hòulái měitiān zuò shénme?",
+     "fa": "کشاورز بعد از آن هر روز چه می‌کرد؟",
+     "options": [
+      {
+       "zh": "等兔子",
+       "py": "děng tùzi",
+       "fa": "منتظر خرگوش می‌ماند"
+      },
+      {
+       "zh": "在田里干活",
+       "py": "zài tián lǐ gàn huó",
+       "fa": "در مزرعه کار می‌کرد"
+      },
+      {
+       "zh": "去买兔子",
+       "py": "qù mǎi tùzi",
+       "fa": "خرگوش می‌خرید"
+      }
+     ]
+    },
+    {
+     "zh": "又来了兔子吗？",
+     "py": "Yòu lái le tùzi ma?",
+     "fa": "باز هم خرگوشی آمد؟",
+     "options": [
+      {
+       "zh": "没有",
+       "py": "méiyǒu",
+       "fa": "نه"
+      },
+      {
+       "zh": "来了一只",
+       "py": "lái le yì zhī",
+       "fa": "یکی آمد"
+      },
+      {
+       "zh": "来了很多",
+       "py": "lái le hěn duō",
+       "fa": "خیلی آمد"
+      }
+     ]
+    },
+    {
+     "zh": "最后，他的田里有什么？",
+     "py": "Zuìhòu, tā de tián lǐ yǒu shénme?",
+     "fa": "در آخر، در مزرعه‌اش چه بود؟",
+     "options": [
+      {
+       "zh": "草",
+       "py": "cǎo",
+       "fa": "علف"
+      },
+      {
+       "zh": "很多菜",
+       "py": "hěn duō cài",
+       "fa": "سبزی زیاد"
+      },
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      }
+     ]
+    }
+   ],
+   "aspect": 1.2
+  },
+  {
+   "id": "hua_she_tian_zu",
+   "zh": "画蛇添足",
+   "py": "Huà shé tiān zú",
+   "fa": "پا کشیدن برای مار",
+   "en": "Drawing legs on a snake",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "不要做没有用的事。",
+    "py": "Bú yào zuò méiyǒu yòng de shì.",
+    "fa": "کار بی‌فایده نکن."
+   },
+   "cover": "assets/stories/hua_she_tian_zu/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/hua_she_tian_zu/scene_01.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "从前，有几个朋友得到一壶好茶，可是茶不够大家喝。",
+       "py": "Cóngqián, yǒu jǐ ge péngyou dédào yì hú hǎo chá, kěshì chá bú gòu dàjiā hē.",
+       "fa": "روزی روزگاری، چند دوست یک قوری چای خوب به دست آوردند، اما چای برای همه کافی نبود.",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "朋友",
+       "py": "péngyou",
+       "fa": "دوست"
+      },
+      {
+       "zh": "茶",
+       "py": "chá",
+       "fa": "چای"
+      },
+      {
+       "zh": "壶",
+       "py": "hú",
+       "fa": "قوری"
+      },
+      {
+       "zh": "够",
+       "py": "gòu",
+       "fa": "کافی"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/hua_she_tian_zu/scene_02.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "一个人说：“我们比赛画蛇！谁先画完，谁喝这壶茶。”",
+       "py": "Yí ge rén shuō: “Wǒmen bǐsài huà shé! Shéi xiān huà wán, shéi hē zhè hú chá.”",
+       "fa": "یکی گفت: «مسابقه‌ی کشیدن مار بدهیم! هر کس اول تمام کند، این قوری چای مال او.»",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s02_1.mp3",
+       "speed": 0.9
+      }
+     ],
+     "words": [
+      {
+       "zh": "比赛",
+       "py": "bǐsài",
+       "fa": "مسابقه"
+      },
+      {
+       "zh": "画",
+       "py": "huà",
+       "fa": "کشیدن (نقاشی)"
+      },
+      {
+       "zh": "蛇",
+       "py": "shé",
+       "fa": "مار"
+      },
+      {
+       "zh": "先",
+       "py": "xiān",
+       "fa": "اول"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/hua_she_tian_zu/scene_03.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "大家都说：“好！”然后在地上画了起来。",
+       "py": "Dàjiā dōu shuō: “Hǎo!” Ránhòu zài dì shang huà le qǐlai.",
+       "fa": "همه گفتند: «باشه!» و روی زمین شروع به کشیدن کردند.",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "然后",
+       "py": "ránhòu",
+       "fa": "بعد"
+      },
+      {
+       "zh": "地上",
+       "py": "dì shang",
+       "fa": "روی زمین"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/hua_she_tian_zu/scene_04.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "有一个人画得最快，他很快就画完了。",
+       "py": "Yǒu yí ge rén huà de zuì kuài, tā hěn kuài jiù huà wán le.",
+       "fa": "یک نفر از همه تندتر کشید و خیلی زود تمامش کرد.",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "最",
+       "py": "zuì",
+       "fa": "از همه، ترین"
+      },
+      {
+       "zh": "画完",
+       "py": "huà wán",
+       "fa": "کشیدن را تمام کردن"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/hua_she_tian_zu/scene_05.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "他看看别人，笑着说：“你们太慢了！我还可以给蛇画脚。”",
+       "py": "Tā kànkan biérén, xiào zhe shuō: “Nǐmen tài màn le! Wǒ hái kěyǐ gěi shé huà jiǎo.”",
+       "fa": "به بقیه نگاهی کرد و با خنده گفت: «شما خیلی کُندید! من حتی می‌توانم برای مار پا هم بکشم.»",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "慢",
+       "py": "màn",
+       "fa": "کُند"
+      },
+      {
+       "zh": "可以",
+       "py": "kěyǐ",
+       "fa": "می‌توانستن"
+      },
+      {
+       "zh": "脚",
+       "py": "jiǎo",
+       "fa": "پا"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/hua_she_tian_zu/scene_06.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "他开始给蛇画脚，一只，两只，三只……",
+       "py": "Tā kāishǐ gěi shé huà jiǎo, yì zhī, liǎng zhī, sān zhī……",
+       "fa": "شروع کرد برای مار پا کشیدن: یکی، دوتا، سه‌تا…",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "开始",
+       "py": "kāishǐ",
+       "fa": "شروع کردن"
+      },
+      {
+       "zh": "两",
+       "py": "liǎng",
+       "fa": "دو"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/hua_she_tian_zu/scene_07.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "这时候，另一个人画完了，拿起茶壶说：“茶是我的了！”",
+       "py": "Zhè shíhou, lìng yí ge rén huà wán le, ná qǐ cháhú shuō: “Chá shì wǒ de le!”",
+       "fa": "در همین وقت، نفر دیگری کشیدنش را تمام کرد، قوری را برداشت و گفت: «چای مال من شد!»",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "这时候",
+       "py": "zhè shíhou",
+       "fa": "در این وقت"
+      },
+      {
+       "zh": "拿",
+       "py": "ná",
+       "fa": "برداشتن"
+      },
+      {
+       "zh": "茶壶",
+       "py": "cháhú",
+       "fa": "قوری چای"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/hua_she_tian_zu/scene_08.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "“蛇没有脚，你画的不是蛇！”",
+       "py": "“Shé méiyǒu jiǎo, nǐ huà de bú shì shé!”",
+       "fa": "«مار که پا ندارد؛ چیزی که تو کشیدی مار نیست!»",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s08_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "没有",
+       "py": "méiyǒu",
+       "fa": "نداشتن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/hua_she_tian_zu/scene_09.webp",
+     "fa_audio": "assets/stories/hua_she_tian_zu/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "画脚的人很后悔：他做了没有用的事。",
+       "py": "Huà jiǎo de rén hěn hòuhuǐ: tā zuò le méiyǒu yòng de shì.",
+       "fa": "کسی که پا کشیده بود خیلی پشیمان شد: کار بی‌فایده‌ای کرده بود.",
+       "audio": "assets/stories/hua_she_tian_zu/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "后悔",
+       "py": "hòuhuǐ",
+       "fa": "پشیمان شدن"
+      },
+      {
+       "zh": "有用",
+       "py": "yǒu yòng",
+       "fa": "مفید"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "他们比赛画什么？",
+     "py": "Tāmen bǐsài huà shénme?",
+     "fa": "آن‌ها در کشیدن چه چیزی مسابقه دادند؟",
+     "options": [
+      {
+       "zh": "蛇",
+       "py": "shé",
+       "fa": "مار"
+      },
+      {
+       "zh": "马",
+       "py": "mǎ",
+       "fa": "اسب"
+      },
+      {
+       "zh": "茶壶",
+       "py": "cháhú",
+       "fa": "قوری"
+      }
+     ]
+    },
+    {
+     "zh": "谁可以喝茶？",
+     "py": "Shéi kěyǐ hē chá?",
+     "fa": "چه کسی می‌توانست چای را بنوشد؟",
+     "options": [
+      {
+       "zh": "先画完的人",
+       "py": "xiān huà wán de rén",
+       "fa": "کسی که اول تمام کند"
+      },
+      {
+       "zh": "最大的人",
+       "py": "zuì dà de rén",
+       "fa": "بزرگ‌ترین نفر"
+      },
+      {
+       "zh": "大家",
+       "py": "dàjiā",
+       "fa": "همه"
+      }
+     ]
+    },
+    {
+     "zh": "画得最快的人又画了什么？",
+     "py": "Huà de zuì kuài de rén yòu huà le shénme?",
+     "fa": "کسی که از همه تندتر کشید، بعد چه چیزی کشید؟",
+     "options": [
+      {
+       "zh": "蛇的脚",
+       "py": "shé de jiǎo",
+       "fa": "پای مار"
+      },
+      {
+       "zh": "一壶茶",
+       "py": "yì hú chá",
+       "fa": "یک قوری چای"
+      },
+      {
+       "zh": "一棵树",
+       "py": "yì kē shù",
+       "fa": "یک درخت"
+      }
+     ]
+    },
+    {
+     "zh": "最后，谁喝了茶？",
+     "py": "Zuìhòu, shéi hē le chá?",
+     "fa": "در آخر، چه کسی چای را نوشید؟",
+     "options": [
+      {
+       "zh": "另一个人",
+       "py": "lìng yí ge rén",
+       "fa": "نفر دیگر"
+      },
+      {
+       "zh": "画脚的人",
+       "py": "huà jiǎo de rén",
+       "fa": "کسی که پا کشید"
+      },
+      {
+       "zh": "没有人",
+       "py": "méiyǒu rén",
+       "fa": "هیچ‌کس"
+      }
+     ]
+    }
+   ],
+   "aspect": 1.2
+  },
+  {
+   "id": "hu_jia_hu_wei",
+   "zh": "狐假虎威",
+   "py": "Hú jiǎ hǔ wēi",
+   "fa": "روباه و ببر",
+   "en": "The fox and the tiger",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "别被别人的“威风”骗了。",
+    "py": "Bié bèi biérén de “wēifēng” piàn le.",
+    "fa": "فریب قدرتِ قرضی دیگران را نخور."
+   },
+   "cover": "assets/stories/hu_jia_hu_wei/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/hu_jia_hu_wei/scene_01.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "森林里有一只老虎，它是森林之王。",
+       "py": "Sēnlín lǐ yǒu yì zhī lǎohǔ, tā shì sēnlín zhī wáng.",
+       "fa": "در جنگل ببری بود که پادشاه جنگل بود.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "森林",
+       "py": "sēnlín",
+       "fa": "جنگل"
+      },
+      {
+       "zh": "老虎",
+       "py": "lǎohǔ",
+       "fa": "ببر"
+      },
+      {
+       "zh": "王",
+       "py": "wáng",
+       "fa": "پادشاه"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/hu_jia_hu_wei/scene_02.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "有一天，老虎抓住了一只狐狸。",
+       "py": "Yǒu yì tiān, lǎohǔ zhuā zhù le yì zhī húli.",
+       "fa": "یک روز، ببر روباهی را گرفت.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "抓住",
+       "py": "zhuā zhù",
+       "fa": "گرفتن"
+      },
+      {
+       "zh": "狐狸",
+       "py": "húli",
+       "fa": "روباه"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/hu_jia_hu_wei/scene_03.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "狐狸很害怕，可是它想了一个办法。",
+       "py": "Húli hěn hàipà, kěshì tā xiǎng le yí ge bànfǎ.",
+       "fa": "روباه خیلی ترسید، اما چاره‌ای اندیشید.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "害怕",
+       "py": "hàipà",
+       "fa": "ترسیدن"
+      },
+      {
+       "zh": "办法",
+       "py": "bànfǎ",
+       "fa": "راه، چاره"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/hu_jia_hu_wei/scene_04.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "狐狸说：“你不能吃我！天帝让我当森林之王。”",
+       "py": "Húli shuō: “Nǐ bù néng chī wǒ! Tiāndì ràng wǒ dāng sēnlín zhī wáng.”",
+       "fa": "روباه گفت: «تو نمی‌توانی مرا بخوری! خدای آسمان مرا پادشاه جنگل کرده است.»",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "不能",
+       "py": "bù néng",
+       "fa": "نتوانستن"
+      },
+      {
+       "zh": "当",
+       "py": "dāng",
+       "fa": "شدن، بودن (در نقشی)"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/hu_jia_hu_wei/scene_05.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "“你不相信？跟我走，看看动物们怕不怕我！”",
+       "py": "“Nǐ bù xiāngxìn? Gēn wǒ zǒu, kànkan dòngwùmen pà bu pà wǒ!”",
+       "fa": "«باور نمی‌کنی؟ دنبالم بیا و ببین حیوان‌ها از من می‌ترسند یا نه!»",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "相信",
+       "py": "xiāngxìn",
+       "fa": "باور کردن"
+      },
+      {
+       "zh": "跟",
+       "py": "gēn",
+       "fa": "دنبالِ، با"
+      },
+      {
+       "zh": "动物",
+       "py": "dòngwù",
+       "fa": "حیوان"
+      },
+      {
+       "zh": "怕",
+       "py": "pà",
+       "fa": "ترسیدن"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/hu_jia_hu_wei/scene_06.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "狐狸走在前面，老虎跟在后面。",
+       "py": "Húli zǒu zài qiánmiàn, lǎohǔ gēn zài hòumiàn.",
+       "fa": "روباه جلو راه می‌رفت و ببر پشت سرش.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "前面",
+       "py": "qiánmiàn",
+       "fa": "جلو"
+      },
+      {
+       "zh": "后面",
+       "py": "hòumiàn",
+       "fa": "پشت"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/hu_jia_hu_wei/scene_07.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "动物们看见了，都很害怕，马上跑了。",
+       "py": "Dòngwùmen kànjiàn le, dōu hěn hàipà, mǎshàng pǎo le.",
+       "fa": "حیوان‌ها که دیدند، همه ترسیدند و فوراً فرار کردند.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "看见",
+       "py": "kànjiàn",
+       "fa": "دیدن"
+      },
+      {
+       "zh": "马上",
+       "py": "mǎshàng",
+       "fa": "فوراً"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/hu_jia_hu_wei/scene_08.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "老虎以为动物们怕狐狸，就放了它。",
+       "py": "Lǎohǔ yǐwéi dòngwùmen pà húli, jiù fàng le tā.",
+       "fa": "ببر خیال کرد حیوان‌ها از روباه می‌ترسند و رهایش کرد.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "以为",
+       "py": "yǐwéi",
+       "fa": "خیال کردن"
+      },
+      {
+       "zh": "放",
+       "py": "fàng",
+       "fa": "رها کردن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/hu_jia_hu_wei/scene_09.webp",
+     "fa_audio": "assets/stories/hu_jia_hu_wei/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "其实，动物们怕的不是狐狸，是狐狸后面的老虎。",
+       "py": "Qíshí, dòngwùmen pà de bú shì húli, shì húli hòumiàn de lǎohǔ.",
+       "fa": "در واقع، حیوان‌ها از روباه نمی‌ترسیدند؛ از ببرِ پشت سرش می‌ترسیدند.",
+       "audio": "assets/stories/hu_jia_hu_wei/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "其实",
+       "py": "qíshí",
+       "fa": "در واقع"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "谁是森林之王？",
+     "py": "Shéi shì sēnlín zhī wáng?",
+     "fa": "پادشاه جنگل کیست؟",
+     "options": [
+      {
+       "zh": "老虎",
+       "py": "lǎohǔ",
+       "fa": "ببر"
+      },
+      {
+       "zh": "狐狸",
+       "py": "húli",
+       "fa": "روباه"
+      },
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      }
+     ]
+    },
+    {
+     "zh": "狐狸说它是什么？",
+     "py": "Húli shuō tā shì shénme?",
+     "fa": "روباه گفت چه کسی است؟",
+     "options": [
+      {
+       "zh": "森林之王",
+       "py": "sēnlín zhī wáng",
+       "fa": "پادشاه جنگل"
+      },
+      {
+       "zh": "老虎的朋友",
+       "py": "lǎohǔ de péngyou",
+       "fa": "دوست ببر"
+      },
+      {
+       "zh": "天帝",
+       "py": "Tiāndì",
+       "fa": "خدای آسمان"
+      }
+     ]
+    },
+    {
+     "zh": "谁走在后面？",
+     "py": "Shéi zǒu zài hòumiàn?",
+     "fa": "چه کسی پشت سر راه می‌رفت؟",
+     "options": [
+      {
+       "zh": "老虎",
+       "py": "lǎohǔ",
+       "fa": "ببر"
+      },
+      {
+       "zh": "狐狸",
+       "py": "húli",
+       "fa": "روباه"
+      },
+      {
+       "zh": "动物们",
+       "py": "dòngwùmen",
+       "fa": "حیوان‌ها"
+      }
+     ]
+    },
+    {
+     "zh": "动物们其实怕谁？",
+     "py": "Dòngwùmen qíshí pà shéi?",
+     "fa": "حیوان‌ها در واقع از چه کسی می‌ترسیدند؟",
+     "options": [
+      {
+       "zh": "老虎",
+       "py": "lǎohǔ",
+       "fa": "ببر"
+      },
+      {
+       "zh": "狐狸",
+       "py": "húli",
+       "fa": "روباه"
+      },
+      {
+       "zh": "天帝",
+       "py": "Tiāndì",
+       "fa": "خدای آسمان"
+      }
+     ]
+    }
+   ],
+   "aspect": 1.2
+  },
+  {
+   "id": "wu_ya_he_shui",
+   "zh": "乌鸦喝水",
+   "py": "Wūyā hē shuǐ",
+   "fa": "کلاغ تشنه",
+   "en": "The thirsty crow",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "只要动脑筋，就能想出办法。",
+    "py": "Zhǐyào dòng nǎojīn, jiù néng xiǎng chū bànfǎ.",
+    "fa": "اگر فکر کنی، راهی پیدا می‌کنی."
+   },
+   "cover": "assets/stories/wu_ya_he_shui/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/wu_ya_he_shui/scene_01.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "夏天，天气很热，一只乌鸦口渴了。",
+       "py": "Xiàtiān, tiānqì hěn rè, yì zhī wūyā kǒu kě le.",
+       "fa": "تابستان بود و هوا خیلی گرم؛ کلاغی تشنه شد.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "夏天",
+       "py": "xiàtiān",
+       "fa": "تابستان"
+      },
+      {
+       "zh": "热",
+       "py": "rè",
+       "fa": "گرم"
+      },
+      {
+       "zh": "乌鸦",
+       "py": "wūyā",
+       "fa": "کلاغ"
+      },
+      {
+       "zh": "口渴",
+       "py": "kǒu kě",
+       "fa": "تشنه"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/wu_ya_he_shui/scene_02.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "它飞了很久，到处找水。",
+       "py": "Tā fēi le hěn jiǔ, dàochù zhǎo shuǐ.",
+       "fa": "مدت زیادی پرواز کرد و همه‌جا دنبال آب گشت.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s02_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "飞",
+       "py": "fēi",
+       "fa": "پرواز کردن"
+      },
+      {
+       "zh": "到处",
+       "py": "dàochù",
+       "fa": "همه‌جا"
+      },
+      {
+       "zh": "找",
+       "py": "zhǎo",
+       "fa": "گشتن، پیدا کردن"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/wu_ya_he_shui/scene_03.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "它看见一个瓶子，瓶子里有水。",
+       "py": "Tā kànjiàn yí ge píngzi, píngzi lǐ yǒu shuǐ.",
+       "fa": "کوزه‌ای دید که در آن آب بود.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "瓶子",
+       "py": "píngzi",
+       "fa": "بطری، کوزه"
+      },
+      {
+       "zh": "水",
+       "py": "shuǐ",
+       "fa": "آب"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/wu_ya_he_shui/scene_04.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "可是瓶子很高，水很少，乌鸦喝不到。",
+       "py": "Kěshì píngzi hěn gāo, shuǐ hěn shǎo, wūyā hē bu dào.",
+       "fa": "اما کوزه بلند بود و آب کم؛ نوکِ کلاغ به آب نمی‌رسید.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "高",
+       "py": "gāo",
+       "fa": "بلند"
+      },
+      {
+       "zh": "少",
+       "py": "shǎo",
+       "fa": "کم"
+      },
+      {
+       "zh": "喝不到",
+       "py": "hē bu dào",
+       "fa": "نتوانستن بنوشد"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/wu_ya_he_shui/scene_05.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "怎么办呢？乌鸦看见旁边有很多小石子。",
+       "py": "Zěnme bàn ne? Wūyā kànjiàn pángbiān yǒu hěn duō xiǎo shízǐ.",
+       "fa": "کلاغ چه کار کند؟ دید کنارش سنگ‌ریزه‌های زیادی هست.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "怎么办",
+       "py": "zěnme bàn",
+       "fa": "چه کار کنیم؟"
+      },
+      {
+       "zh": "石子",
+       "py": "shízǐ",
+       "fa": "سنگ‌ریزه"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/wu_ya_he_shui/scene_06.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "它想出了一个好办法。",
+       "py": "Tā xiǎng chū le yí ge hǎo bànfǎ.",
+       "fa": "راه خوبی به فکرش رسید.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "想出",
+       "py": "xiǎng chū",
+       "fa": "به فکر رسیدن"
+      },
+      {
+       "zh": "办法",
+       "py": "bànfǎ",
+       "fa": "راه، چاره"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/wu_ya_he_shui/scene_07.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "它把小石子一个一个地放进瓶子里。",
+       "py": "Tā bǎ xiǎo shízǐ yí ge yí ge de fàng jìn píngzi lǐ.",
+       "fa": "سنگ‌ریزه‌ها را یکی‌یکی داخل کوزه انداخت.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "一个一个",
+       "py": "yí ge yí ge",
+       "fa": "یکی‌یکی"
+      },
+      {
+       "zh": "放进",
+       "py": "fàng jìn",
+       "fa": "داخل گذاشتن"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/wu_ya_he_shui/scene_08.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "瓶子里的水慢慢升高了。",
+       "py": "Píngzi lǐ de shuǐ mànmàn shēng gāo le.",
+       "fa": "آب داخل کوزه کم‌کم بالا آمد.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s08_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "慢慢",
+       "py": "mànmàn",
+       "fa": "کم‌کم، آرام"
+      },
+      {
+       "zh": "升高",
+       "py": "shēng gāo",
+       "fa": "بالا آمدن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/wu_ya_he_shui/scene_09.webp",
+     "fa_audio": "assets/stories/wu_ya_he_shui/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "乌鸦终于喝到了水。",
+       "py": "Wūyā zhōngyú hē dào le shuǐ.",
+       "fa": "کلاغ سرانجام آب نوشید.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s09_1.mp3"
+      },
+      {
+       "zh": "只要动脑筋，就能想出办法。",
+       "py": "Zhǐyào dòng nǎojīn, jiù néng xiǎng chū bànfǎ.",
+       "fa": "اگر فکر کنی، راهی پیدا می‌کنی.",
+       "audio": "assets/stories/wu_ya_he_shui/audio/s09_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "终于",
+       "py": "zhōngyú",
+       "fa": "سرانجام"
+      },
+      {
+       "zh": "动脑筋",
+       "py": "dòng nǎojīn",
+       "fa": "فکر کردن"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "乌鸦为什么要找水？",
+     "py": "Wūyā wèishénme yào zhǎo shuǐ?",
+     "fa": "کلاغ چرا دنبال آب می‌گشت؟",
+     "options": [
+      {
+       "zh": "它口渴了",
+       "py": "tā kǒu kě le",
+       "fa": "تشنه بود"
+      },
+      {
+       "zh": "它饿了",
+       "py": "tā è le",
+       "fa": "گرسنه بود"
+      },
+      {
+       "zh": "它累了",
+       "py": "tā lèi le",
+       "fa": "خسته بود"
+      }
+     ]
+    },
+    {
+     "zh": "乌鸦为什么喝不到水？",
+     "py": "Wūyā wèishénme hē bu dào shuǐ?",
+     "fa": "چرا کلاغ نمی‌توانست آب بنوشد؟",
+     "options": [
+      {
+       "zh": "水太少了",
+       "py": "shuǐ tài shǎo le",
+       "fa": "آب خیلی کم بود"
+      },
+      {
+       "zh": "水太热了",
+       "py": "shuǐ tài rè le",
+       "fa": "آب خیلی گرم بود"
+      },
+      {
+       "zh": "瓶子是空的",
+       "py": "píngzi shì kōng de",
+       "fa": "کوزه خالی بود"
+      }
+     ]
+    },
+    {
+     "zh": "乌鸦把什么放进瓶子里？",
+     "py": "Wūyā bǎ shénme fàng jìn píngzi lǐ?",
+     "fa": "کلاغ چه چیزی داخل کوزه انداخت؟",
+     "options": [
+      {
+       "zh": "小石子",
+       "py": "xiǎo shízǐ",
+       "fa": "سنگ‌ریزه"
+      },
+      {
+       "zh": "草",
+       "py": "cǎo",
+       "fa": "علف"
+      },
+      {
+       "zh": "水",
+       "py": "shuǐ",
+       "fa": "آب"
+      }
+     ]
+    },
+    {
+     "zh": "最后，乌鸦喝到水了吗？",
+     "py": "Zuìhòu, wūyā hē dào shuǐ le ma?",
+     "fa": "در آخر، کلاغ آب نوشید؟",
+     "options": [
+      {
+       "zh": "喝到了",
+       "py": "hē dào le",
+       "fa": "بله، نوشید"
+      },
+      {
+       "zh": "没喝到",
+       "py": "méi hē dào",
+       "fa": "نه، ننوشید"
+      },
+      {
+       "zh": "它飞走了",
+       "py": "tā fēi zǒu le",
+       "fa": "پرواز کرد و رفت"
+      }
+     ]
+    }
+   ],
+   "aspect": 1.2
+  },
+  {
+   "id": "xiao_ma_guo_he",
+   "zh": "小马过河",
+   "py": "Xiǎo mǎ guò hé",
+   "fa": "اسب کوچک و رودخانه",
+   "en": "The little horse crosses the river",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "自己试一试，才知道答案。",
+    "py": "Zìjǐ shì yi shì, cái zhīdào dá'àn.",
+    "fa": "خودت امتحان کن تا جواب را بفهمی."
+   },
+   "cover": "assets/stories/xiao_ma_guo_he/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/xiao_ma_guo_he/scene_01.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "小马和妈妈住在一起。",
+       "py": "Xiǎo mǎ hé māma zhù zài yìqǐ.",
+       "fa": "اسب کوچک با مادرش زندگی می‌کرد.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "小马",
+       "py": "xiǎo mǎ",
+       "fa": "اسب کوچک"
+      },
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "fa": "مادر"
+      },
+      {
+       "zh": "一起",
+       "py": "yìqǐ",
+       "fa": "با هم"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/xiao_ma_guo_he/scene_02.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "有一天，妈妈说：“你能帮我把这袋米送到河对面吗？”",
+       "py": "Yǒu yì tiān, māma shuō: “Nǐ néng bāng wǒ bǎ zhè dài mǐ sòng dào hé duìmiàn ma?”",
+       "fa": "یک روز، مادر گفت: «می‌توانی کمکم کنی و این کیسه‌ی برنج را به آن طرف رودخانه ببری؟»",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "帮",
+       "py": "bāng",
+       "fa": "کمک کردن"
+      },
+      {
+       "zh": "米",
+       "py": "mǐ",
+       "fa": "برنج"
+      },
+      {
+       "zh": "送",
+       "py": "sòng",
+       "fa": "رساندن"
+      },
+      {
+       "zh": "对面",
+       "py": "duìmiàn",
+       "fa": "آن طرف"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/xiao_ma_guo_he/scene_03.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "小马走到河边，可是它不知道河水深不深。",
+       "py": "Xiǎo mǎ zǒu dào hébiān, kěshì tā bù zhīdào hé shuǐ shēn bu shēn.",
+       "fa": "اسب کوچک به کنار رودخانه رسید، اما نمی‌دانست آب عمیق است یا نه.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s03_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "河边",
+       "py": "hébiān",
+       "fa": "کنار رودخانه"
+      },
+      {
+       "zh": "知道",
+       "py": "zhīdào",
+       "fa": "دانستن"
+      },
+      {
+       "zh": "深",
+       "py": "shēn",
+       "fa": "عمیق"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/xiao_ma_guo_he/scene_04.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "老牛说：“水很浅，才到我的小腿。”",
+       "py": "Lǎo niú shuō: “Shuǐ hěn qiǎn, cái dào wǒ de xiǎotuǐ.”",
+       "fa": "گاو پیر گفت: «آب کم‌عمق است؛ فقط تا ساق پای من می‌رسد.»",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "牛",
+       "py": "niú",
+       "fa": "گاو"
+      },
+      {
+       "zh": "浅",
+       "py": "qiǎn",
+       "fa": "کم‌عمق"
+      },
+      {
+       "zh": "小腿",
+       "py": "xiǎotuǐ",
+       "fa": "ساق پا"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/xiao_ma_guo_he/scene_05.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "小松鼠说：“别过河！水很深，我的朋友昨天就掉下去了！”",
+       "py": "Xiǎo sōngshǔ shuō: “Bié guò hé! Shuǐ hěn shēn, wǒ de péngyou zuótiān jiù diào xiàqu le!”",
+       "fa": "سنجاب کوچک گفت: «از رودخانه رد نشو! آب خیلی عمیق است؛ دوستم دیروز در آن افتاد!»",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "松鼠",
+       "py": "sōngshǔ",
+       "fa": "سنجاب"
+      },
+      {
+       "zh": "别",
+       "py": "bié",
+       "fa": "نکن"
+      },
+      {
+       "zh": "过河",
+       "py": "guò hé",
+       "fa": "از رودخانه گذشتن"
+      },
+      {
+       "zh": "昨天",
+       "py": "zuótiān",
+       "fa": "دیروز"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/xiao_ma_guo_he/scene_06.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "小马不知道该听谁的，就跑回家问妈妈。",
+       "py": "Xiǎo mǎ bù zhīdào gāi tīng shéi de, jiù pǎo huí jiā wèn māma.",
+       "fa": "اسب کوچک نمی‌دانست حرف کدام را گوش کند؛ پس دوید به خانه و از مادرش پرسید.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "听",
+       "py": "tīng",
+       "fa": "گوش دادن"
+      },
+      {
+       "zh": "回家",
+       "py": "huí jiā",
+       "fa": "به خانه برگشتن"
+      },
+      {
+       "zh": "问",
+       "py": "wèn",
+       "fa": "پرسیدن"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/xiao_ma_guo_he/scene_07.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "妈妈说：“你自己去试一试，就知道了。”",
+       "py": "Māma shuō: “Nǐ zìjǐ qù shì yi shì, jiù zhīdào le.”",
+       "fa": "مادر گفت: «خودت برو امتحان کن، آن‌وقت می‌فهمی.»",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "自己",
+       "py": "zìjǐ",
+       "fa": "خود"
+      },
+      {
+       "zh": "试",
+       "py": "shì",
+       "fa": "امتحان کردن"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/xiao_ma_guo_he/scene_08.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "小马回到河边，慢慢地走进河里。",
+       "py": "Xiǎo mǎ huí dào hébiān, mànmàn de zǒu jìn hé lǐ.",
+       "fa": "اسب کوچک به کنار رودخانه برگشت و آرام‌آرام وارد آب شد.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "慢慢",
+       "py": "mànmàn",
+       "fa": "آرام‌آرام"
+      },
+      {
+       "zh": "走进",
+       "py": "zǒu jìn",
+       "fa": "وارد شدن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/xiao_ma_guo_he/scene_09.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "原来，河水没有松鼠说的那么深，也没有老牛说的那么浅。",
+       "py": "Yuánlái, hé shuǐ méiyǒu sōngshǔ shuō de nàme shēn, yě méiyǒu lǎo niú shuō de nàme qiǎn.",
+       "fa": "معلوم شد آب نه آن‌قدر عمیق بود که سنجاب گفت، و نه آن‌قدر کم‌عمق که گاو گفت.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s09_1.mp3",
+       "speed": 1.0
+      }
+     ],
+     "words": [
+      {
+       "zh": "原来",
+       "py": "yuánlái",
+       "fa": "معلوم شد"
+      },
+      {
+       "zh": "那么",
+       "py": "nàme",
+       "fa": "آن‌قدر"
+      },
+      {
+       "zh": "没有",
+       "py": "méiyǒu",
+       "fa": "به اندازه‌ی … نبودن"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/xiao_ma_guo_he/scene_10.webp",
+     "fa_audio": "assets/stories/xiao_ma_guo_he/audio/fa10.mp3",
+     "sentences": [
+      {
+       "zh": "小马过了河。它明白了：自己试一试，才知道答案。",
+       "py": "Xiǎo mǎ guò le hé. Tā míngbai le: zìjǐ shì yi shì, cái zhīdào dá'àn.",
+       "fa": "اسب کوچک از رودخانه گذشت. فهمید: باید خودت امتحان کنی تا جواب را بدانی.",
+       "audio": "assets/stories/xiao_ma_guo_he/audio/s10_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "明白",
+       "py": "míngbai",
+       "fa": "فهمیدن"
+      },
+      {
+       "zh": "答案",
+       "py": "dá'àn",
+       "fa": "جواب"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "妈妈让小马做什么？",
+     "py": "Māma ràng xiǎo mǎ zuò shénme?",
+     "fa": "مادر از اسب کوچک چه خواست؟",
+     "options": [
+      {
+       "zh": "把米送到河对面",
+       "py": "bǎ mǐ sòng dào hé duìmiàn",
+       "fa": "برنج را به آن طرف رودخانه ببرد"
+      },
+      {
+       "zh": "去河里喝水",
+       "py": "qù hé lǐ hē shuǐ",
+       "fa": "برود از رودخانه آب بنوشد"
+      },
+      {
+       "zh": "去找松鼠",
+       "py": "qù zhǎo sōngshǔ",
+       "fa": "برود سنجاب را پیدا کند"
+      }
+     ]
+    },
+    {
+     "zh": "老牛说河水怎么样？",
+     "py": "Lǎo niú shuō hé shuǐ zěnmeyàng?",
+     "fa": "گاو پیر درباره‌ی آب چه گفت؟",
+     "options": [
+      {
+       "zh": "很浅",
+       "py": "hěn qiǎn",
+       "fa": "کم‌عمق است"
+      },
+      {
+       "zh": "很深",
+       "py": "hěn shēn",
+       "fa": "عمیق است"
+      },
+      {
+       "zh": "很热",
+       "py": "hěn rè",
+       "fa": "گرم است"
+      }
+     ]
+    },
+    {
+     "zh": "松鼠说河水怎么样？",
+     "py": "Sōngshǔ shuō hé shuǐ zěnmeyàng?",
+     "fa": "سنجاب درباره‌ی آب چه گفت؟",
+     "options": [
+      {
+       "zh": "很深",
+       "py": "hěn shēn",
+       "fa": "عمیق است"
+      },
+      {
+       "zh": "很浅",
+       "py": "hěn qiǎn",
+       "fa": "کم‌عمق است"
+      },
+      {
+       "zh": "很干净",
+       "py": "hěn gānjìng",
+       "fa": "تمیز است"
+      }
+     ]
+    },
+    {
+     "zh": "最后，小马怎么知道了答案？",
+     "py": "Zuìhòu, xiǎo mǎ zěnme zhīdào le dá'àn?",
+     "fa": "در آخر، اسب کوچک چطور جواب را فهمید؟",
+     "options": [
+      {
+       "zh": "自己试了试",
+       "py": "zìjǐ shì le shì",
+       "fa": "خودش امتحان کرد"
+      },
+      {
+       "zh": "问了老牛",
+       "py": "wèn le lǎo niú",
+       "fa": "از گاو پرسید"
+      },
+      {
+       "zh": "看了书",
+       "py": "kàn le shū",
+       "fa": "کتاب خواند"
+      }
+     ]
+    }
+   ],
+   "aspect": 3.0
+  },
+  {
+   "id": "gui_tu_sai_pao",
+   "zh": "龟兔赛跑",
+   "py": "Guī tù sàipǎo",
+   "fa": "مسابقه‌ی لاک‌پشت و خرگوش",
+   "en": "The tortoise and the hare",
+   "level": "HSK 2",
+   "moral": {
+    "zh": "慢慢走，不停下，也能走到终点。",
+    "py": "Mànmàn zǒu, bù tíng xià, yě néng zǒu dào zhōngdiǎn.",
+    "fa": "آهسته برو، ولی نایست؛ به مقصد می‌رسی."
+   },
+   "cover": "assets/stories/gui_tu_sai_pao/scene_01.webp",
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/gui_tu_sai_pao/scene_01.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "兔子跑得很快，它常常笑乌龟走得慢。",
+       "py": "Tùzi pǎo de hěn kuài, tā chángcháng xiào wūguī zǒu de màn.",
+       "fa": "خرگوش خیلی تند می‌دوید و همیشه به آهسته راه رفتنِ لاک‌پشت می‌خندید.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      },
+      {
+       "zh": "乌龟",
+       "py": "wūguī",
+       "fa": "لاک‌پشت"
+      },
+      {
+       "zh": "常常",
+       "py": "chángcháng",
+       "fa": "اغلب"
+      },
+      {
+       "zh": "笑",
+       "py": "xiào",
+       "fa": "خندیدن"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/gui_tu_sai_pao/scene_02.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "乌龟说：“我们来比赛吧！”",
+       "py": "Wūguī shuō: “Wǒmen lái bǐsài ba!”",
+       "fa": "لاک‌پشت گفت: «بیا مسابقه بدهیم!»",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "比赛",
+       "py": "bǐsài",
+       "fa": "مسابقه"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/gui_tu_sai_pao/scene_03.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "比赛开始了。兔子一下子就跑得很远。",
+       "py": "Bǐsài kāishǐ le. Tùzi yíxiàzi jiù pǎo de hěn yuǎn.",
+       "fa": "مسابقه شروع شد. خرگوش در یک چشم به هم زدن خیلی دور شد.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "开始",
+       "py": "kāishǐ",
+       "fa": "شروع شدن"
+      },
+      {
+       "zh": "一下子",
+       "py": "yíxiàzi",
+       "fa": "یک‌باره"
+      },
+      {
+       "zh": "远",
+       "py": "yuǎn",
+       "fa": "دور"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/gui_tu_sai_pao/scene_04.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "兔子回头一看，乌龟还在后面慢慢地爬。",
+       "py": "Tùzi huí tóu yí kàn, wūguī hái zài hòumiàn mànmàn de pá.",
+       "fa": "خرگوش برگشت و نگاه کرد؛ لاک‌پشت هنوز پشت سر آرام‌آرام می‌خزید.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "回头",
+       "py": "huí tóu",
+       "fa": "برگشتن و نگاه کردن"
+      },
+      {
+       "zh": "爬",
+       "py": "pá",
+       "fa": "خزیدن"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/gui_tu_sai_pao/scene_05.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "兔子想：“乌龟太慢了，我先睡一会儿。”",
+       "py": "Tùzi xiǎng: “Wūguī tài màn le, wǒ xiān shuì yíhuìr.”",
+       "fa": "خرگوش فکر کرد: «لاک‌پشت خیلی کُند است؛ اول کمی می‌خوابم.»",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "想",
+       "py": "xiǎng",
+       "fa": "فکر کردن"
+      },
+      {
+       "zh": "睡",
+       "py": "shuì",
+       "fa": "خوابیدن"
+      },
+      {
+       "zh": "一会儿",
+       "py": "yíhuìr",
+       "fa": "کمی، یک لحظه"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/gui_tu_sai_pao/scene_06.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "兔子在树下睡着了。",
+       "py": "Tùzi zài shù xià shuìzháo le.",
+       "fa": "خرگوش زیر درخت خوابش برد.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "树",
+       "py": "shù",
+       "fa": "درخت"
+      },
+      {
+       "zh": "睡着",
+       "py": "shuìzháo",
+       "fa": "خوابش بردن"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/gui_tu_sai_pao/scene_07.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "乌龟没有休息，一步一步地往前爬。",
+       "py": "Wūguī méiyǒu xiūxi, yí bù yí bù de wǎng qián pá.",
+       "fa": "لاک‌پشت استراحت نکرد و قدم‌به‌قدم جلو رفت.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "休息",
+       "py": "xiūxi",
+       "fa": "استراحت کردن"
+      },
+      {
+       "zh": "一步一步",
+       "py": "yí bù yí bù",
+       "fa": "قدم‌به‌قدم"
+      },
+      {
+       "zh": "往前",
+       "py": "wǎng qián",
+       "fa": "به جلو"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/gui_tu_sai_pao/scene_08.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "乌龟爬过了睡觉的兔子，爬到了终点。",
+       "py": "Wūguī pá guò le shuìjiào de tùzi, pá dào le zhōngdiǎn.",
+       "fa": "لاک‌پشت از کنار خرگوشِ خوابیده گذشت و به خط پایان رسید.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "睡觉",
+       "py": "shuìjiào",
+       "fa": "خوابیدن"
+      },
+      {
+       "zh": "终点",
+       "py": "zhōngdiǎn",
+       "fa": "خط پایان"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/gui_tu_sai_pao/scene_09.webp",
+     "fa_audio": "assets/stories/gui_tu_sai_pao/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "兔子醒来的时候，乌龟已经赢了。",
+       "py": "Tùzi xǐng lái de shíhou, wūguī yǐjīng yíng le.",
+       "fa": "وقتی خرگوش بیدار شد، لاک‌پشت برنده شده بود.",
+       "audio": "assets/stories/gui_tu_sai_pao/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "醒",
+       "py": "xǐng",
+       "fa": "بیدار شدن"
+      },
+      {
+       "zh": "已经",
+       "py": "yǐjīng",
+       "fa": "قبلاً، دیگر"
+      },
+      {
+       "zh": "赢",
+       "py": "yíng",
+       "fa": "بردن"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "谁跑得快？",
+     "py": "Shéi pǎo de kuài?",
+     "fa": "چه کسی تند می‌دوید؟",
+     "options": [
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      },
+      {
+       "zh": "乌龟",
+       "py": "wūguī",
+       "fa": "لاک‌پشت"
+      },
+      {
+       "zh": "老虎",
+       "py": "lǎohǔ",
+       "fa": "ببر"
+      }
+     ]
+    },
+    {
+     "zh": "比赛的时候，兔子做了什么？",
+     "py": "Bǐsài de shíhou, tùzi zuò le shénme?",
+     "fa": "وسط مسابقه، خرگوش چه کرد؟",
+     "options": [
+      {
+       "zh": "睡觉了",
+       "py": "shuìjiào le",
+       "fa": "خوابید"
+      },
+      {
+       "zh": "吃饭了",
+       "py": "chī fàn le",
+       "fa": "غذا خورد"
+      },
+      {
+       "zh": "回家了",
+       "py": "huí jiā le",
+       "fa": "به خانه رفت"
+      }
+     ]
+    },
+    {
+     "zh": "乌龟休息了吗？",
+     "py": "Wūguī xiūxi le ma?",
+     "fa": "لاک‌پشت استراحت کرد؟",
+     "options": [
+      {
+       "zh": "没有",
+       "py": "méiyǒu",
+       "fa": "نه"
+      },
+      {
+       "zh": "休息了很久",
+       "py": "xiūxi le hěn jiǔ",
+       "fa": "خیلی استراحت کرد"
+      },
+      {
+       "zh": "睡着了",
+       "py": "shuìzháo le",
+       "fa": "خوابش برد"
+      }
+     ]
+    },
+    {
+     "zh": "谁赢了比赛？",
+     "py": "Shéi yíng le bǐsài?",
+     "fa": "چه کسی مسابقه را برد؟",
+     "options": [
+      {
+       "zh": "乌龟",
+       "py": "wūguī",
+       "fa": "لاک‌پشت"
+      },
+      {
+       "zh": "兔子",
+       "py": "tùzi",
+       "fa": "خرگوش"
+      },
+      {
+       "zh": "没有人",
+       "py": "méiyǒu rén",
+       "fa": "هیچ‌کس"
+      }
+     ]
+    }
+   ],
+   "aspect": 1.2
+  },
+  {
+   "id": "xiao_li_saturday",
+   "zh": "小丽的星期六",
+   "py": "Xiǎo Lì de xīngqīliù",
+   "fa": "شنبه‌ی شیائو لی",
+   "en": "Xiao Li's Saturday",
+   "level": "HSK 1–2",
+   "moral": {
+    "zh": "帮助朋友，自己也快乐。",
+    "py": "Bāngzhù péngyou, zìjǐ yě kuàilè.",
+    "fa": "کمک به دوست، خود آدم را هم شاد می‌کند."
+   },
+   "cover": "assets/stories/xiao_li_saturday/scene_01.webp",
+   "aspect": 2.2,
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/xiao_li_saturday/scene_01.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "今天是星期六，小丽不用上学。",
+       "py": "Jīntiān shì xīngqīliù, Xiǎo Lì búyòng shàngxué.",
+       "fa": "امروز شنبه است و شیائو لی لازم نیست به مدرسه برود.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s01_1.mp3"
+      },
+      {
+       "zh": "她很高兴。",
+       "py": "Tā hěn gāoxìng.",
+       "fa": "او خیلی خوشحال است.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s01_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "星期六",
+       "py": "xīngqīliù",
+       "fa": "شنبه"
+      },
+      {
+       "zh": "不用",
+       "py": "búyòng",
+       "fa": "لازم نبودن"
+      },
+      {
+       "zh": "上学",
+       "py": "shàngxué",
+       "fa": "به مدرسه رفتن"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/xiao_li_saturday/scene_02.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "她想：今天我要喝茶、看书，晚上和朋友小月去看湖。",
+       "py": "Tā xiǎng: jīntiān wǒ yào hē chá, kàn shū, wǎnshang hé péngyou Xiǎo Yuè qù kàn hú.",
+       "fa": "با خودش فکر کرد: امروز می‌خواهم چای بنوشم و کتاب بخوانم، و شب با دوستم شیائو یوئه به تماشای دریاچه بروم.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "喝茶",
+       "py": "hē chá",
+       "fa": "چای نوشیدن"
+      },
+      {
+       "zh": "看书",
+       "py": "kàn shū",
+       "fa": "کتاب خواندن"
+      },
+      {
+       "zh": "湖",
+       "py": "hú",
+       "fa": "دریاچه"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/xiao_li_saturday/scene_03.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "早上，她喝了一杯茶，开始看一本新书。",
+       "py": "Zǎoshang, tā hē le yì bēi chá, kāishǐ kàn yì běn xīn shū.",
+       "fa": "صبح یک لیوان چای نوشید و خواندن یک کتاب تازه را شروع کرد.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "杯",
+       "py": "bēi",
+       "fa": "لیوان (واحد شمارش)"
+      },
+      {
+       "zh": "开始",
+       "py": "kāishǐ",
+       "fa": "شروع کردن"
+      },
+      {
+       "zh": "本",
+       "py": "běn",
+       "fa": "واحد شمارش کتاب"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/xiao_li_saturday/scene_04.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "十点的时候，电话响了。",
+       "py": "Shí diǎn de shíhou, diànhuà xiǎng le.",
+       "fa": "ساعت ده، تلفن زنگ زد.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s04_1.mp3"
+      },
+      {
+       "zh": "是小月的妈妈。",
+       "py": "Shì Xiǎo Yuè de māma.",
+       "fa": "مادرِ شیائو یوئه بود.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s04_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "电话",
+       "py": "diànhuà",
+       "fa": "تلفن"
+      },
+      {
+       "zh": "响",
+       "py": "xiǎng",
+       "fa": "زنگ زدن؛ صدا دادن"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/xiao_li_saturday/scene_05.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "小月的妈妈说：“小月生病了，在家休息。她很想你。”",
+       "py": "Xiǎo Yuè de māma shuō: “Xiǎo Yuè shēngbìng le, zài jiā xiūxi. Tā hěn xiǎng nǐ.”",
+       "fa": "مادر شیائو یوئه گفت: «شیائو یوئه بیمار شده و در خانه استراحت می‌کند. خیلی دلش برایت تنگ شده.»",
+       "audio": "assets/stories/xiao_li_saturday/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "生病",
+       "py": "shēngbìng",
+       "fa": "بیمار شدن"
+      },
+      {
+       "zh": "休息",
+       "py": "xiūxi",
+       "fa": "استراحت کردن"
+      },
+      {
+       "zh": "想",
+       "py": "xiǎng",
+       "fa": "دلتنگ بودن؛ فکر کردن"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/xiao_li_saturday/scene_06.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "小丽看看书，又看看窗外。",
+       "py": "Xiǎo Lì kànkan shū, yòu kànkan chuāngwài.",
+       "fa": "شیائو لی نگاهی به کتاب انداخت و نگاهی به بیرونِ پنجره.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s06_1.mp3"
+      },
+      {
+       "zh": "她想：书可以明天看。",
+       "py": "Tā xiǎng: shū kěyǐ míngtiān kàn.",
+       "fa": "با خودش گفت: کتاب را می‌شود فردا خواند.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s06_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "窗外",
+       "py": "chuāngwài",
+       "fa": "بیرونِ پنجره"
+      },
+      {
+       "zh": "明天",
+       "py": "míngtiān",
+       "fa": "فردا"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/xiao_li_saturday/scene_07.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "她去商店买了水果，又在家做了一碗热汤。",
+       "py": "Tā qù shāngdiàn mǎi le shuǐguǒ, yòu zài jiā zuò le yì wǎn rè tāng.",
+       "fa": "به مغازه رفت و میوه خرید، و در خانه یک کاسه سوپ داغ هم درست کرد.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "商店",
+       "py": "shāngdiàn",
+       "fa": "مغازه"
+      },
+      {
+       "zh": "水果",
+       "py": "shuǐguǒ",
+       "fa": "میوه"
+      },
+      {
+       "zh": "碗",
+       "py": "wǎn",
+       "fa": "کاسه"
+      },
+      {
+       "zh": "汤",
+       "py": "tāng",
+       "fa": "سوپ"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/xiao_li_saturday/scene_08.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "她坐公共汽车去小月家。",
+       "py": "Tā zuò gōnggòng qìchē qù Xiǎo Yuè jiā.",
+       "fa": "با اتوبوس به خانه‌ی شیائو یوئه رفت.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s08_1.mp3"
+      },
+      {
+       "zh": "路上，天开始下雨了。",
+       "py": "Lùshang, tiān kāishǐ xiàyǔ le.",
+       "fa": "در راه، باران شروع به باریدن کرد.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s08_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "公共汽车",
+       "py": "gōnggòng qìchē",
+       "fa": "اتوبوس"
+      },
+      {
+       "zh": "路上",
+       "py": "lùshang",
+       "fa": "در راه"
+      },
+      {
+       "zh": "下雨",
+       "py": "xiàyǔ",
+       "fa": "باران آمدن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/xiao_li_saturday/scene_09.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "小月看见小丽，笑了：“你怎么来了？今天不是你休息的日子吗？”",
+       "py": "Xiǎo Yuè kànjiàn Xiǎo Lì, xiào le: “Nǐ zěnme lái le? Jīntiān bú shì nǐ xiūxi de rìzi ma?”",
+       "fa": "شیائو یوئه تا شیائو لی را دید، لبخند زد: «تو چرا آمدی؟ مگر امروز روز استراحتت نیست؟»",
+       "audio": "assets/stories/xiao_li_saturday/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "怎么",
+       "py": "zěnme",
+       "fa": "چرا؛ چطور"
+      },
+      {
+       "zh": "日子",
+       "py": "rìzi",
+       "fa": "روز"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/xiao_li_saturday/scene_10.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa10.mp3",
+     "sentences": [
+      {
+       "zh": "小丽说：“朋友病了，我怎么能不来？”",
+       "py": "Xiǎo Lì shuō: “Péngyou bìng le, wǒ zěnme néng bù lái?”",
+       "fa": "شیائو لی گفت: «دوستم مریض است؛ چطور می‌توانم نیایم؟»",
+       "audio": "assets/stories/xiao_li_saturday/audio/s10_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "朋友",
+       "py": "péngyou",
+       "fa": "دوست"
+      },
+      {
+       "zh": "能",
+       "py": "néng",
+       "fa": "توانستن"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "image": "assets/stories/xiao_li_saturday/scene_11.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa11.mp3",
+     "sentences": [
+      {
+       "zh": "下午，她们一起喝汤、吃水果。",
+       "py": "Xiàwǔ, tāmen yìqǐ hē tāng, chī shuǐguǒ.",
+       "fa": "بعدازظهر با هم سوپ خوردند و میوه خوردند.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s11_1.mp3"
+      },
+      {
+       "zh": "小月说：“下星期有汉语考试，我还没准备好。”",
+       "py": "Xiǎo Yuè shuō: “Xià xīngqī yǒu Hànyǔ kǎoshì, wǒ hái méi zhǔnbèi hǎo.”",
+       "fa": "شیائو یوئه گفت: «هفته‌ی بعد امتحان چینی داریم و من هنوز آماده نیستم.»",
+       "audio": "assets/stories/xiao_li_saturday/audio/s11_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "下午",
+       "py": "xiàwǔ",
+       "fa": "بعدازظهر"
+      },
+      {
+       "zh": "考试",
+       "py": "kǎoshì",
+       "fa": "امتحان"
+      },
+      {
+       "zh": "准备",
+       "py": "zhǔnbèi",
+       "fa": "آماده شدن"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "image": "assets/stories/xiao_li_saturday/scene_12.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa12.mp3",
+     "sentences": [
+      {
+       "zh": "小丽说：“没关系，我们一起学习！”",
+       "py": "Xiǎo Lì shuō: “Méiguānxi, wǒmen yìqǐ xuéxí!”",
+       "fa": "شیائو لی گفت: «اشکالی ندارد، با هم درس می‌خوانیم!»",
+       "audio": "assets/stories/xiao_li_saturday/audio/s12_1.mp3"
+      },
+      {
+       "zh": "她们学了两个小时，小月都听懂了。",
+       "py": "Tāmen xué le liǎng gè xiǎoshí, Xiǎo Yuè dōu tīngdǒng le.",
+       "fa": "دو ساعت با هم درس خواندند و شیائو یوئه همه را فهمید.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s12_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "没关系",
+       "py": "méiguānxi",
+       "fa": "اشکالی ندارد"
+      },
+      {
+       "zh": "学习",
+       "py": "xuéxí",
+       "fa": "درس خواندن"
+      },
+      {
+       "zh": "听懂",
+       "py": "tīngdǒng",
+       "fa": "شنیدن و فهمیدن"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "image": "assets/stories/xiao_li_saturday/scene_13.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa13.mp3",
+     "sentences": [
+      {
+       "zh": "晚上，小月的病好多了。",
+       "py": "Wǎnshang, Xiǎo Yuè de bìng hǎo duō le.",
+       "fa": "شب، حال شیائو یوئه خیلی بهتر شد.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s13_1.mp3"
+      },
+      {
+       "zh": "她们没有去看湖，可是从窗户能看见又大又圆的月亮。",
+       "py": "Tāmen méiyǒu qù kàn hú, kěshì cóng chuānghu néng kànjiàn yòu dà yòu yuán de yuèliang.",
+       "fa": "به تماشای دریاچه نرفتند، اما از پنجره ماهِ بزرگ و گِرد پیدا بود.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s13_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "晚上",
+       "py": "wǎnshang",
+       "fa": "شب"
+      },
+      {
+       "zh": "窗户",
+       "py": "chuānghu",
+       "fa": "پنجره"
+      },
+      {
+       "zh": "月亮",
+       "py": "yuèliang",
+       "fa": "ماه"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "image": "assets/stories/xiao_li_saturday/scene_14.webp",
+     "fa_audio": "assets/stories/xiao_li_saturday/audio/fa14.mp3",
+     "sentences": [
+      {
+       "zh": "回家的路上，小丽想：今天我没有做我想做的事，可是我很快乐。",
+       "py": "Huíjiā de lùshang, Xiǎo Lì xiǎng: jīntiān wǒ méiyǒu zuò wǒ xiǎng zuò de shì, kěshì wǒ hěn kuàilè.",
+       "fa": "در راه خانه، شیائو لی فکر کرد: امروز کاری را که می‌خواستم نکردم، اما خیلی شادم.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s14_1.mp3"
+      },
+      {
+       "zh": "帮助朋友，自己也快乐。",
+       "py": "Bāngzhù péngyou, zìjǐ yě kuàilè.",
+       "fa": "کمک به دوست، خود آدم را هم شاد می‌کند.",
+       "audio": "assets/stories/xiao_li_saturday/audio/s14_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "回家",
+       "py": "huíjiā",
+       "fa": "به خانه برگشتن"
+      },
+      {
+       "zh": "快乐",
+       "py": "kuàilè",
+       "fa": "شاد"
+      },
+      {
+       "zh": "帮助",
+       "py": "bāngzhù",
+       "fa": "کمک کردن"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "星期六早上，小丽做了什么？",
+     "py": "Xīngqīliù zǎoshang, Xiǎo Lì zuò le shénme?",
+     "fa": "صبحِ شنبه، شیائو لی چه کرد؟",
+     "options": [
+      {
+       "zh": "喝茶、看书",
+       "py": "hē chá, kàn shū",
+       "fa": "چای نوشید و کتاب خواند"
+      },
+      {
+       "zh": "去学校",
+       "py": "qù xuéxiào",
+       "fa": "به مدرسه رفت"
+      },
+      {
+       "zh": "去看湖",
+       "py": "qù kàn hú",
+       "fa": "به تماشای دریاچه رفت"
+      }
+     ]
+    },
+    {
+     "zh": "谁给小丽打了电话？",
+     "py": "Shuí gěi Xiǎo Lì dǎ le diànhuà?",
+     "fa": "چه کسی به شیائو لی زنگ زد؟",
+     "options": [
+      {
+       "zh": "小月的妈妈",
+       "py": "Xiǎo Yuè de māma",
+       "fa": "مادر شیائو یوئه"
+      },
+      {
+       "zh": "小月",
+       "py": "Xiǎo Yuè",
+       "fa": "شیائو یوئه"
+      },
+      {
+       "zh": "老师",
+       "py": "lǎoshī",
+       "fa": "معلم"
+      }
+     ]
+    },
+    {
+     "zh": "小丽给小月带了什么？",
+     "py": "Xiǎo Lì gěi Xiǎo Yuè dài le shénme?",
+     "fa": "شیائو لی برای شیائو یوئه چه برد؟",
+     "options": [
+      {
+       "zh": "水果和热汤",
+       "py": "shuǐguǒ hé rè tāng",
+       "fa": "میوه و سوپ داغ"
+      },
+      {
+       "zh": "一本新书",
+       "py": "yì běn xīn shū",
+       "fa": "یک کتاب تازه"
+      },
+      {
+       "zh": "一杯茶",
+       "py": "yì bēi chá",
+       "fa": "یک لیوان چای"
+      }
+     ]
+    },
+    {
+     "zh": "下午，她们还做了什么？",
+     "py": "Xiàwǔ, tāmen hái zuò le shénme?",
+     "fa": "بعدازظهر دیگر چه کردند؟",
+     "options": [
+      {
+       "zh": "一起学习汉语",
+       "py": "yìqǐ xuéxí Hànyǔ",
+       "fa": "با هم چینی خواندند"
+      },
+      {
+       "zh": "去看湖",
+       "py": "qù kàn hú",
+       "fa": "به تماشای دریاچه رفت"
+      },
+      {
+       "zh": "去商店",
+       "py": "qù shāngdiàn",
+       "fa": "به مغازه رفتند"
+      }
+     ]
+    },
+    {
+     "zh": "这个故事告诉我们什么？",
+     "py": "Zhège gùshi gàosu wǒmen shénme?",
+     "fa": "این داستان به ما چه می‌گوید؟",
+     "options": [
+      {
+       "zh": "帮助朋友，自己也快乐",
+       "py": "bāngzhù péngyou, zìjǐ yě kuàilè",
+       "fa": "کمک به دوست، خود آدم را هم شاد می‌کند"
+      },
+      {
+       "zh": "星期六要多休息",
+       "py": "xīngqīliù yào duō xiūxi",
+       "fa": "شنبه باید بیشتر استراحت کرد"
+      },
+      {
+       "zh": "下雨不要出门",
+       "py": "xiàyǔ búyào chūmén",
+       "fa": "وقت باران نباید بیرون رفت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiao_li_kitten",
+   "zh": "小丽和小猫",
+   "py": "Xiǎo Lì hé xiǎomāo",
+   "fa": "شیائو لی و بچه‌گربه",
+   "en": "Xiao Li and the kitten",
+   "level": "HSK 1–2",
+   "moral": {
+    "zh": "爱，就是想一想别人真正需要什么。",
+    "py": "Ài, jiù shì xiǎng yi xiǎng biérén zhēnzhèng xūyào shénme.",
+    "fa": "دوست داشتن یعنی فکر کنی دیگری واقعاً به چه چیزی نیاز دارد."
+   },
+   "cover": "assets/stories/xiao_li_kitten/scene_01.webp",
+   "aspect": 2.2,
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/xiao_li_kitten/scene_01.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "星期天早上，小丽去公园跑步。",
+       "py": "Xīngqītiān zǎoshang, Xiǎo Lì qù gōngyuán pǎobù.",
+       "fa": "صبحِ یکشنبه، شیائو لی برای دویدن به پارک رفت.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "星期天",
+       "py": "xīngqītiān",
+       "fa": "یکشنبه"
+      },
+      {
+       "zh": "公园",
+       "py": "gōngyuán",
+       "fa": "پارک"
+      },
+      {
+       "zh": "跑步",
+       "py": "pǎobù",
+       "fa": "دویدن"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/xiao_li_kitten/scene_02.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "她听见树下有一个很小的声音：“喵——喵——”",
+       "py": "Tā tīngjiàn shù xià yǒu yí gè hěn xiǎo de shēngyīn: “Miāo — miāo —”",
+       "fa": "زیر درخت صدای خیلی آرامی شنید: «میو... میو...»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "听见",
+       "py": "tīngjiàn",
+       "fa": "شنیدن"
+      },
+      {
+       "zh": "树",
+       "py": "shù",
+       "fa": "درخت"
+      },
+      {
+       "zh": "声音",
+       "py": "shēngyīn",
+       "fa": "صدا"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/xiao_li_kitten/scene_03.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "树下有一只白色的小猫。",
+       "py": "Shù xià yǒu yì zhī báisè de xiǎomāo.",
+       "fa": "زیر درخت یک بچه‌گربه‌ی سفید بود.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s03_1.mp3"
+      },
+      {
+       "zh": "它很小，也很瘦。",
+       "py": "Tā hěn xiǎo, yě hěn shòu.",
+       "fa": "خیلی کوچک بود و لاغر هم بود.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s03_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "只",
+       "py": "zhī",
+       "fa": "واحد شمارش حیوان"
+      },
+      {
+       "zh": "白色",
+       "py": "báisè",
+       "fa": "سفید"
+      },
+      {
+       "zh": "瘦",
+       "py": "shòu",
+       "fa": "لاغر"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/xiao_li_kitten/scene_04.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "小猫找不到妈妈了，一直轻轻地叫。",
+       "py": "Xiǎomāo zhǎo bu dào māma le, yìzhí qīngqīng de jiào.",
+       "fa": "بچه‌گربه مادرش را پیدا نمی‌کرد و مدام آرام صدا می‌زد.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "找不到",
+       "py": "zhǎo bu dào",
+       "fa": "پیدا نکردن"
+      },
+      {
+       "zh": "一直",
+       "py": "yìzhí",
+       "fa": "مدام؛ پیوسته"
+      },
+      {
+       "zh": "叫",
+       "py": "jiào",
+       "fa": "صدا زدن"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/xiao_li_kitten/scene_05.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "小丽想：“它太可爱了！我带它回家吧。”",
+       "py": "Xiǎo Lì xiǎng: “Tā tài kě'ài le! Wǒ dài tā huí jiā ba.”",
+       "fa": "شیائو لی با خودش گفت: «خیلی بانمک است! ببرمش خانه.»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "可爱",
+       "py": "kě'ài",
+       "fa": "بانمک؛ دوست‌داشتنی"
+      },
+      {
+       "zh": "带",
+       "py": "dài",
+       "fa": "با خود بردن"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/xiao_li_kitten/scene_06.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "这时候，一位老奶奶走过来。",
+       "py": "Zhè shíhou, yí wèi lǎonǎinai zǒu guòlái.",
+       "fa": "در همین وقت، مادربزرگی جلو آمد.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s06_1.mp3"
+      },
+      {
+       "zh": "她说：“孩子，先别带它走。它的妈妈可能就在附近。”",
+       "py": "Tā shuō: “Háizi, xiān bié dài tā zǒu. Tā de māma kěnéng jiù zài fùjìn.”",
+       "fa": "گفت: «بچه‌جان، فعلاً نبرش. شاید مادرش همین نزدیکی باشد.»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s06_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "老奶奶",
+       "py": "lǎonǎinai",
+       "fa": "مادربزرگ؛ پیرزن"
+      },
+      {
+       "zh": "可能",
+       "py": "kěnéng",
+       "fa": "شاید"
+      },
+      {
+       "zh": "附近",
+       "py": "fùjìn",
+       "fa": "نزدیکی"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/xiao_li_kitten/scene_07.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "小丽问：“如果它的妈妈不回来，怎么办呢？”",
+       "py": "Xiǎo Lì wèn: “Rúguǒ tā de māma bù huílái, zěnmebàn ne?”",
+       "fa": "شیائو لی پرسید: «اگر مادرش برنگردد، چه کنیم؟»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "如果",
+       "py": "rúguǒ",
+       "fa": "اگر"
+      },
+      {
+       "zh": "回来",
+       "py": "huílái",
+       "fa": "برگشتن"
+      },
+      {
+       "zh": "怎么办",
+       "py": "zěnmebàn",
+       "fa": "چه باید کرد"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/xiao_li_kitten/scene_08.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "老奶奶说：“我们先等一等。小猫最需要的是妈妈，不是新家。”",
+       "py": "Lǎonǎinai shuō: “Wǒmen xiān děng yi děng. Xiǎomāo zuì xūyào de shì māma, bú shì xīn jiā.”",
+       "fa": "مادربزرگ گفت: «اول کمی صبر کنیم. چیزی که بچه‌گربه بیشتر از همه لازم دارد مادرش است، نه خانه‌ی تازه.»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s08_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "等",
+       "py": "děng",
+       "fa": "صبر کردن؛ منتظر ماندن"
+      },
+      {
+       "zh": "需要",
+       "py": "xūyào",
+       "fa": "نیاز داشتن"
+      },
+      {
+       "zh": "新家",
+       "py": "xīn jiā",
+       "fa": "خانه‌ی تازه"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/xiao_li_kitten/scene_09.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "天阴了，开始下雨。",
+       "py": "Tiān yīn le, kāishǐ xiàyǔ.",
+       "fa": "هوا ابری شد و باران گرفت.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s09_1.mp3"
+      },
+      {
+       "zh": "小丽打开雨伞，让小猫在伞下面。",
+       "py": "Xiǎo Lì dǎkāi yǔsǎn, ràng xiǎomāo zài sǎn xiàmiàn.",
+       "fa": "شیائو لی چترش را باز کرد و بچه‌گربه را زیر چتر نگه داشت.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s09_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "阴",
+       "py": "yīn",
+       "fa": "ابری"
+      },
+      {
+       "zh": "雨伞",
+       "py": "yǔsǎn",
+       "fa": "چتر"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/xiao_li_kitten/scene_10.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa10.mp3",
+     "sentences": [
+      {
+       "zh": "她们等了一个多小时。",
+       "py": "Tāmen děng le yí gè duō xiǎoshí.",
+       "fa": "بیش از یک ساعت منتظر ماندند.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s10_1.mp3"
+      },
+      {
+       "zh": "小丽的衣服都湿了，可是她没有走。",
+       "py": "Xiǎo Lì de yīfu dōu shī le, kěshì tā méiyǒu zǒu.",
+       "fa": "لباس‌های شیائو لی خیس شد، اما او نرفت.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s10_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "小时",
+       "py": "xiǎoshí",
+       "fa": "ساعت (مدت)"
+      },
+      {
+       "zh": "衣服",
+       "py": "yīfu",
+       "fa": "لباس"
+      },
+      {
+       "zh": "湿",
+       "py": "shī",
+       "fa": "خیس"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "image": "assets/stories/xiao_li_kitten/scene_11.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa11.mp3",
+     "sentences": [
+      {
+       "zh": "忽然，草里跑出来一只大白猫。",
+       "py": "Hūrán, cǎo lǐ pǎo chūlái yì zhī dà bái māo.",
+       "fa": "ناگهان یک گربه‌ی سفید بزرگ از لای علف‌ها بیرون دوید.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s11_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "忽然",
+       "py": "hūrán",
+       "fa": "ناگهان"
+      },
+      {
+       "zh": "草",
+       "py": "cǎo",
+       "fa": "علف"
+      },
+      {
+       "zh": "跑出来",
+       "py": "pǎo chūlái",
+       "fa": "دوان‌دوان بیرون آمدن"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "image": "assets/stories/xiao_li_kitten/scene_12.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa12.mp3",
+     "sentences": [
+      {
+       "zh": "小猫一下子跑到妈妈身边。",
+       "py": "Xiǎomāo yíxiàzi pǎo dào māma shēnbiān.",
+       "fa": "بچه‌گربه یک‌باره به‌سوی مادرش دوید.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s12_1.mp3"
+      },
+      {
+       "zh": "猫妈妈轻轻地舔它的头。",
+       "py": "Māo māma qīngqīng de tiǎn tā de tóu.",
+       "fa": "گربه‌ی مادر آرام سرش را لیسید.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s12_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "一下子",
+       "py": "yíxiàzi",
+       "fa": "یک‌باره"
+      },
+      {
+       "zh": "身边",
+       "py": "shēnbiān",
+       "fa": "کنارِ"
+      },
+      {
+       "zh": "舔",
+       "py": "tiǎn",
+       "fa": "لیسیدن"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "image": "assets/stories/xiao_li_kitten/scene_13.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa13.mp3",
+     "sentences": [
+      {
+       "zh": "小丽开心地笑了。",
+       "py": "Xiǎo Lì kāixīn de xiào le.",
+       "fa": "شیائو لی با خوشحالی خندید.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s13_1.mp3"
+      },
+      {
+       "zh": "老奶奶说：“孩子，你今天做了一件好事。”",
+       "py": "Lǎonǎinai shuō: “Háizi, nǐ jīntiān zuò le yí jiàn hǎo shì.”",
+       "fa": "مادربزرگ گفت: «بچه‌جان، امروز کار خوبی کردی.»",
+       "audio": "assets/stories/xiao_li_kitten/audio/s13_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "开心",
+       "py": "kāixīn",
+       "fa": "خوشحال"
+      },
+      {
+       "zh": "件",
+       "py": "jiàn",
+       "fa": "واحد شمارش کار و چیز"
+      },
+      {
+       "zh": "好事",
+       "py": "hǎo shì",
+       "fa": "کار خوب"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "image": "assets/stories/xiao_li_kitten/scene_14.webp",
+     "fa_audio": "assets/stories/xiao_li_kitten/audio/fa14.mp3",
+     "sentences": [
+      {
+       "zh": "回家的路上，小丽明白了：爱一个东西，不一定要把它带回家。",
+       "py": "Huíjiā de lùshang, Xiǎo Lì míngbai le: ài yí gè dōngxi, bù yídìng yào bǎ tā dài huí jiā.",
+       "fa": "در راه خانه، شیائو لی فهمید: دوست داشتنِ چیزی لازم نیست به معنی بردنش به خانه باشد.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s14_1.mp3"
+      },
+      {
+       "zh": "爱，就是想一想别人真正需要什么。",
+       "py": "Ài, jiù shì xiǎng yi xiǎng biérén zhēnzhèng xūyào shénme.",
+       "fa": "دوست داشتن یعنی فکر کنی دیگری واقعاً به چه چیزی نیاز دارد.",
+       "audio": "assets/stories/xiao_li_kitten/audio/s14_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "明白",
+       "py": "míngbai",
+       "fa": "فهمیدن"
+      },
+      {
+       "zh": "不一定",
+       "py": "bù yídìng",
+       "fa": "لزوماً نه"
+      },
+      {
+       "zh": "真正",
+       "py": "zhēnzhèng",
+       "fa": "واقعی؛ واقعاً"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "小丽在哪儿看见了小猫？",
+     "py": "Xiǎo Lì zài nǎr kànjiàn le xiǎomāo?",
+     "fa": "شیائو لی بچه‌گربه را کجا دید؟",
+     "options": [
+      {
+       "zh": "公园的树下",
+       "py": "gōngyuán de shù xià",
+       "fa": "زیر درختی در پارک"
+      },
+      {
+       "zh": "学校里",
+       "py": "xuéxiào lǐ",
+       "fa": "در مدرسه"
+      },
+      {
+       "zh": "家门口",
+       "py": "jiā ménkǒu",
+       "fa": "دمِ در خانه"
+      }
+     ]
+    },
+    {
+     "zh": "小丽最先想做什么？",
+     "py": "Xiǎo Lì zuì xiān xiǎng zuò shénme?",
+     "fa": "شیائو لی اول می‌خواست چه کند؟",
+     "options": [
+      {
+       "zh": "带小猫回家",
+       "py": "dài xiǎomāo huíjiā",
+       "fa": "بچه‌گربه را به خانه ببرد"
+      },
+      {
+       "zh": "给小猫买吃的",
+       "py": "gěi xiǎomāo mǎi chī de",
+       "fa": "برای بچه‌گربه غذا بخرد"
+      },
+      {
+       "zh": "马上走",
+       "py": "mǎshàng zǒu",
+       "fa": "فوراً برود"
+      }
+     ]
+    },
+    {
+     "zh": "老奶奶说小猫最需要什么？",
+     "py": "Lǎonǎinai shuō xiǎomāo zuì xūyào shénme?",
+     "fa": "مادربزرگ گفت بچه‌گربه بیشتر از همه چه می‌خواهد؟",
+     "options": [
+      {
+       "zh": "妈妈",
+       "py": "māma",
+       "fa": "مادرش"
+      },
+      {
+       "zh": "新家",
+       "py": "xīn jiā",
+       "fa": "خانه‌ی تازه"
+      },
+      {
+       "zh": "雨伞",
+       "py": "yǔsǎn",
+       "fa": "چتر"
+      }
+     ]
+    },
+    {
+     "zh": "下雨的时候，小丽做了什么？",
+     "py": "Xiàyǔ de shíhou, Xiǎo Lì zuò le shénme?",
+     "fa": "وقتی باران آمد، شیائو لی چه کرد؟",
+     "options": [
+      {
+       "zh": "打开雨伞，和小猫一起等",
+       "py": "dǎkāi yǔsǎn, hé xiǎomāo yìqǐ děng",
+       "fa": "چتر را باز کرد و همراه بچه‌گربه منتظر ماند"
+      },
+      {
+       "zh": "跑回家",
+       "py": "pǎo huíjiā",
+       "fa": "به خانه دوید"
+      },
+      {
+       "zh": "把小猫带走",
+       "py": "bǎ xiǎomāo dài zǒu",
+       "fa": "بچه‌گربه را برد"
+      }
+     ]
+    },
+    {
+     "zh": "这个故事告诉我们什么？",
+     "py": "Zhège gùshi gàosu wǒmen shénme?",
+     "fa": "این داستان به ما چه می‌گوید؟",
+     "options": [
+      {
+       "zh": "爱，就是想一想别人真正需要什么",
+       "py": "ài, jiù shì xiǎng yi xiǎng biérén zhēnzhèng xūyào shénme",
+       "fa": "دوست داشتن یعنی فکر کنی دیگری واقعاً چه نیاز دارد"
+      },
+      {
+       "zh": "小猫很可爱",
+       "py": "xiǎomāo hěn kě'ài",
+       "fa": "بچه‌گربه بانمک است"
+      },
+      {
+       "zh": "下雨天不要去公园",
+       "py": "xiàyǔ tiān búyào qù gōngyuán",
+       "fa": "روز بارانی نباید به پارک رفت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xiao_ming_school",
+   "zh": "小明去学校",
+   "py": "Xiǎo Míng qù xuéxiào",
+   "fa": "شیائو مینگ به مدرسه می‌رود",
+   "en": "Xiao Ming goes to school",
+   "level": "HSK 1–2",
+   "moral": {
+    "zh": "做对的事，比不迟到更重要。",
+    "py": "Zuò duì de shì, bǐ bù chídào gèng zhòngyào.",
+    "fa": "کار درست کردن، از دیر نرسیدن مهم‌تر است."
+   },
+   "cover": "assets/stories/xiao_ming_school/scene_01.webp",
+   "aspect": 2.2,
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/xiao_ming_school/scene_01.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "星期一早上，小明背着新书包去学校。",
+       "py": "Xīngqīyī zǎoshang, Xiǎo Míng bèi zhe xīn shūbāo qù xuéxiào.",
+       "fa": "صبحِ دوشنبه، شیائو مینگ کیف مدرسه‌ی نویش را به دوش انداخت و به مدرسه رفت.",
+       "audio": "assets/stories/xiao_ming_school/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "星期一",
+       "py": "xīngqīyī",
+       "fa": "دوشنبه"
+      },
+      {
+       "zh": "背",
+       "py": "bèi",
+       "fa": "به دوش گرفتن"
+      },
+      {
+       "zh": "书包",
+       "py": "shūbāo",
+       "fa": "کیف مدرسه"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/xiao_ming_school/scene_02.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "书包里有书、本子和一瓶水。",
+       "py": "Shūbāo lǐ yǒu shū, běnzi hé yì píng shuǐ.",
+       "fa": "در کیفش کتاب، دفتر و یک بطری آب بود.",
+       "audio": "assets/stories/xiao_ming_school/audio/s02_1.mp3"
+      },
+      {
+       "zh": "他走得很快，因为八点要上课。",
+       "py": "Tā zǒu de hěn kuài, yīnwèi bā diǎn yào shàngkè.",
+       "fa": "تند راه می‌رفت، چون ساعت هشت کلاس شروع می‌شد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s02_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "本子",
+       "py": "běnzi",
+       "fa": "دفتر"
+      },
+      {
+       "zh": "瓶",
+       "py": "píng",
+       "fa": "بطری"
+      },
+      {
+       "zh": "上课",
+       "py": "shàngkè",
+       "fa": "سر کلاس رفتن"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/xiao_ming_school/scene_03.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "在路上，他看见地上有一个黑色的钱包。",
+       "py": "Zài lùshang, tā kànjiàn dìshàng yǒu yí gè hēisè de qiánbāo.",
+       "fa": "در راه، روی زمین یک کیف پول سیاه دید.",
+       "audio": "assets/stories/xiao_ming_school/audio/s03_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "地上",
+       "py": "dìshàng",
+       "fa": "روی زمین"
+      },
+      {
+       "zh": "黑色",
+       "py": "hēisè",
+       "fa": "سیاه"
+      },
+      {
+       "zh": "钱包",
+       "py": "qiánbāo",
+       "fa": "کیف پول"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/xiao_ming_school/scene_04.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "他打开钱包，里面有很多钱，还有一张写着电话号码的卡片。",
+       "py": "Tā dǎkāi qiánbāo, lǐmiàn yǒu hěn duō qián, hái yǒu yì zhāng xiě zhe diànhuà hàomǎ de kǎpiàn.",
+       "fa": "کیف را باز کرد؛ داخلش پول زیادی بود و یک کارت که شماره‌ی تلفن رویش نوشته شده بود.",
+       "audio": "assets/stories/xiao_ming_school/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "打开",
+       "py": "dǎkāi",
+       "fa": "باز کردن"
+      },
+      {
+       "zh": "电话号码",
+       "py": "diànhuà hàomǎ",
+       "fa": "شماره‌ی تلفن"
+      },
+      {
+       "zh": "卡片",
+       "py": "kǎpiàn",
+       "fa": "کارت"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/xiao_ming_school/scene_05.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "小明想：“如果我等丢钱包的人，我就会迟到。老师会不高兴。”",
+       "py": "Xiǎo Míng xiǎng: “Rúguǒ wǒ děng diū qiánbāo de rén, wǒ jiù huì chídào. Lǎoshī huì bù gāoxìng.”",
+       "fa": "شیائو مینگ فکر کرد: «اگر منتظر صاحب کیف بمانم، دیر می‌رسم. معلم ناراحت می‌شود.»",
+       "audio": "assets/stories/xiao_ming_school/audio/s05_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "丢",
+       "py": "diū",
+       "fa": "گم کردن"
+      },
+      {
+       "zh": "迟到",
+       "py": "chídào",
+       "fa": "دیر رسیدن"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/xiao_ming_school/scene_06.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "他又想：“丢钱包的人一定很着急。”",
+       "py": "Tā yòu xiǎng: “Diū qiánbāo de rén yídìng hěn zháojí.”",
+       "fa": "بعد فکر کرد: «کسی که کیفش را گم کرده حتماً خیلی نگران است.»",
+       "audio": "assets/stories/xiao_ming_school/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "一定",
+       "py": "yídìng",
+       "fa": "حتماً"
+      },
+      {
+       "zh": "着急",
+       "py": "zháojí",
+       "fa": "نگران؛ دستپاچه"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/xiao_ming_school/scene_07.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "他走进旁边的商店，请店里的阿姨帮他打电话。",
+       "py": "Tā zǒujìn pángbiān de shāngdiàn, qǐng diànlǐ de āyí bāng tā dǎ diànhuà.",
+       "fa": "به مغازه‌ی کناری رفت و از خانمِ فروشنده خواست برایش تلفن بزند.",
+       "audio": "assets/stories/xiao_ming_school/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "旁边",
+       "py": "pángbiān",
+       "fa": "کنار"
+      },
+      {
+       "zh": "阿姨",
+       "py": "āyí",
+       "fa": "خانم (خطاب محترمانه)"
+      },
+      {
+       "zh": "打电话",
+       "py": "dǎ diànhuà",
+       "fa": "تلفن زدن"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/xiao_ming_school/scene_08.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "十分钟以后，一位先生跑了过来。",
+       "py": "Shí fēnzhōng yǐhòu, yí wèi xiānsheng pǎo le guòlái.",
+       "fa": "ده دقیقه بعد، آقایی دوان‌دوان آمد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s08_1.mp3"
+      },
+      {
+       "zh": "他的头上都是汗。",
+       "py": "Tā de tóu shang dōu shì hàn.",
+       "fa": "سرتاپایش عرق کرده بود.",
+       "audio": "assets/stories/xiao_ming_school/audio/s08_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "分钟",
+       "py": "fēnzhōng",
+       "fa": "دقیقه"
+      },
+      {
+       "zh": "以后",
+       "py": "yǐhòu",
+       "fa": "بعد از"
+      },
+      {
+       "zh": "先生",
+       "py": "xiānsheng",
+       "fa": "آقا"
+      },
+      {
+       "zh": "汗",
+       "py": "hàn",
+       "fa": "عرق"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/xiao_ming_school/scene_09.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "先生看见钱包，说：“太谢谢你了！这是我妈妈看病的钱。”",
+       "py": "Xiānsheng kànjiàn qiánbāo, shuō: “Tài xièxie nǐ le! Zhè shì wǒ māma kànbìng de qián.”",
+       "fa": "آقا تا کیف را دید گفت: «خیلی از تو ممنونم! این پولِ درمانِ مادرم است.»",
+       "audio": "assets/stories/xiao_ming_school/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "谢谢",
+       "py": "xièxie",
+       "fa": "ممنون"
+      },
+      {
+       "zh": "看病",
+       "py": "kànbìng",
+       "fa": "به پزشک رفتن؛ درمان"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/xiao_ming_school/scene_10.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa10.mp3",
+     "sentences": [
+      {
+       "zh": "小明到学校的时候，已经八点半了。",
+       "py": "Xiǎo Míng dào xuéxiào de shíhou, yǐjīng bā diǎn bàn le.",
+       "fa": "وقتی شیائو مینگ به مدرسه رسید، ساعت هشت و نیم شده بود.",
+       "audio": "assets/stories/xiao_ming_school/audio/s10_1.mp3"
+      },
+      {
+       "zh": "他迟到了。",
+       "py": "Tā chídào le.",
+       "fa": "دیر رسیده بود.",
+       "audio": "assets/stories/xiao_ming_school/audio/s10_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "已经",
+       "py": "yǐjīng",
+       "fa": "دیگر؛ تا حالا"
+      },
+      {
+       "zh": "半",
+       "py": "bàn",
+       "fa": "نیم"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "image": "assets/stories/xiao_ming_school/scene_11.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa11.mp3",
+     "sentences": [
+      {
+       "zh": "老师问他：“你为什么迟到？”",
+       "py": "Lǎoshī wèn tā: “Nǐ wèishénme chídào?”",
+       "fa": "معلم از او پرسید: «چرا دیر آمدی؟»",
+       "audio": "assets/stories/xiao_ming_school/audio/s11_1.mp3"
+      },
+      {
+       "zh": "小明把路上的事告诉了老师。",
+       "py": "Xiǎo Míng bǎ lùshang de shì gàosu le lǎoshī.",
+       "fa": "شیائو مینگ ماجرای راه را برای معلم تعریف کرد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s11_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "为什么",
+       "py": "wèishénme",
+       "fa": "چرا"
+      },
+      {
+       "zh": "告诉",
+       "py": "gàosu",
+       "fa": "گفتن؛ خبر دادن"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "image": "assets/stories/xiao_ming_school/scene_12.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa12.mp3",
+     "sentences": [
+      {
+       "zh": "老师没有生气。",
+       "py": "Lǎoshī méiyǒu shēngqì.",
+       "fa": "معلم عصبانی نشد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s12_1.mp3"
+      },
+      {
+       "zh": "她对同学们说：“小明今天迟到了，可是他做了一件对的事。”",
+       "py": "Tā duì tóngxuémen shuō: “Xiǎo Míng jīntiān chídào le, kěshì tā zuò le yí jiàn duì de shì.”",
+       "fa": "به بچه‌های کلاس گفت: «شیائو مینگ امروز دیر آمد، اما کار درستی کرد.»",
+       "audio": "assets/stories/xiao_ming_school/audio/s12_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "生气",
+       "py": "shēngqì",
+       "fa": "عصبانی شدن"
+      },
+      {
+       "zh": "同学",
+       "py": "tóngxué",
+       "fa": "هم‌کلاسی"
+      },
+      {
+       "zh": "对",
+       "py": "duì",
+       "fa": "درست"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "image": "assets/stories/xiao_ming_school/scene_13.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa13.mp3",
+     "sentences": [
+      {
+       "zh": "下午，那位先生给学校送来了一封感谢信。",
+       "py": "Xiàwǔ, nà wèi xiānsheng gěi xuéxiào sòng lái le yì fēng gǎnxièxìn.",
+       "fa": "بعدازظهر، همان آقا یک نامه‌ی تشکر برای مدرسه فرستاد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s13_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "送",
+       "py": "sòng",
+       "fa": "فرستادن؛ آوردن"
+      },
+      {
+       "zh": "封",
+       "py": "fēng",
+       "fa": "واحد شمارش نامه"
+      },
+      {
+       "zh": "感谢信",
+       "py": "gǎnxièxìn",
+       "fa": "نامه‌ی تشکر"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "image": "assets/stories/xiao_ming_school/scene_14.webp",
+     "fa_audio": "assets/stories/xiao_ming_school/audio/fa14.mp3",
+     "sentences": [
+      {
+       "zh": "小明很高兴。",
+       "py": "Xiǎo Míng hěn gāoxìng.",
+       "fa": "شیائو مینگ خیلی خوشحال شد.",
+       "audio": "assets/stories/xiao_ming_school/audio/s14_1.mp3"
+      },
+      {
+       "zh": "他知道了：做对的事，比不迟到更重要。",
+       "py": "Tā zhīdào le: zuò duì de shì, bǐ bù chídào gèng zhòngyào.",
+       "fa": "فهمید: کار درست کردن، از دیر نرسیدن مهم‌تر است.",
+       "audio": "assets/stories/xiao_ming_school/audio/s14_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "高兴",
+       "py": "gāoxìng",
+       "fa": "خوشحال"
+      },
+      {
+       "zh": "知道",
+       "py": "zhīdào",
+       "fa": "دانستن"
+      },
+      {
+       "zh": "重要",
+       "py": "zhòngyào",
+       "fa": "مهم"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "小明在路上看见了什么？",
+     "py": "Xiǎo Míng zài lùshang kànjiàn le shénme?",
+     "fa": "شیائو مینگ در راه چه دید؟",
+     "options": [
+      {
+       "zh": "一个黑色的钱包",
+       "py": "yí gè hēisè de qiánbāo",
+       "fa": "یک کیف پول سیاه"
+      },
+      {
+       "zh": "一只小猫",
+       "py": "yì zhī xiǎomāo",
+       "fa": "یک بچه‌گربه"
+      },
+      {
+       "zh": "他的老师",
+       "py": "tā de lǎoshī",
+       "fa": "معلمش"
+      }
+     ]
+    },
+    {
+     "zh": "钱包里有什么？",
+     "py": "Qiánbāo lǐ yǒu shénme?",
+     "fa": "داخل کیف چه بود؟",
+     "options": [
+      {
+       "zh": "钱和一张卡片",
+       "py": "qián hé yì zhāng kǎpiàn",
+       "fa": "پول و یک کارت"
+      },
+      {
+       "zh": "书和本子",
+       "py": "shū hé běnzi",
+       "fa": "کتاب و دفتر"
+      },
+      {
+       "zh": "一瓶水",
+       "py": "yì píng shuǐ",
+       "fa": "یک بطری آب"
+      }
+     ]
+    },
+    {
+     "zh": "小明怎么找到了钱包的主人？",
+     "py": "Xiǎo Míng zěnme zhǎodào le qiánbāo de zhǔrén?",
+     "fa": "شیائو مینگ صاحب کیف را چطور پیدا کرد؟",
+     "options": [
+      {
+       "zh": "请商店的阿姨打电话",
+       "py": "qǐng shāngdiàn de āyí dǎ diànhuà",
+       "fa": "از خانم فروشنده خواست تلفن بزند"
+      },
+      {
+       "zh": "去问老师",
+       "py": "qù wèn lǎoshī",
+       "fa": "رفت از معلم پرسید"
+      },
+      {
+       "zh": "在路上大叫",
+       "py": "zài lùshang dà jiào",
+       "fa": "در خیابان داد زد"
+      }
+     ]
+    },
+    {
+     "zh": "老师为什么没有生气？",
+     "py": "Lǎoshī wèishénme méiyǒu shēngqì?",
+     "fa": "چرا معلم عصبانی نشد؟",
+     "options": [
+      {
+       "zh": "因为小明做了一件对的事",
+       "py": "yīnwèi Xiǎo Míng zuò le yí jiàn duì de shì",
+       "fa": "چون شیائو مینگ کار درستی کرده بود"
+      },
+      {
+       "zh": "因为小明没有迟到",
+       "py": "yīnwèi Xiǎo Míng méiyǒu chídào",
+       "fa": "چون شیائو مینگ دیر نکرده بود"
+      },
+      {
+       "zh": "因为老师也迟到了",
+       "py": "yīnwèi lǎoshī yě chídào le",
+       "fa": "چون معلم هم دیر آمده بود"
+      }
+     ]
+    },
+    {
+     "zh": "这个故事告诉我们什么？",
+     "py": "Zhège gùshi gàosu wǒmen shénme?",
+     "fa": "این داستان به ما چه می‌گوید؟",
+     "options": [
+      {
+       "zh": "做对的事，比不迟到更重要",
+       "py": "zuò duì de shì, bǐ bù chídào gèng zhòngyào",
+       "fa": "کار درست از دیر نرسیدن مهم‌تر است"
+      },
+      {
+       "zh": "上学可以迟到",
+       "py": "shàngxué kěyǐ chídào",
+       "fa": "دیر رفتن به مدرسه اشکال ندارد"
+      },
+      {
+       "zh": "钱包要放在书包里",
+       "py": "qiánbāo yào fàng zài shūbāo lǐ",
+       "fa": "کیف پول را باید در کیف مدرسه گذاشت"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yeye_flowers",
+   "zh": "爷爷的花",
+   "py": "Yéye de huā",
+   "fa": "گل‌های پدربزرگ",
+   "en": "Grandpa's flowers",
+   "level": "HSK 1–2",
+   "moral": {
+    "zh": "好东西需要时间，要有耐心。",
+    "py": "Hǎo dōngxi xūyào shíjiān, yào yǒu nàixīn.",
+    "fa": "چیزهای خوب زمان می‌خواهند؛ باید صبور بود."
+   },
+   "cover": "assets/stories/yeye_flowers/scene_01.webp",
+   "aspect": 2.2,
+   "scenes": [
+    {
+     "id": 1,
+     "image": "assets/stories/yeye_flowers/scene_01.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa01.mp3",
+     "sentences": [
+      {
+       "zh": "春天到了，爷爷在院子里种了很多花。",
+       "py": "Chūntiān dào le, yéye zài yuànzi lǐ zhòng le hěn duō huā.",
+       "fa": "بهار رسید و پدربزرگ در حیاط گل‌های زیادی کاشت.",
+       "audio": "assets/stories/yeye_flowers/audio/s01_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "春天",
+       "py": "chūntiān",
+       "fa": "بهار"
+      },
+      {
+       "zh": "院子",
+       "py": "yuànzi",
+       "fa": "حیاط"
+      },
+      {
+       "zh": "种",
+       "py": "zhòng",
+       "fa": "کاشتن"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "image": "assets/stories/yeye_flowers/scene_02.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa02.mp3",
+     "sentences": [
+      {
+       "zh": "小美问：“爷爷，我也可以种花吗？”",
+       "py": "Xiǎo Měi wèn: “Yéye, wǒ yě kěyǐ zhòng huā ma?”",
+       "fa": "شیائو می پرسید: «پدربزرگ، من هم می‌توانم گل بکارم؟»",
+       "audio": "assets/stories/yeye_flowers/audio/s02_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "爷爷",
+       "py": "yéye",
+       "fa": "پدربزرگ"
+      },
+      {
+       "zh": "可以",
+       "py": "kěyǐ",
+       "fa": "می‌شود؛ اجازه داشتن"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "image": "assets/stories/yeye_flowers/scene_03.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa03.mp3",
+     "sentences": [
+      {
+       "zh": "爷爷给了她一颗小小的种子。",
+       "py": "Yéye gěi le tā yì kē xiǎoxiǎo de zhǒngzi.",
+       "fa": "پدربزرگ یک دانه‌ی خیلی کوچک به او داد.",
+       "audio": "assets/stories/yeye_flowers/audio/s03_1.mp3"
+      },
+      {
+       "zh": "他说：“把它种在花盆里，每天给它一点水。”",
+       "py": "Tā shuō: “Bǎ tā zhòng zài huāpén lǐ, měi tiān gěi tā yìdiǎn shuǐ.”",
+       "fa": "گفت: «آن را در گلدان بکار و هر روز کمی آب به آن بده.»",
+       "audio": "assets/stories/yeye_flowers/audio/s03_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "颗",
+       "py": "kē",
+       "fa": "واحد شمارش دانه"
+      },
+      {
+       "zh": "种子",
+       "py": "zhǒngzi",
+       "fa": "دانه؛ بذر"
+      },
+      {
+       "zh": "花盆",
+       "py": "huāpén",
+       "fa": "گلدان"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "image": "assets/stories/yeye_flowers/scene_04.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa04.mp3",
+     "sentences": [
+      {
+       "zh": "小美很高兴，马上把种子种在了花盆里。",
+       "py": "Xiǎo Měi hěn gāoxìng, mǎshàng bǎ zhǒngzi zhòng zài le huāpén lǐ.",
+       "fa": "شیائو می خوشحال شد و فوراً دانه را در گلدان کاشت.",
+       "audio": "assets/stories/yeye_flowers/audio/s04_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "马上",
+       "py": "mǎshàng",
+       "fa": "فوراً"
+      },
+      {
+       "zh": "高兴",
+       "py": "gāoxìng",
+       "fa": "خوشحال"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "image": "assets/stories/yeye_flowers/scene_05.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa05.mp3",
+     "sentences": [
+      {
+       "zh": "第二天早上，她跑去看花盆。",
+       "py": "Dì'èr tiān zǎoshang, tā pǎo qù kàn huāpén.",
+       "fa": "صبحِ روز بعد، دوان‌دوان رفت سراغ گلدان.",
+       "audio": "assets/stories/yeye_flowers/audio/s05_1.mp3"
+      },
+      {
+       "zh": "可是，花盆里什么也没有。",
+       "py": "Kěshì, huāpén lǐ shénme yě méiyǒu.",
+       "fa": "اما در گلدان هیچ خبری نبود.",
+       "audio": "assets/stories/yeye_flowers/audio/s05_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "第二天",
+       "py": "dì'èr tiān",
+       "fa": "روز بعد"
+      },
+      {
+       "zh": "什么也没有",
+       "py": "shénme yě méiyǒu",
+       "fa": "هیچ چیز نبود"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "image": "assets/stories/yeye_flowers/scene_06.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa06.mp3",
+     "sentences": [
+      {
+       "zh": "第三天、第四天，花盆里还是什么也没有。",
+       "py": "Dìsān tiān, dìsì tiān, huāpén lǐ háishi shénme yě méiyǒu.",
+       "fa": "روز سوم و روز چهارم هم در گلدان هنوز هیچ خبری نبود.",
+       "audio": "assets/stories/yeye_flowers/audio/s06_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "还是",
+       "py": "háishi",
+       "fa": "هنوز هم"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "image": "assets/stories/yeye_flowers/scene_07.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa07.mp3",
+     "sentences": [
+      {
+       "zh": "小美着急了：“爷爷，它是不是死了？我想把它拿出来看看。”",
+       "py": "Xiǎo Měi zháojí le: “Yéye, tā shì bu shì sǐ le? Wǒ xiǎng bǎ tā ná chūlái kànkan.”",
+       "fa": "شیائو می بی‌قرار شد: «پدربزرگ، نکند مرده؟ می‌خواهم درش بیاورم و ببینم.»",
+       "audio": "assets/stories/yeye_flowers/audio/s07_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "着急",
+       "py": "zháojí",
+       "fa": "بی‌قرار؛ نگران"
+      },
+      {
+       "zh": "死",
+       "py": "sǐ",
+       "fa": "مردن"
+      },
+      {
+       "zh": "拿出来",
+       "py": "ná chūlái",
+       "fa": "بیرون آوردن"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "image": "assets/stories/yeye_flowers/scene_08.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa08.mp3",
+     "sentences": [
+      {
+       "zh": "爷爷笑了：“别拿出来。种子在土里，它也在长大。”",
+       "py": "Yéye xiào le: “Bié ná chūlái. Zhǒngzi zài tǔ lǐ, tā yě zài zhǎngdà.”",
+       "fa": "پدربزرگ خندید: «درش نیاور. دانه زیر خاک است و دارد بزرگ می‌شود.»",
+       "audio": "assets/stories/yeye_flowers/audio/s08_1.mp3"
+      },
+      {
+       "zh": "“你看不见，不是因为它没有长。”",
+       "py": "“Nǐ kàn bu jiàn, bú shì yīnwèi tā méiyǒu zhǎng.”",
+       "fa": "«اگر نمی‌بینی‌اش، به این خاطر نیست که رشد نکرده.»",
+       "audio": "assets/stories/yeye_flowers/audio/s08_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "土",
+       "py": "tǔ",
+       "fa": "خاک"
+      },
+      {
+       "zh": "长大",
+       "py": "zhǎngdà",
+       "fa": "بزرگ شدن"
+      },
+      {
+       "zh": "看不见",
+       "py": "kàn bu jiàn",
+       "fa": "دیده نشدن"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "image": "assets/stories/yeye_flowers/scene_09.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa09.mp3",
+     "sentences": [
+      {
+       "zh": "从那天起，小美每天给种子浇水，还跟它说话：“快点长大吧！”",
+       "py": "Cóng nà tiān qǐ, Xiǎo Měi měi tiān gěi zhǒngzi jiāo shuǐ, hái gēn tā shuōhuà: “Kuài diǎn zhǎngdà ba!”",
+       "fa": "از آن روز، شیائو می هر روز به دانه آب می‌داد و با آن حرف می‌زد: «زودتر بزرگ شو!»",
+       "audio": "assets/stories/yeye_flowers/audio/s09_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "浇水",
+       "py": "jiāo shuǐ",
+       "fa": "آب دادن"
+      },
+      {
+       "zh": "说话",
+       "py": "shuōhuà",
+       "fa": "حرف زدن"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "image": "assets/stories/yeye_flowers/scene_10.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa10.mp3",
+     "sentences": [
+      {
+       "zh": "一个星期以后，土里出来了一个小小的绿芽。",
+       "py": "Yí gè xīngqī yǐhòu, tǔ lǐ chūlái le yí gè xiǎoxiǎo de lǜyá.",
+       "fa": "یک هفته بعد، از دل خاک جوانه‌ی سبز کوچکی بیرون آمد.",
+       "audio": "assets/stories/yeye_flowers/audio/s10_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "星期",
+       "py": "xīngqī",
+       "fa": "هفته"
+      },
+      {
+       "zh": "绿",
+       "py": "lǜ",
+       "fa": "سبز"
+      },
+      {
+       "zh": "芽",
+       "py": "yá",
+       "fa": "جوانه"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "image": "assets/stories/yeye_flowers/scene_11.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa11.mp3",
+     "sentences": [
+      {
+       "zh": "小美高兴得跳了起来：“爷爷！你快来看！”",
+       "py": "Xiǎo Měi gāoxìng de tiào le qǐlái: “Yéye! Nǐ kuài lái kàn!”",
+       "fa": "شیائو می از خوشحالی بالا پرید: «پدربزرگ! زود بیا ببین!»",
+       "audio": "assets/stories/yeye_flowers/audio/s11_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "跳",
+       "py": "tiào",
+       "fa": "پریدن"
+      },
+      {
+       "zh": "快",
+       "py": "kuài",
+       "fa": "زود؛ سریع"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "image": "assets/stories/yeye_flowers/scene_12.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa12.mp3",
+     "sentences": [
+      {
+       "zh": "天气越来越热，小芽越长越高，长出了很多叶子。",
+       "py": "Tiānqì yuèláiyuè rè, xiǎo yá yuè zhǎng yuè gāo, zhǎng chū le hěn duō yèzi.",
+       "fa": "هوا هر روز گرم‌تر شد؛ جوانه بلندتر و بلندتر شد و برگ‌های زیادی درآورد.",
+       "audio": "assets/stories/yeye_flowers/audio/s12_1.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "天气",
+       "py": "tiānqì",
+       "fa": "هوا"
+      },
+      {
+       "zh": "越来越",
+       "py": "yuèláiyuè",
+       "fa": "هرچه بیشتر"
+      },
+      {
+       "zh": "叶子",
+       "py": "yèzi",
+       "fa": "برگ"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "image": "assets/stories/yeye_flowers/scene_13.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa13.mp3",
+     "sentences": [
+      {
+       "zh": "夏天的一个早上，花开了。",
+       "py": "Xiàtiān de yí gè zǎoshang, huā kāi le.",
+       "fa": "یک صبحِ تابستان، گل باز شد.",
+       "audio": "assets/stories/yeye_flowers/audio/s13_1.mp3"
+      },
+      {
+       "zh": "那是一朵很红很红的花。",
+       "py": "Nà shì yì duǒ hěn hóng hěn hóng de huā.",
+       "fa": "گلی سرخِ سرخ بود.",
+       "audio": "assets/stories/yeye_flowers/audio/s13_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "夏天",
+       "py": "xiàtiān",
+       "fa": "تابستان"
+      },
+      {
+       "zh": "开",
+       "py": "kāi",
+       "fa": "باز شدن (گل)"
+      },
+      {
+       "zh": "朵",
+       "py": "duǒ",
+       "fa": "واحد شمارش گل"
+      },
+      {
+       "zh": "红",
+       "py": "hóng",
+       "fa": "سرخ"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "image": "assets/stories/yeye_flowers/scene_14.webp",
+     "fa_audio": "assets/stories/yeye_flowers/audio/fa14.mp3",
+     "sentences": [
+      {
+       "zh": "爷爷说：“你看，好东西需要时间，要有耐心。”",
+       "py": "Yéye shuō: “Nǐ kàn, hǎo dōngxi xūyào shíjiān, yào yǒu nàixīn.”",
+       "fa": "پدربزرگ گفت: «می‌بینی؟ چیزهای خوب زمان می‌خواهند؛ باید صبور بود.»",
+       "audio": "assets/stories/yeye_flowers/audio/s14_1.mp3"
+      },
+      {
+       "zh": "小美点点头，和爷爷一起看花。",
+       "py": "Xiǎo Měi diǎndiǎn tóu, hé yéye yìqǐ kàn huā.",
+       "fa": "شیائو می سر تکان داد و با پدربزرگ به گل نگاه کرد.",
+       "audio": "assets/stories/yeye_flowers/audio/s14_2.mp3"
+      }
+     ],
+     "words": [
+      {
+       "zh": "时间",
+       "py": "shíjiān",
+       "fa": "زمان"
+      },
+      {
+       "zh": "耐心",
+       "py": "nàixīn",
+       "fa": "صبر"
+      },
+      {
+       "zh": "点点头",
+       "py": "diǎndiǎn tóu",
+       "fa": "سر تکان دادن"
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "zh": "爷爷给了小美什么？",
+     "py": "Yéye gěi le Xiǎo Měi shénme?",
+     "fa": "پدربزرگ به شیائو می چه داد؟",
+     "options": [
+      {
+       "zh": "一颗种子",
+       "py": "yì kē zhǒngzi",
+       "fa": "یک دانه"
+      },
+      {
+       "zh": "一朵花",
+       "py": "yì duǒ huā",
+       "fa": "یک گل"
+      },
+      {
+       "zh": "一个书包",
+       "py": "yí gè shūbāo",
+       "fa": "یک کیف مدرسه"
+      }
+     ]
+    },
+    {
+     "zh": "第二天，花盆里有什么？",
+     "py": "Dì'èr tiān, huāpén lǐ yǒu shénme?",
+     "fa": "روز بعد در گلدان چه بود؟",
+     "options": [
+      {
+       "zh": "什么也没有",
+       "py": "shénme yě méiyǒu",
+       "fa": "هیچ چیز"
+      },
+      {
+       "zh": "一朵红花",
+       "py": "yì duǒ hóng huā",
+       "fa": "یک گل سرخ"
+      },
+      {
+       "zh": "很多叶子",
+       "py": "hěn duō yèzi",
+       "fa": "برگ‌های زیاد"
+      }
+     ]
+    },
+    {
+     "zh": "小美着急的时候，想做什么？",
+     "py": "Xiǎo Měi zháojí de shíhou, xiǎng zuò shénme?",
+     "fa": "وقتی شیائو می بی‌قرار شد، می‌خواست چه کند؟",
+     "options": [
+      {
+       "zh": "把种子拿出来看看",
+       "py": "bǎ zhǒngzi ná chūlái kànkan",
+       "fa": "دانه را بیرون بیاورد و ببیند"
+      },
+      {
+       "zh": "再买一颗种子",
+       "py": "zài mǎi yì kē zhǒngzi",
+       "fa": "یک دانه‌ی دیگر بخرد"
+      },
+      {
+       "zh": "不再浇水",
+       "py": "bú zài jiāo shuǐ",
+       "fa": "دیگر آب ندهد"
+      }
+     ]
+    },
+    {
+     "zh": "花是什么时候开的？",
+     "py": "Huā shì shénme shíhou kāi de?",
+     "fa": "گل کِی باز شد؟",
+     "options": [
+      {
+       "zh": "夏天的一个早上",
+       "py": "xiàtiān de yí gè zǎoshang",
+       "fa": "یک صبحِ تابستان"
+      },
+      {
+       "zh": "第二天早上",
+       "py": "dì'èr tiān zǎoshang",
+       "fa": "صبحِ روز بعد"
+      },
+      {
+       "zh": "春天的晚上",
+       "py": "chūntiān de wǎnshang",
+       "fa": "یک شبِ بهار"
+      }
+     ]
+    },
+    {
+     "zh": "这个故事告诉我们什么？",
+     "py": "Zhège gùshi gàosu wǒmen shénme?",
+     "fa": "این داستان به ما چه می‌گوید؟",
+     "options": [
+      {
+       "zh": "好东西需要时间，要有耐心",
+       "py": "hǎo dōngxi xūyào shíjiān, yào yǒu nàixīn",
+       "fa": "چیزهای خوب زمان می‌خواهند؛ باید صبور بود"
+      },
+      {
+       "zh": "种花很难",
+       "py": "zhòng huā hěn nán",
+       "fa": "گل کاشتن سخت است"
+      },
+      {
+       "zh": "花要每天拿出来看",
+       "py": "huā yào měi tiān ná chūlái kàn",
+       "fa": "گل را باید هر روز بیرون آورد و دید"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

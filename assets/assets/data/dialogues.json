@@ -1,0 +1,830 @@
+{
+ "_about": "Dialogue scenes: each line is said in the voice of its character (one voice per character everywhere); a short Persian narration introduces each scene. Mandarin: Kokoro-82M voices (Apache-2.0); Persian: Piper ganji_adabi (CC0); room tones are synthesized by tool/make_sounds.py --dialogue. The speaker is shown by a light on their place in the picture; there is no lip animation (the pictures are single flat images). Built by tool/build_dialogues.py.",
+ "characters": {
+  "xiaoming": {
+   "zh": "小明",
+   "py": "Xiǎo Míng",
+   "fa": "شیائومینگ",
+   "role_fa": "مرد جوان، مسافر و مشتری",
+   "gender": "male",
+   "age": "جوان (حدود ۲۵ سال)",
+   "voice": "zm_yunxi",
+   "style_fa": "دوستانه و روشن"
+  },
+  "xiaoli": {
+   "zh": "小丽",
+   "py": "Xiǎo Lì",
+   "fa": "شیائولی",
+   "role_fa": "زن جوان، همراه شیائومینگ",
+   "gender": "female",
+   "age": "جوان (حدود ۲۴ سال)",
+   "voice": "zf_xiaoyi",
+   "style_fa": "گرم و پرانرژی"
+  },
+  "waitress": {
+   "zh": "服务员",
+   "py": "fúwùyuán",
+   "fa": "پیشخدمت",
+   "role_fa": "پیشخدمت رستوران",
+   "gender": "female",
+   "age": "جوان",
+   "voice": "zf_xiaobei",
+   "style_fa": "مؤدب و حرفه‌ای"
+  },
+  "seller": {
+   "zh": "老板",
+   "py": "lǎobǎn",
+   "fa": "میوه‌فروش",
+   "role_fa": "صاحب دکه‌ی میوه",
+   "gender": "male",
+   "age": "میان‌سال",
+   "voice": "zm_yunxia",
+   "style_fa": "خوش‌برخورد و بلند"
+  }
+ },
+ "narrator": {
+  "fa": "راوی فارسی",
+  "voice": "piper:fa_IR-ganji_adabi"
+ },
+ "dialogues": [
+  {
+   "id": "restaurant",
+   "zh": "在中国餐厅点餐",
+   "py": "Zài Zhōngguó cāntīng diǎn cān",
+   "fa": "سفارش غذا در رستوران چینی",
+   "level": "HSK 2",
+   "goal_fa": "خوش‌آمدگویی، گفتن تعداد نفرات، پرسیدن غذای پیشنهادی، سفارش غذا و نوشیدنی، پرسیدن قیمت و پرداخت.",
+   "image": "assets/dialogues/restaurant.webp",
+   "aspect": 1.7777777777777777,
+   "ambience": "assets/audio/amb_restaurant.mp3",
+   "cast": {
+    "xiaoming": {
+     "region": [
+      0.18,
+      0.55,
+      0.17,
+      0.45
+     ]
+    },
+    "xiaoli": {
+     "region": [
+      0.4,
+      0.56,
+      0.13,
+      0.36
+     ]
+    },
+    "waitress": {
+     "region": [
+      0.64,
+      0.5,
+      0.17,
+      0.44
+     ]
+    }
+   },
+   "scenes": [
+    {
+     "id": 1,
+     "title_fa": "ورود به رستوران",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "شیائومینگ و شیائولی برای ناهار به یک رستوران چینی آمده‌اند. پیشخدمت به استقبالشان می‌آید.",
+      "audio": "assets/dialogues/restaurant/n01.mp3"
+     },
+     "lines": [
+      {
+       "who": "waitress",
+       "zh": "欢迎光临！几位？",
+       "py": "Huānyíng guānglín! Jǐ wèi?",
+       "fa": "خوش آمدید! چند نفر هستید؟",
+       "audio": "assets/dialogues/restaurant/s01_01_waitress.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "我们两位。",
+       "py": "Wǒmen liǎng wèi.",
+       "fa": "ما دو نفر هستیم.",
+       "audio": "assets/dialogues/restaurant/s01_02_xiaoming.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "好的，请跟我来。",
+       "py": "Hǎo de, qǐng gēn wǒ lái.",
+       "fa": "بسیار خوب، لطفاً با من بیایید.",
+       "audio": "assets/dialogues/restaurant/s01_03_waitress.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "这里很漂亮！",
+       "py": "Zhèlǐ hěn piàoliang!",
+       "fa": "اینجا خیلی زیباست!",
+       "audio": "assets/dialogues/restaurant/s01_04_xiaoli.mp3"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title_fa": "نشستن و دیدن منو",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "سر میز می‌نشینند و پیشخدمت منو را می‌آورد.",
+      "audio": "assets/dialogues/restaurant/n02.mp3"
+     },
+     "lines": [
+      {
+       "who": "waitress",
+       "zh": "请坐，这是菜单。",
+       "py": "Qǐng zuò, zhè shì càidān.",
+       "fa": "بفرمایید بنشینید، این منو است.",
+       "audio": "assets/dialogues/restaurant/s02_01_waitress.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "谢谢！有什么推荐的菜？",
+       "py": "Xièxie! Yǒu shénme tuījiàn de cài?",
+       "fa": "ممنون! چه غذایی را پیشنهاد می‌کنید؟",
+       "audio": "assets/dialogues/restaurant/s02_02_xiaoming.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "今天的饺子很好吃。",
+       "py": "Jīntiān de jiǎozi hěn hǎochī.",
+       "fa": "دامپلینگ امروز خیلی خوشمزه است.",
+       "audio": "assets/dialogues/restaurant/s02_03_waitress.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "我喜欢饺子。",
+       "py": "Wǒ xǐhuan jiǎozi.",
+       "fa": "من دامپلینگ دوست دارم.",
+       "audio": "assets/dialogues/restaurant/s02_04_xiaoli.mp3"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title_fa": "سفارش غذا",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "حالا وقت سفارش دادن است.",
+      "audio": "assets/dialogues/restaurant/n03.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoming",
+       "zh": "我要一盘饺子。",
+       "py": "Wǒ yào yì pán jiǎozi.",
+       "fa": "من یک بشقاب دامپلینگ می‌خواهم.",
+       "audio": "assets/dialogues/restaurant/s03_01_xiaoming.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "我要一碗米饭，还有一份青菜。",
+       "py": "Wǒ yào yì wǎn mǐfàn, hái yǒu yí fèn qīngcài.",
+       "fa": "من یک کاسه برنج و یک پرس سبزیجات هم می‌خواهم.",
+       "audio": "assets/dialogues/restaurant/s03_02_xiaoli.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "好的，还要喝什么？",
+       "py": "Hǎo de, hái yào hē shénme?",
+       "fa": "بسیار خوب، نوشیدنی چه میل دارید؟",
+       "audio": "assets/dialogues/restaurant/s03_03_waitress.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "请给我们两杯茶。",
+       "py": "Qǐng gěi wǒmen liǎng bēi chá.",
+       "fa": "لطفاً دو فنجان چای برای ما بیاورید.",
+       "audio": "assets/dialogues/restaurant/s03_04_xiaoming.mp3"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title_fa": "رسیدن غذا",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "کمی بعد، غذا آماده می‌شود.",
+      "audio": "assets/dialogues/restaurant/n04.mp3"
+     },
+     "lines": [
+      {
+       "who": "waitress",
+       "zh": "你们的菜来了，请慢用。",
+       "py": "Nǐmen de cài lái le, qǐng màn yòng.",
+       "fa": "غذایتان آماده است، نوش جان.",
+       "audio": "assets/dialogues/restaurant/s04_01_waitress.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "看起来很好吃！",
+       "py": "Kàn qǐlai hěn hǎochī!",
+       "fa": "به نظر خیلی خوشمزه می‌آید!",
+       "audio": "assets/dialogues/restaurant/s04_02_xiaoli.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "我们一起吃吧！",
+       "py": "Wǒmen yìqǐ chī ba!",
+       "fa": "بیا با هم غذا بخوریم!",
+       "audio": "assets/dialogues/restaurant/s04_03_xiaoming.mp3"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "title_fa": "پرسیدن قیمت و پرداخت",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "بعد از غذا، شیائومینگ پیشخدمت را صدا می‌زند تا حساب کند.",
+      "audio": "assets/dialogues/restaurant/n05.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoming",
+       "zh": "服务员，请问多少钱？",
+       "py": "Fúwùyuán, qǐngwèn duōshao qián?",
+       "fa": "ببخشید، صورت‌حساب چقدر می‌شود؟",
+       "audio": "assets/dialogues/restaurant/s05_01_xiaoming.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "一共一百二十块。",
+       "py": "Yígòng yìbǎi èrshí kuài.",
+       "fa": "روی هم صد و بیست یوان می‌شود.",
+       "audio": "assets/dialogues/restaurant/s05_02_waitress.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "可以刷卡吗？",
+       "py": "Kěyǐ shuākǎ ma?",
+       "fa": "می‌توانم با کارت پرداخت کنم؟",
+       "audio": "assets/dialogues/restaurant/s05_03_xiaoming.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "可以，当然可以。",
+       "py": "Kěyǐ, dāngrán kěyǐ.",
+       "fa": "بله، حتماً می‌توانید.",
+       "audio": "assets/dialogues/restaurant/s05_04_waitress.mp3"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "title_fa": "خداحافظی",
+     "image": "assets/dialogues/restaurant.webp",
+     "narration": {
+      "fa": "وقت خداحافظی است.",
+      "audio": "assets/dialogues/restaurant/n06.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoli",
+       "zh": "今天的饭很好吃，谢谢！",
+       "py": "Jīntiān de fàn hěn hǎochī, xièxie!",
+       "fa": "غذای امروز خیلی خوشمزه بود، ممنون!",
+       "audio": "assets/dialogues/restaurant/s06_01_xiaoli.mp3"
+      },
+      {
+       "who": "waitress",
+       "zh": "谢谢你们，欢迎下次再来！",
+       "py": "Xièxie nǐmen, huānyíng xià cì zài lái!",
+       "fa": "از شما ممنونیم، دفعه‌ی بعد هم تشریف بیاورید!",
+       "audio": "assets/dialogues/restaurant/s06_02_waitress.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "再见！",
+       "py": "Zàijiàn!",
+       "fa": "خداحافظ!",
+       "audio": "assets/dialogues/restaurant/s06_03_xiaoming.mp3"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "欢迎光临",
+     "py": "huānyíng guānglín",
+     "fa": "خوش آمدید"
+    },
+    {
+     "zh": "几位",
+     "py": "jǐ wèi",
+     "fa": "چند نفر"
+    },
+    {
+     "zh": "菜单",
+     "py": "càidān",
+     "fa": "منو"
+    },
+    {
+     "zh": "推荐",
+     "py": "tuījiàn",
+     "fa": "پیشنهاد کردن"
+    },
+    {
+     "zh": "饺子",
+     "py": "jiǎozi",
+     "fa": "دامپلینگ (جیائوزی)"
+    },
+    {
+     "zh": "米饭",
+     "py": "mǐfàn",
+     "fa": "برنج پخته"
+    },
+    {
+     "zh": "青菜",
+     "py": "qīngcài",
+     "fa": "سبزیجات"
+    },
+    {
+     "zh": "杯",
+     "py": "bēi",
+     "fa": "فنجان (واحد شمارش)"
+    },
+    {
+     "zh": "请慢用",
+     "py": "qǐng màn yòng",
+     "fa": "نوش جان"
+    },
+    {
+     "zh": "一共",
+     "py": "yígòng",
+     "fa": "روی هم"
+    },
+    {
+     "zh": "刷卡",
+     "py": "shuākǎ",
+     "fa": "با کارت پرداختن"
+    },
+    {
+     "zh": "下次",
+     "py": "xià cì",
+     "fa": "دفعه‌ی بعد"
+    }
+   ],
+   "questions": [
+    {
+     "zh": "他们几位？",
+     "py": "Tāmen jǐ wèi?",
+     "fa": "آن‌ها چند نفرند؟",
+     "options": [
+      {
+       "zh": "两位",
+       "py": "liǎng wèi",
+       "fa": "دو نفر"
+      },
+      {
+       "zh": "三位",
+       "py": "sān wèi",
+       "fa": "سه نفر"
+      },
+      {
+       "zh": "一位",
+       "py": "yí wèi",
+       "fa": "یک نفر"
+      }
+     ]
+    },
+    {
+     "zh": "服务员推荐什么？",
+     "py": "Fúwùyuán tuījiàn shénme?",
+     "fa": "پیشخدمت چه چیزی پیشنهاد کرد؟",
+     "options": [
+      {
+       "zh": "饺子",
+       "py": "jiǎozi",
+       "fa": "دامپلینگ"
+      },
+      {
+       "zh": "米饭",
+       "py": "mǐfàn",
+       "fa": "برنج"
+      },
+      {
+       "zh": "茶",
+       "py": "chá",
+       "fa": "چای"
+      }
+     ]
+    },
+    {
+     "zh": "他们喝什么？",
+     "py": "Tāmen hē shénme?",
+     "fa": "چه می‌نوشند؟",
+     "options": [
+      {
+       "zh": "茶",
+       "py": "chá",
+       "fa": "چای"
+      },
+      {
+       "zh": "水",
+       "py": "shuǐ",
+       "fa": "آب"
+      },
+      {
+       "zh": "咖啡",
+       "py": "kāfēi",
+       "fa": "قهوه"
+      }
+     ]
+    },
+    {
+     "zh": "一共多少钱？",
+     "py": "Yígòng duōshao qián?",
+     "fa": "روی هم چقدر شد؟",
+     "options": [
+      {
+       "zh": "一百二十块",
+       "py": "yìbǎi èrshí kuài",
+       "fa": "۱۲۰ یوان"
+      },
+      {
+       "zh": "十二块",
+       "py": "shí'èr kuài",
+       "fa": "۱۲ یوان"
+      },
+      {
+       "zh": "两百块",
+       "py": "liǎngbǎi kuài",
+       "fa": "۲۰۰ یوان"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fruit_market",
+   "zh": "在市场买水果",
+   "py": "Zài shìchǎng mǎi shuǐguǒ",
+   "fa": "خرید میوه در بازار",
+   "level": "HSK 1–2",
+   "goal_fa": "پرسیدن قیمت، مزه کردن، گفتن مقدار (جین)، چانه زدن، حساب کردن و پرداخت با موبایل.",
+   "image": "assets/dialogues/market.webp",
+   "aspect": 1.5,
+   "ambience": "assets/audio/amb_market.mp3",
+   "cast": {
+    "xiaoming": {
+     "region": [
+      0.18,
+      0.52,
+      0.17,
+      0.46
+     ]
+    },
+    "xiaoli": {
+     "region": [
+      0.35,
+      0.4,
+      0.12,
+      0.3
+     ]
+    },
+    "seller": {
+     "region": [
+      0.72,
+      0.37,
+      0.19,
+      0.33
+     ]
+    }
+   },
+   "scenes": [
+    {
+     "id": 1,
+     "title_fa": "سیب‌های قرمز",
+     "image": "assets/dialogues/market.webp",
+     "narration": {
+      "fa": "شیائومینگ و شیائولی به بازار میوه آمده‌اند. سیب‌ها قرمز و تازه‌اند.",
+      "audio": "assets/dialogues/fruit_market/n01.mp3"
+     },
+     "lines": [
+      {
+       "who": "seller",
+       "zh": "你好！你想买点儿什么？",
+       "py": "Nǐ hǎo! Nǐ xiǎng mǎi diǎnr shénme?",
+       "fa": "سلام! چه می‌خواهید بخرید؟",
+       "audio": "assets/dialogues/fruit_market/s01_01_seller.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "这个苹果怎么卖？",
+       "py": "Zhège píngguǒ zěnme mài?",
+       "fa": "این سیب چند است؟",
+       "audio": "assets/dialogues/fruit_market/s01_02_xiaoming.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "八块钱一斤，很甜！",
+       "py": "Bā kuài qián yì jīn, hěn tián!",
+       "fa": "هر جین (نیم کیلو) هشت یوان، خیلی شیرین است!",
+       "audio": "assets/dialogues/fruit_market/s01_03_seller.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "可以尝一尝吗？",
+       "py": "Kěyǐ cháng yi cháng ma?",
+       "fa": "می‌شود یکی مزه کنیم؟",
+       "audio": "assets/dialogues/fruit_market/s01_04_xiaoli.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "当然可以，你尝尝。",
+       "py": "Dāngrán kěyǐ, nǐ chángchang.",
+       "fa": "البته، مزه کن.",
+       "audio": "assets/dialogues/fruit_market/s01_05_seller.mp3"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "title_fa": "وزن کردن",
+     "image": "assets/dialogues/market.webp",
+     "narration": {
+      "fa": "سیب‌ها واقعاً شیرین‌اند. فروشنده آن‌ها را با ترازو وزن می‌کند.",
+      "audio": "assets/dialogues/fruit_market/n02.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoli",
+       "zh": "真的很甜！",
+       "py": "Zhēn de hěn tián!",
+       "fa": "واقعاً خیلی شیرین است!",
+       "audio": "assets/dialogues/fruit_market/s02_01_xiaoli.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "我要两斤苹果。",
+       "py": "Wǒ yào liǎng jīn píngguǒ.",
+       "fa": "دو جین سیب می‌خواهم.",
+       "audio": "assets/dialogues/fruit_market/s02_02_xiaoming.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "好的，我给你称一下。",
+       "py": "Hǎo de, wǒ gěi nǐ chēng yíxià.",
+       "fa": "باشه، برایت وزنش می‌کنم.",
+       "audio": "assets/dialogues/fruit_market/s02_03_seller.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "两斤，十六块。",
+       "py": "Liǎng jīn, shíliù kuài.",
+       "fa": "دو جین، شانزده یوان.",
+       "audio": "assets/dialogues/fruit_market/s02_04_seller.mp3"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "title_fa": "موز و چانه زدن",
+     "image": "assets/dialogues/market.webp",
+     "narration": {
+      "fa": "شیائولی موزها را هم می‌بیند و شیائومینگ می‌خواهد کمی چانه بزند.",
+      "audio": "assets/dialogues/fruit_market/n03.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoli",
+       "zh": "香蕉多少钱一斤？",
+       "py": "Xiāngjiāo duōshao qián yì jīn?",
+       "fa": "موز جینی چند است؟",
+       "audio": "assets/dialogues/fruit_market/s03_01_xiaoli.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "香蕉五块一斤。",
+       "py": "Xiāngjiāo wǔ kuài yì jīn.",
+       "fa": "موز جینی پنج یوان.",
+       "audio": "assets/dialogues/fruit_market/s03_02_seller.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "太贵了，便宜一点儿吧！",
+       "py": "Tài guì le, piányi yìdiǎnr ba!",
+       "fa": "خیلی گران است، کمی ارزان‌تر بده!",
+       "audio": "assets/dialogues/fruit_market/s03_03_xiaoming.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "好吧，四块五。",
+       "py": "Hǎo ba, sì kuài wǔ.",
+       "fa": "باشه، چهار و نیم یوان.",
+       "audio": "assets/dialogues/fruit_market/s03_04_seller.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "那我们要一斤香蕉。",
+       "py": "Nà wǒmen yào yì jīn xiāngjiāo.",
+       "fa": "پس یک جین موز هم می‌خواهیم.",
+       "audio": "assets/dialogues/fruit_market/s03_05_xiaoli.mp3"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "title_fa": "حساب کردن و خداحافظی",
+     "image": "assets/dialogues/market.webp",
+     "narration": {
+      "fa": "وقت حساب کردن است.",
+      "audio": "assets/dialogues/fruit_market/n04.mp3"
+     },
+     "lines": [
+      {
+       "who": "xiaoming",
+       "zh": "一共多少钱？",
+       "py": "Yígòng duōshao qián?",
+       "fa": "روی هم چقدر می‌شود؟",
+       "audio": "assets/dialogues/fruit_market/s04_01_xiaoming.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "一共二十块五。",
+       "py": "Yígòng èrshí kuài wǔ.",
+       "fa": "روی هم بیست و نیم یوان.",
+       "audio": "assets/dialogues/fruit_market/s04_02_seller.mp3"
+      },
+      {
+       "who": "xiaoming",
+       "zh": "我用手机付钱。",
+       "py": "Wǒ yòng shǒujī fù qián.",
+       "fa": "با موبایل پرداخت می‌کنم.",
+       "audio": "assets/dialogues/fruit_market/s04_03_xiaoming.mp3"
+      },
+      {
+       "who": "seller",
+       "zh": "好的，谢谢！欢迎再来！",
+       "py": "Hǎo de, xièxie! Huānyíng zài lái!",
+       "fa": "باشه، ممنون! باز هم بیایید!",
+       "audio": "assets/dialogues/fruit_market/s04_04_seller.mp3"
+      },
+      {
+       "who": "xiaoli",
+       "zh": "再见！",
+       "py": "Zàijiàn!",
+       "fa": "خداحافظ!",
+       "audio": "assets/dialogues/fruit_market/s04_05_xiaoli.mp3"
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "zh": "苹果",
+     "py": "píngguǒ",
+     "fa": "سیب"
+    },
+    {
+     "zh": "怎么卖",
+     "py": "zěnme mài",
+     "fa": "چند است؟ (چطور می‌فروشید)"
+    },
+    {
+     "zh": "斤",
+     "py": "jīn",
+     "fa": "جین؛ نیم کیلو"
+    },
+    {
+     "zh": "甜",
+     "py": "tián",
+     "fa": "شیرین"
+    },
+    {
+     "zh": "尝",
+     "py": "cháng",
+     "fa": "مزه کردن"
+    },
+    {
+     "zh": "称",
+     "py": "chēng",
+     "fa": "وزن کردن"
+    },
+    {
+     "zh": "香蕉",
+     "py": "xiāngjiāo",
+     "fa": "موز"
+    },
+    {
+     "zh": "贵",
+     "py": "guì",
+     "fa": "گران"
+    },
+    {
+     "zh": "便宜",
+     "py": "piányi",
+     "fa": "ارزان"
+    },
+    {
+     "zh": "一共",
+     "py": "yígòng",
+     "fa": "روی هم"
+    },
+    {
+     "zh": "手机",
+     "py": "shǒujī",
+     "fa": "موبایل"
+    },
+    {
+     "zh": "付钱",
+     "py": "fù qián",
+     "fa": "پول دادن"
+    }
+   ],
+   "questions": [
+    {
+     "zh": "苹果多少钱一斤？",
+     "py": "Píngguǒ duōshao qián yì jīn?",
+     "fa": "سیب جینی چند است؟",
+     "options": [
+      {
+       "zh": "八块",
+       "py": "bā kuài",
+       "fa": "هشت یوان"
+      },
+      {
+       "zh": "五块",
+       "py": "wǔ kuài",
+       "fa": "پنج یوان"
+      },
+      {
+       "zh": "十六块",
+       "py": "shíliù kuài",
+       "fa": "شانزده یوان"
+      }
+     ]
+    },
+    {
+     "zh": "小明要几斤苹果？",
+     "py": "Xiǎo Míng yào jǐ jīn píngguǒ?",
+     "fa": "شیائومینگ چند جین سیب می‌خواهد؟",
+     "options": [
+      {
+       "zh": "两斤",
+       "py": "liǎng jīn",
+       "fa": "دو جین"
+      },
+      {
+       "zh": "一斤",
+       "py": "yì jīn",
+       "fa": "یک جین"
+      },
+      {
+       "zh": "三斤",
+       "py": "sān jīn",
+       "fa": "سه جین"
+      }
+     ]
+    },
+    {
+     "zh": "香蕉最后多少钱一斤？",
+     "py": "Xiāngjiāo zuìhòu duōshao qián yì jīn?",
+     "fa": "آخرش موز جینی چند شد؟",
+     "options": [
+      {
+       "zh": "四块五",
+       "py": "sì kuài wǔ",
+       "fa": "چهار و نیم یوان"
+      },
+      {
+       "zh": "五块",
+       "py": "wǔ kuài",
+       "fa": "پنج یوان"
+      },
+      {
+       "zh": "四块",
+       "py": "sì kuài",
+       "fa": "چهار یوان"
+      }
+     ]
+    },
+    {
+     "zh": "小明怎么付钱？",
+     "py": "Xiǎo Míng zěnme fù qián?",
+     "fa": "شیائومینگ چطور پرداخت می‌کند؟",
+     "options": [
+      {
+       "zh": "用手机",
+       "py": "yòng shǒujī",
+       "fa": "با موبایل"
+      },
+      {
+       "zh": "用现金",
+       "py": "yòng xiànjīn",
+       "fa": "با پول نقد"
+      },
+      {
+       "zh": "刷卡",
+       "py": "shuākǎ",
+       "fa": "با کارت"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

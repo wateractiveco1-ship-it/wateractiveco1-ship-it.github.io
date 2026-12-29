@@ -1,0 +1,182 @@
+{
+ "beijing_forbidden": {
+  "city": "beijing",
+  "fa": "کاخ ممنوعه",
+  "zh": "故宫",
+  "generated": true
+ },
+ "beijing_wall": {
+  "city": "beijing",
+  "fa": "دیوار بزرگ",
+  "zh": "慕田峪长城",
+  "generated": true
+ },
+ "shanghai_bund": {
+  "city": "shanghai",
+  "fa": "ساحل بوند",
+  "zh": "外滩",
+  "generated": true
+ },
+ "shanghai_yuyuan": {
+  "city": "shanghai",
+  "fa": "باغ یو",
+  "zh": "豫园",
+  "generated": true
+ },
+ "guangzhou_tower": {
+  "city": "guangzhou",
+  "fa": "برج کانتون",
+  "zh": "广州塔",
+  "generated": true
+ },
+ "guangzhou_chen": {
+  "city": "guangzhou",
+  "fa": "آکادمی خاندان چن",
+  "zh": "陈家祠",
+  "generated": true
+ },
+ "shenzhen_futian": {
+  "city": "shenzhen",
+  "fa": "آسمان‌خراش‌های فوتیان",
+  "zh": "福田",
+  "generated": true
+ },
+ "shenzhen_lianhua": {
+  "city": "shenzhen",
+  "fa": "پارک کوه نیلوفر",
+  "zh": "莲花山公园",
+  "generated": true
+ },
+ "hangzhou_westlake": {
+  "city": "hangzhou",
+  "fa": "دریاچه‌ی غربی",
+  "zh": "西湖",
+  "generated": true
+ },
+ "hangzhou_leifeng": {
+  "city": "hangzhou",
+  "fa": "پاگودای لِی‌فِنگ",
+  "zh": "雷峰塔",
+  "generated": true
+ },
+ "chengdu_panda": {
+  "city": "chengdu",
+  "fa": "مرکز پرورش پاندا",
+  "zh": "大熊猫基地",
+  "generated": true
+ },
+ "chengdu_jinli": {
+  "city": "chengdu",
+  "fa": "خیابان جین‌لی",
+  "zh": "锦里",
+  "generated": true
+ },
+ "chongqing_hongyadong": {
+  "city": "chongqing",
+  "fa": "هونگ‌یادونگ",
+  "zh": "洪崖洞",
+  "generated": true
+ },
+ "chongqing_skyline": {
+  "city": "chongqing",
+  "fa": "شهر روی تپه‌ها کنار یانگ‌تسه",
+  "zh": "重庆",
+  "generated": true
+ },
+ "xian_terracotta": {
+  "city": "xian",
+  "fa": "ارتش سفالی",
+  "zh": "兵马俑",
+  "generated": true
+ },
+ "xian_citywall": {
+  "city": "xian",
+  "fa": "دیوار شهر شی‌آن",
+  "zh": "西安城墙",
+  "generated": true
+ },
+ "nanjing_sunyatsen": {
+  "city": "nanjing",
+  "fa": "آرامگاه سون یات‌سن",
+  "zh": "中山陵",
+  "generated": true
+ },
+ "nanjing_fuzimiao": {
+  "city": "nanjing",
+  "fa": "معبد کنفوسیوس کنار رود چین‌هوای",
+  "zh": "夫子庙",
+  "generated": true
+ },
+ "suzhou_humble": {
+  "city": "suzhou",
+  "fa": "باغ مدیر فروتن",
+  "zh": "拙政园",
+  "generated": true
+ },
+ "suzhou_pingjiang": {
+  "city": "suzhou",
+  "fa": "کانال‌های پینگ‌جیانگ",
+  "zh": "平江路",
+  "generated": true
+ },
+ "wuhan_crane": {
+  "city": "wuhan",
+  "fa": "برج درنای زرد",
+  "zh": "黄鹤楼",
+  "generated": true
+ },
+ "wuhan_bridge": {
+  "city": "wuhan",
+  "fa": "پل یانگ‌تسه‌ی ووهان",
+  "zh": "武汉长江大桥",
+  "generated": true
+ },
+ "qingdao_zhanqiao": {
+  "city": "qingdao",
+  "fa": "اسکله‌ی جان‌چیائو",
+  "zh": "栈桥",
+  "generated": true
+ },
+ "qingdao_badaguan": {
+  "city": "qingdao",
+  "fa": "محله‌ی باداگوان",
+  "zh": "八大关",
+  "generated": true
+ },
+ "tianjin_eye": {
+  "city": "tianjin",
+  "fa": "چرخ فلک تیانجین",
+  "zh": "天津之眼",
+  "generated": true
+ },
+ "tianjin_culture": {
+  "city": "tianjin",
+  "fa": "خیابان فرهنگ کهن",
+  "zh": "古文化街",
+  "generated": true
+ },
+ "xiamen_gulangyu": {
+  "city": "xiamen",
+  "fa": "جزیره‌ی گولانگ‌یو",
+  "zh": "鼓浪屿",
+  "generated": true
+ },
+ "xiamen_nanputuo": {
+  "city": "xiamen",
+  "fa": "معبد نان‌پوتوئو",
+  "zh": "南普陀寺",
+  "generated": true
+ },
+ "kunming_dianchi": {
+  "city": "kunming",
+  "fa": "دریاچه‌ی دیان‌چی",
+  "zh": "滇池",
+  "generated": true
+ },
+ "kunming_stoneforest": {
+  "city": "kunming",
+  "fa": "جنگل سنگی",
+  "zh": "石林",
+  "generated": true
+ }
+}

@@ -1,0 +1,1557 @@
+{
+"source": "Original ChiniNegar writing for HSK 3.0 level 1 (GF 0025-2021, 新版HSK考试大纲 2025). Pinyin checked with pypinyin; characters limited to the HSK 1 list.",
+"grammar": [
+{
+"id": "shi",
+"key": "是",
+"fa": "جمله با 是",
+"en": "A 是 B",
+"pattern": "A 是 B",
+"bodyFa": "是 دو اسم یا ضمیر را به هم وصل می‌کند: «A، B است». پیش از صفت معمولاً 是 نمی‌آید.",
+"bodyEn": "是 links two nouns: “A is B”. It is not normally used before adjectives.",
+"examples": [
+{
+"zh": "我是你的朋友。",
+"py": "Wǒ shì nǐ de péngyou.",
+"fa": "من دوستِ تو هستم."
+},
+{
+"zh": "这是我的家。",
+"py": "Zhè shì wǒ de jiā.",
+"fa": "این خانه‌ی من است."
+}
+],
+"check": {
+"q": "کدام جمله درست است؟",
+"options": [
+"他是我的朋友。",
+"他我的朋友是。",
+"是他我的朋友。"
+],
+"optionsPy": [
+"tā shì wǒ de péngyou",
+"tā wǒ de péngyou shì",
+"shì tā wǒ de péngyou"
+],
+"answer": 0,
+"why": "در چینی 是 مثل فعل وسط جمله می‌آید، نه آخر آن."
+}
+},
+{
+"id": "bu",
+"key": "不",
+"fa": "منفی با 不",
+"en": "Negation with 不",
+"pattern": "不 + فعل / صفت",
+"bodyFa": "不 پیش از فعل یا صفت می‌آید. 不 تن چهارم است، ولی پیش از تن چهارم دیگری با تن دوم خوانده می‌شود: 不是 bú shì.",
+"bodyEn": "不 goes before the verb or adjective. Before another fourth tone it is said with tone 2: 不是 bú shì.",
+"examples": [
+{
+"zh": "我不是老师。",
+"py": "Wǒ bú shì lǎoshī.",
+"fa": "من معلم نیستم."
+},
+{
+"zh": "他不去。",
+"py": "Tā bú qù.",
+"fa": "او نمی‌رود."
+}
+],
+"check": {
+"q": "کدام درست است؟",
+"options": [
+"我不去。",
+"我去不。",
+"不我去。"
+],
+"optionsPy": [
+"wǒ bú qù",
+"wǒ qù bù",
+"bù wǒ qù"
+],
+"answer": 0,
+"why": "不 همیشه درست پیش از فعل می‌آید."
+}
+},
+{
+"id": "ma",
+"key": "吗",
+"fa": "پرسش بله/نه با 吗",
+"en": "Yes/no questions with 吗",
+"pattern": "… 吗？",
+"bodyFa": "برای ساختن پرسش بله/نه، کافی است 吗 را به آخر جمله‌ی خبری اضافه کنی. ترتیب واژه‌ها عوض نمی‌شود.",
+"bodyEn": "Add 吗 to the end of a statement to ask yes or no. The word order stays the same.",
+"examples": [
+{
+"zh": "你在家吗？",
+"py": "Nǐ zài jiā ma?",
+"fa": "خانه هستی؟"
+},
+{
+"zh": "他是你的朋友吗？",
+"py": "Tā shì nǐ de péngyou ma?",
+"fa": "او دوستت است؟"
+}
+],
+"check": {
+"q": "«آیا تو می‌روی؟» کدام است؟",
+"options": [
+"你去吗？",
+"吗你去？",
+"你吗去？"
+],
+"optionsPy": [
+"nǐ qù ma",
+"ma nǐ qù",
+"nǐ ma qù"
+],
+"answer": 0,
+"why": "吗 فقط آخر جمله می‌آید."
+}
+},
+{
+"id": "hen",
+"key": "很",
+"fa": "صفت با 很",
+"en": "Adjectives with 很",
+"pattern": "فاعل + 很 + صفت",
+"bodyFa": "صفت در چینی خودش نقش فعل دارد و 是 نمی‌خواهد. در جمله‌ی خبری ساده معمولاً 很 پیش از صفت می‌آید و همیشه معنی «خیلی» ندارد.",
+"bodyEn": "An adjective works as the verb and takes no 是. In a plain statement 很 usually comes before it and need not mean “very”.",
+"examples": [
+{
+"zh": "我很好。",
+"py": "Wǒ hěn hǎo.",
+"fa": "من خوبم."
+},
+{
+"zh": "这个很大。",
+"py": "Zhège hěn dà.",
+"fa": "این بزرگ است."
+}
+],
+"check": {
+"q": "«او خوب است» کدام است؟",
+"options": [
+"他很好。",
+"他是好。",
+"他好很。"
+],
+"optionsPy": [
+"tā hěn hǎo",
+"tā shì hǎo",
+"tā hǎo hěn"
+],
+"answer": 0,
+"why": "پیش از صفت 是 نمی‌آید؛ 很 پیش از صفت است."
+}
+},
+{
+"id": "de",
+"key": "的",
+"fa": "مالکیت با 的",
+"en": "Possession with 的",
+"pattern": "مالک + 的 + چیز",
+"bodyFa": "的 بین مالک و چیز می‌آید؛ ترتیب برعکس فارسی است: «我的书» یعنی «کتابِ من». برای خانواده و نزدیکان معمولاً 的 نمی‌آید: 我妈妈.",
+"bodyEn": "的 goes between owner and thing, the reverse of Persian order. With family it is usually dropped: 我妈妈.",
+"examples": [
+{
+"zh": "这是他的车。",
+"py": "Zhè shì tā de chē.",
+"fa": "این ماشینِ اوست."
+},
+{
+"zh": "我妈妈在家。",
+"py": "Wǒ māma zài jiā.",
+"fa": "مادرم خانه است."
+}
+],
+"check": {
+"q": "«کتابِ من» کدام است؟",
+"options": [
+"我的书",
+"书的我",
+"的我书"
+],
+"optionsPy": [
+"wǒ de shū",
+"shū de wǒ",
+"de wǒ shū"
+],
+"answer": 0,
+"why": "مالک اول می‌آید، بعد 的، بعد چیز."
+}
+},
+{
+"id": "ye",
+"key": "也",
+"fa": "«هم» با 也",
+"en": "“Also” with 也",
+"pattern": "فاعل + 也 + فعل",
+"bodyFa": "也 بعد از فاعل و پیش از فعل می‌آید، نه آخر جمله.",
+"bodyEn": "也 comes after the subject and before the verb, never at the end.",
+"examples": [
+{
+"zh": "我也去。",
+"py": "Wǒ yě qù.",
+"fa": "من هم می‌روم."
+},
+{
+"zh": "他也很好。",
+"py": "Tā yě hěn hǎo.",
+"fa": "او هم خوب است."
+}
+],
+"check": {
+"q": "«من هم می‌روم» کدام است؟",
+"options": [
+"我也去。",
+"也我去。",
+"我去也。"
+],
+"optionsPy": [
+"wǒ yě qù",
+"yě wǒ qù",
+"wǒ qù yě"
+],
+"answer": 0,
+"why": "也 درست پیش از فعل است."
+}
+},
+{
+"id": "dou",
+"key": "都",
+"fa": "«همه» با 都",
+"en": "“All” with 都",
+"pattern": "فاعل جمع + 都 + فعل",
+"bodyFa": "都 به چیزهایی برمی‌گردد که پیش از آن آمده‌اند و پیش از فعل می‌نشیند. اگر 也 و 都 با هم بیایند: 也都.",
+"bodyEn": "都 refers back to what comes before it and sits before the verb. With 也: 也都.",
+"examples": [
+{
+"zh": "我们都去。",
+"py": "Wǒmen dōu qù.",
+"fa": "همه‌ی ما می‌رویم."
+},
+{
+"zh": "他们都在家。",
+"py": "Tāmen dōu zài jiā.",
+"fa": "همه‌شان خانه‌اند."
+}
+],
+"check": {
+"q": "کدام درست است؟",
+"options": [
+"他们都在家。",
+"都他们在家。",
+"他们在家都。"
+],
+"optionsPy": [
+"tāmen dōu zài jiā",
+"dōu tāmen zài jiā",
+"tāmen zài jiā dōu"
+],
+"answer": 0,
+"why": "都 بعد از فاعل و پیش از فعل می‌آید."
+}
+},
+{
+"id": "ne",
+"key": "呢",
+"fa": "«تو چطور؟» با 呢",
+"en": "“And you?” with 呢",
+"pattern": "… ，你呢？",
+"bodyFa": "呢 بعد از اسم یا ضمیر، همان پرسش قبلی را درباره‌ی او می‌پرسد.",
+"bodyEn": "呢 after a noun or pronoun asks the same question about it.",
+"examples": [
+{
+"zh": "我很好，你呢？",
+"py": "Wǒ hěn hǎo, nǐ ne?",
+"fa": "من خوبم، تو چطور؟"
+},
+{
+"zh": "我去，他呢？",
+"py": "Wǒ qù, tā ne?",
+"fa": "من می‌روم، او چطور؟"
+}
+],
+"check": {
+"q": "«من خوبم، تو چطور؟» کدام است؟",
+"options": [
+"我很好，你呢？",
+"我很好，呢你？",
+"我很好，你吗？"
+],
+"optionsPy": [
+"wǒ hěn hǎo nǐ ne",
+"wǒ hěn hǎo ne nǐ",
+"wǒ hěn hǎo nǐ ma"
+],
+"answer": 0,
+"why": "呢 بعد از «تو» می‌آید."
+}
+},
+{
+"id": "shenme",
+"key": "什么",
+"fa": "«چه؟» با 什么",
+"en": "“What?” with 什么",
+"pattern": "فعل + 什么？",
+"bodyFa": "در پرسش چینی، واژه‌ی پرسشی جای همان چیزی می‌نشیند که پاسخ آن است؛ ترتیب جمله عوض نمی‌شود. با 什么 دیگر 吗 نمی‌آید.",
+"bodyEn": "The question word stands where the answer will be; the order does not change. No 吗 with 什么.",
+"examples": [
+{
+"zh": "你吃什么？",
+"py": "Nǐ chī shénme?",
+"fa": "چه می‌خوری؟"
+},
+{
+"zh": "这是什么？",
+"py": "Zhè shì shénme?",
+"fa": "این چیست؟"
+}
+],
+"check": {
+"q": "کدام درست است؟",
+"options": [
+"你吃什么？",
+"什么你吃？",
+"你吃什么吗？"
+],
+"optionsPy": [
+"nǐ chī shénme",
+"shénme nǐ chī",
+"nǐ chī shénme ma"
+],
+"answer": 0,
+"why": "什么 جای پاسخ می‌نشیند و با 吗 نمی‌آید."
+}
+},
+{
+"id": "shei",
+"key": "谁",
+"fa": "«چه کسی؟» با 谁",
+"en": "“Who?” with 谁",
+"pattern": "谁 + فعل؟ / … 是谁？",
+"bodyFa": "谁 هم جای همان کسی می‌نشیند که پاسخ است.",
+"bodyEn": "谁 also stands where the answer will be.",
+"examples": [
+{
+"zh": "他是谁？",
+"py": "Tā shì shéi?",
+"fa": "او کیست؟"
+},
+{
+"zh": "谁去？",
+"py": "Shéi qù?",
+"fa": "چه کسی می‌رود؟"
+}
+],
+"check": {
+"q": "«او کیست؟» کدام است؟",
+"options": [
+"他是谁？",
+"谁是他吗？",
+"是谁他？"
+],
+"optionsPy": [
+"tā shì shéi",
+"shéi shì tā ma",
+"shì shéi tā"
+],
+"answer": 0,
+"why": "پاسخ (مثلاً 他是我朋友) همان ترتیب را دارد."
+}
+},
+{
+"id": "nar",
+"key": "哪",
+"fa": "«کجا؟» با 哪儿 / 哪里",
+"en": "“Where?” with 哪儿 / 哪里",
+"pattern": "فاعل + 在 / 去 + 哪儿？",
+"bodyFa": "哪儿 (در شمال چین رایج‌تر) و 哪里 هر دو یعنی «کجا». جای مکان در جمله می‌نشیند.",
+"bodyEn": "哪儿 (more northern) and 哪里 both mean “where”, placed where the place would be.",
+"examples": [
+{
+"zh": "你去哪儿？",
+"py": "Nǐ qù nǎr?",
+"fa": "کجا می‌روی؟"
+},
+{
+"zh": "你家在哪里？",
+"py": "Nǐ jiā zài nǎlǐ?",
+"fa": "خانه‌ات کجاست؟"
+}
+],
+"check": {
+"q": "«کجا می‌روی؟» کدام است؟",
+"options": [
+"你去哪儿？",
+"哪儿你去？",
+"你哪儿去吗？"
+],
+"optionsPy": [
+"nǐ qù nǎr",
+"nǎr nǐ qù",
+"nǐ nǎr qù ma"
+],
+"answer": 0,
+"why": "پاسخ هم همین ترتیب را دارد: 我去公司。"
+}
+},
+{
+"id": "ji_duoshao",
+"key": "几",
+"fa": "«چند؟» با 几 و 多少",
+"en": "“How many?” with 几 and 多少",
+"pattern": "几 + واحد / 多少",
+"bodyFa": "几 برای عددهای کوچک (معمولاً کمتر از ۱۰) است و واحد شمارش می‌خواهد: 几个. 多少 برای هر عددی است، مثل قیمت: 多少钱.",
+"bodyEn": "几 is for small numbers and takes a measure word; 多少 for any number, as in prices.",
+"examples": [
+{
+"zh": "你几岁？",
+"py": "Nǐ jǐ suì?",
+"fa": "چند سالت است؟ (برای بچه)"
+},
+{
+"zh": "这个多少钱？",
+"py": "Zhège duōshao qián?",
+"fa": "این چند است؟ (قیمت)"
+}
+],
+"check": {
+"q": "برای پرسیدن قیمت کدام درست است؟",
+"options": [
+"多少钱？",
+"几钱？",
+"钱多少吗？"
+],
+"optionsPy": [
+"duōshao qián",
+"jǐ qián",
+"qián duōshao ma"
+],
+"answer": 0,
+"why": "قیمت با 多少 پرسیده می‌شود."
+}
+},
+{
+"id": "measure",
+"key": "个",
+"fa": "واحد شمارش (个، 本، 件)",
+"en": "Measure words",
+"pattern": "عدد + واحد + اسم",
+"bodyFa": "بین عدد و اسم همیشه یک واحد شمارش می‌آید، مثل «یک دانه»، «یک جلد» در فارسی. 个 عمومی‌ترین است؛ 本 برای کتاب؛ 件 برای لباس و کار.",
+"bodyEn": "A measure word always stands between number and noun. 个 is general, 本 for books, 件 for clothes and matters.",
+"examples": [
+{
+"zh": "我有一个朋友。",
+"py": "Wǒ yǒu yí ge péngyou.",
+"fa": "من یک دوست دارم."
+},
+{
+"zh": "我买了两本书。",
+"py": "Wǒ mǎile liǎng běn shū.",
+"fa": "دو کتاب خریدم."
+}
+],
+"check": {
+"q": "«دو کتاب» کدام است؟",
+"options": [
+"两本书",
+"两书",
+"二本书"
+],
+"optionsPy": [
+"liǎng běn shū",
+"liǎng shū",
+"èr běn shū"
+],
+"answer": 0,
+"why": "واحد شمارش لازم است؛ و پیش از واحد، «دو» با 两 گفته می‌شود نه 二."
+}
+},
+{
+"id": "you",
+"key": "有没",
+"fa": "داشتن و بودن با 有 / 没有",
+"en": "有 and 没有",
+"pattern": "فاعل + 有 / 没有 + اسم",
+"bodyFa": "有 یعنی «داشتن» یا «وجود داشتن». منفی آن همیشه 没有 است، نه 不有.",
+"bodyEn": "有 means “have” or “there is”. Its negative is always 没有, never 不有.",
+"examples": [
+{
+"zh": "我有一个孩子。",
+"py": "Wǒ yǒu yí ge háizi.",
+"fa": "من یک بچه دارم."
+},
+{
+"zh": "我没有车。",
+"py": "Wǒ méiyǒu chē.",
+"fa": "من ماشین ندارم."
+}
+],
+"check": {
+"q": "«ماشین ندارم» کدام است؟",
+"options": [
+"我没有车。",
+"我不有车。",
+"我有没车。"
+],
+"optionsPy": [
+"wǒ méiyǒu chē",
+"wǒ bù yǒu chē",
+"wǒ yǒu méi chē"
+],
+"answer": 0,
+"why": "منفیِ 有 فقط 没有 است."
+}
+},
+{
+"id": "zai_place",
+"key": "在",
+"fa": "بودن در جایی با 在",
+"en": "在 + place",
+"pattern": "فاعل + 在 + مکان",
+"bodyFa": "在 یعنی «در … بودن». برای گفتن جای کسی یا چیزی 是 لازم نیست.",
+"bodyEn": "在 means “to be at”. No 是 is needed.",
+"examples": [
+{
+"zh": "我在家。",
+"py": "Wǒ zài jiā.",
+"fa": "من خانه‌ام."
+},
+{
+"zh": "他在学校。",
+"py": "Tā zài xuéxiào.",
+"fa": "او در مدرسه است."
+}
+],
+"check": {
+"q": "«او در مدرسه است» کدام است؟",
+"options": [
+"他在学校。",
+"他是在学校在。",
+"他学校在。"
+],
+"optionsPy": [
+"tā zài xuéxiào",
+"tā shì zài xuéxiào zài",
+"tā xuéxiào zài"
+],
+"answer": 0,
+"why": "جای کسی با 在 گفته می‌شود و مکان بعد از آن می‌آید."
+}
+},
+{
+"id": "zai_do",
+"key": "在做",
+"fa": "کار در جایی: 在 + مکان + فعل",
+"en": "Doing something somewhere",
+"pattern": "فاعل + 在 + مکان + فعل",
+"bodyFa": "جایی که کار در آن انجام می‌شود پیش از فعل می‌آید، نه بعد از آن.",
+"bodyEn": "The place of an action comes before the verb.",
+"examples": [
+{
+"zh": "我在家吃饭。",
+"py": "Wǒ zài jiā chī fàn.",
+"fa": "در خانه غذا می‌خورم."
+},
+{
+"zh": "他在公司工作。",
+"py": "Tā zài gōngsī gōngzuò.",
+"fa": "او در شرکت کار می‌کند."
+}
+],
+"check": {
+"q": "«در شرکت کار می‌کنم» کدام است؟",
+"options": [
+"我在公司工作。",
+"我工作在公司。",
+"在公司我工作在。"
+],
+"optionsPy": [
+"wǒ zài gōngsī gōngzuò",
+"wǒ gōngzuò zài gōngsī",
+"zài gōngsī wǒ gōngzuò zài"
+],
+"answer": 0,
+"why": "مکان پیش از فعل می‌آید."
+}
+},
+{
+"id": "xiang_yao",
+"key": "想要",
+"fa": "خواستن با 想 و 要",
+"en": "想 and 要",
+"pattern": "فاعل + 想 / 要 + فعل",
+"bodyFa": "想 یعنی «دلم می‌خواهد» (نرم‌تر). 要 یعنی «می‌خواهم» یا «قرار است» (محکم‌تر). منفیِ «نمی‌خواهم» معمولاً 不想 است.",
+"bodyEn": "想 is a softer “would like”; 要 a firmer “want / will”. “Don’t want” is usually 不想.",
+"examples": [
+{
+"zh": "我想喝水。",
+"py": "Wǒ xiǎng hē shuǐ.",
+"fa": "دلم می‌خواهد آب بخورم."
+},
+{
+"zh": "我要去公司。",
+"py": "Wǒ yào qù gōngsī.",
+"fa": "باید / می‌خواهم به شرکت بروم."
+}
+],
+"check": {
+"q": "«دلم نمی‌خواهد بروم» کدام است؟",
+"options": [
+"我不想去。",
+"我想不去吗。",
+"我没想去。"
+],
+"optionsPy": [
+"wǒ bù xiǎng qù",
+"wǒ xiǎng bú qù ma",
+"wǒ méi xiǎng qù"
+],
+"answer": 0,
+"why": "برای «نمی‌خواهم» از 不想 استفاده می‌شود."
+}
+},
+{
+"id": "hui",
+"key": "会",
+"fa": "توانستنِ آموخته با 会",
+"en": "会 for learned skills",
+"pattern": "فاعل + 会 + فعل",
+"bodyFa": "会 یعنی «بلد بودن»؛ برای مهارتی که یاد گرفته‌ای، مثل زبان یا رانندگی.",
+"bodyEn": "会 means “know how to”, for a learned skill.",
+"examples": [
+{
+"zh": "我会说汉语。",
+"py": "Wǒ huì shuō Hànyǔ.",
+"fa": "من چینی بلدم حرف بزنم."
+},
+{
+"zh": "他不会开车。",
+"py": "Tā bú huì kāichē.",
+"fa": "او رانندگی بلد نیست."
+}
+],
+"check": {
+"q": "«رانندگی بلدم» کدام است؟",
+"options": [
+"我会开车。",
+"我开车会。",
+"我是会开车。"
+],
+"optionsPy": [
+"wǒ huì kāichē",
+"wǒ kāichē huì",
+"wǒ shì huì kāichē"
+],
+"answer": 0,
+"why": "会 پیش از فعل می‌آید."
+}
+},
+{
+"id": "neng_keyi",
+"key": "能可以",
+"fa": "توانستن و اجازه با 能 و 可以",
+"en": "能 and 可以",
+"pattern": "فاعل + 能 / 可以 + فعل",
+"bodyFa": "能 یعنی «توانستن» (امکان یا توان). 可以 بیشتر برای «اجازه داشتن» است: 我可以…吗؟ یعنی «اجازه هست…؟»",
+"bodyEn": "能 is “can” (ability, possibility); 可以 is mostly “may” (permission).",
+"examples": [
+{
+"zh": "你明天能来吗？",
+"py": "Nǐ míngtiān néng lái ma?",
+"fa": "فردا می‌توانی بیایی؟"
+},
+{
+"zh": "我可以坐这里吗？",
+"py": "Wǒ kěyǐ zuò zhèlǐ ma?",
+"fa": "اجازه هست این‌جا بنشینم؟"
+}
+],
+"check": {
+"q": "برای اجازه گرفتن کدام طبیعی‌تر است؟",
+"options": [
+"我可以看看吗？",
+"我会看看吗？",
+"我看看可以吗你？"
+],
+"optionsPy": [
+"wǒ kěyǐ kànkan ma",
+"wǒ huì kànkan ma",
+"wǒ kànkan kěyǐ ma nǐ"
+],
+"answer": 0,
+"why": "اجازه با 可以 پرسیده می‌شود."
+}
+},
+{
+"id": "le",
+"key": "了吃",
+"fa": "انجام شدن یا تغییر با 了",
+"en": "了 for completion or change",
+"pattern": "فعل + 了 / … 了",
+"bodyFa": "了 بعد از فعل یعنی کار انجام شده. 了 آخر جمله یعنی وضعیت تازه شده است. منفیِ کار انجام‌شده 没 است و دیگر 了 نمی‌آید.",
+"bodyEn": "了 after a verb: the action is done. At the end: a new situation. The negative of a done action is 没, without 了.",
+"examples": [
+{
+"zh": "我吃饭了。",
+"py": "Wǒ chī fàn le.",
+"fa": "غذا خوردم."
+},
+{
+"zh": "他去公司了。",
+"py": "Tā qù gōngsī le.",
+"fa": "او به شرکت رفته است."
+}
+],
+"check": {
+"q": "«غذا نخوردم» کدام است؟",
+"options": [
+"我没吃饭。",
+"我不吃饭了。",
+"我没吃饭了。"
+],
+"optionsPy": [
+"wǒ méi chī fàn",
+"wǒ bù chī fàn le",
+"wǒ méi chī fàn le"
+],
+"answer": 0,
+"why": "برای کاری که انجام نشده 没 می‌آید و 了 حذف می‌شود."
+}
+},
+{
+"id": "ba",
+"key": "吧",
+"fa": "پیشنهاد با 吧",
+"en": "Suggestions with 吧",
+"pattern": "… 吧！",
+"bodyFa": "吧 آخر جمله، آن را پیشنهاد یا حدس نرم می‌کند: «بیا برویم».",
+"bodyEn": "吧 at the end makes a suggestion or a soft guess.",
+"examples": [
+{
+"zh": "我们去吧！",
+"py": "Wǒmen qù ba!",
+"fa": "بیا برویم!"
+},
+{
+"zh": "你是老师吧？",
+"py": "Nǐ shì lǎoshī ba?",
+"fa": "شما معلمید، درست است؟"
+}
+],
+"check": {
+"q": "«بیا غذا بخوریم» کدام است؟",
+"options": [
+"我们吃饭吧！",
+"吧我们吃饭！",
+"我们吧吃饭！"
+],
+"optionsPy": [
+"wǒmen chī fàn ba",
+"ba wǒmen chī fàn",
+"wǒmen ba chī fàn"
+],
+"answer": 0,
+"why": "吧 آخر جمله می‌آید."
+}
+},
+{
+"id": "tai",
+"key": "太",
+"fa": "«خیلی زیاد» با 太…了",
+"en": "太 … 了",
+"pattern": "太 + صفت + 了",
+"bodyFa": "太…了 یعنی «زیادی …» یا برای هیجان «چه …!». 了 آخر را فراموش نکن.",
+"bodyEn": "太…了 means “too …” or, with feeling, “so …!”.",
+"examples": [
+{
+"zh": "太好了！",
+"py": "Tài hǎo le!",
+"fa": "چه عالی!"
+},
+{
+"zh": "这个太大了。",
+"py": "Zhège tài dà le.",
+"fa": "این زیادی بزرگ است."
+}
+],
+"check": {
+"q": "«زیادی گران است» کدام است؟",
+"options": [
+"太贵了。",
+"很贵太。",
+"贵太了。"
+],
+"optionsPy": [
+"tài guì le",
+"hěn guì tài",
+"guì tài le"
+],
+"answer": 0,
+"why": "الگو 太 + صفت + 了 است."
+}
+},
+{
+"id": "time",
+"key": "明",
+"fa": "جای زمان در جمله",
+"en": "Where time goes",
+"pattern": "فاعل + زمان + فعل / زمان + فاعل + فعل",
+"bodyFa": "زمانِ کار (امروز، فردا، ساعت…) پیش از فعل می‌آید؛ یا اول جمله یا بعد از فاعل. فعل برای زمان تغییر نمی‌کند.",
+"bodyEn": "The time comes before the verb, at the start or after the subject. The verb does not change for time.",
+"examples": [
+{
+"zh": "我明天去学校。",
+"py": "Wǒ míngtiān qù xuéxiào.",
+"fa": "فردا به مدرسه می‌روم."
+},
+{
+"zh": "今天我在家。",
+"py": "Jīntiān wǒ zài jiā.",
+"fa": "امروز خانه‌ام."
+}
+],
+"check": {
+"q": "«فردا می‌روم» کدام است؟",
+"options": [
+"我明天去。",
+"我去明天。",
+"去我明天。"
+],
+"optionsPy": [
+"wǒ míngtiān qù",
+"wǒ qù míngtiān",
+"qù wǒ míngtiān"
+],
+"answer": 0,
+"why": "زمان پیش از فعل می‌آید."
+}
+},
+{
+"id": "zhengzai",
+"key": "正",
+"fa": "در حال انجام با 正在…呢",
+"en": "正在 … 呢",
+"pattern": "فاعل + 正在 + فعل (+ 呢)",
+"bodyFa": "正在 یعنی «همین الان دارد …». 呢 آخر جمله اختیاری است.",
+"bodyEn": "正在 means “is …ing right now”; 呢 at the end is optional.",
+"examples": [
+{
+"zh": "他正在看书呢。",
+"py": "Tā zhèngzài kàn shū ne.",
+"fa": "او دارد کتاب می‌خواند."
+},
+{
+"zh": "妈妈正在做饭。",
+"py": "Māma zhèngzài zuò fàn.",
+"fa": "مادر دارد غذا درست می‌کند."
+}
+],
+"check": {
+"q": "«دارم تلویزیون نگاه می‌کنم» کدام است؟",
+"options": [
+"我正在看电视。",
+"我看电视正在。",
+"正在我看电视了。"
+],
+"optionsPy": [
+"wǒ zhèngzài kàn diànshì",
+"wǒ kàn diànshì zhèngzài",
+"zhèngzài wǒ kàn diànshì le"
+],
+"answer": 0,
+"why": "正在 پیش از فعل می‌آید."
+}
+},
+{
+"id": "he",
+"key": "和",
+"fa": "«و» با 和",
+"en": "“And” with 和",
+"pattern": "اسم + 和 + اسم",
+"bodyFa": "和 فقط دو اسم یا ضمیر را به هم وصل می‌کند. دو جمله یا دو فعل را با 和 وصل نکن.",
+"bodyEn": "和 joins nouns or pronouns only, not two sentences or verbs.",
+"examples": [
+{
+"zh": "我和他都是学生。",
+"py": "Wǒ hé tā dōu shì xuésheng.",
+"fa": "من و او هر دو دانش‌آموزیم."
+},
+{
+"zh": "我喜欢茶和牛奶。",
+"py": "Wǒ xǐhuan chá hé niúnǎi.",
+"fa": "چای و شیر دوست دارم."
+}
+],
+"check": {
+"q": "کدام درست است؟",
+"options": [
+"我和妈妈在家。",
+"我在家和我吃饭。",
+"他去和他回。"
+],
+"optionsPy": [
+"wǒ hé māma zài jiā",
+"wǒ zài jiā hé wǒ chī fàn",
+"tā qù hé tā huí"
+],
+"answer": 0,
+"why": "和 فقط دو اسم را وصل می‌کند."
+}
+},
+{
+"id": "zenme",
+"key": "怎",
+"fa": "«چطور؟» با 怎么 و 怎么样",
+"en": "怎么 and 怎么样",
+"pattern": "怎么 + فعل / … 怎么样？",
+"bodyFa": "怎么 پیش از فعل یعنی «چطور … ؟». 怎么样 آخر جمله یعنی «چطور است؟» یا «نظرت چیست؟».",
+"bodyEn": "怎么 before a verb asks “how”; 怎么样 at the end asks “how is it?”.",
+"examples": [
+{
+"zh": "这个字怎么读？",
+"py": "Zhège zì zěnme dú?",
+"fa": "این کاراکتر چطور خوانده می‌شود؟"
+},
+{
+"zh": "今天天气怎么样？",
+"py": "Jīntiān tiānqì zěnmeyàng?",
+"fa": "هوای امروز چطور است؟"
+}
+],
+"check": {
+"q": "«این را چطور می‌خوانند؟» کدام است؟",
+"options": [
+"这个怎么读？",
+"这个读怎么？",
+"怎么样读这个？"
+],
+"optionsPy": [
+"zhège zěnme dú",
+"zhège dú zěnme",
+"zěnmeyàng dú zhège"
+],
+"answer": 0,
+"why": "怎么 پیش از فعل می‌آید."
+}
+},
+{
+"id": "bu_mei",
+"key": "不没了吃",
+"fa": "不 یا 没؟",
+"en": "不 or 没?",
+"pattern": "不 + فعل / 没 + فعل",
+"bodyFa": "不 برای حال و آینده، عادت و خواستن است: «نمی‌خورم». 没 برای کاری است که انجام نشده: «نخوردم». 有 فقط با 没 منفی می‌شود.",
+"bodyEn": "不: now, future, habit, will. 没: did not happen. 有 only takes 没.",
+"examples": [
+{
+"zh": "我不喝茶。",
+"py": "Wǒ bù hē chá.",
+"fa": "چای نمی‌خورم. (عادت)"
+},
+{
+"zh": "我没喝茶。",
+"py": "Wǒ méi hē chá.",
+"fa": "چای نخوردم."
+}
+],
+"check": {
+"q": "«دیروز نرفتم» کدام است؟",
+"options": [
+"我昨天没去。",
+"我昨天不去。",
+"我昨天不去了。"
+],
+"optionsPy": [
+"wǒ zuótiān méi qù",
+"wǒ zuótiān bú qù",
+"wǒ zuótiān bú qù le"
+],
+"answer": 0,
+"why": "برای کاری که در گذشته انجام نشده 没 می‌آید."
+}
+},
+{
+"id": "youdianr",
+"key": "点儿",
+"fa": "کمی: 有点儿 و 一点儿",
+"en": "有点儿 and 一点儿",
+"pattern": "有点儿 + صفت / فعل + 一点儿",
+"bodyFa": "有点儿 پیش از صفت یعنی «کمی» و معمولاً برای چیزی ناخوشایند است: 有点儿冷. 一点儿 بعد از فعل یا صفت می‌آید: 便宜一点儿.",
+"bodyEn": "有点儿 before an adjective (often unpleasant); 一点儿 after a verb or adjective.",
+"examples": [
+{
+"zh": "今天有点儿冷。",
+"py": "Jīntiān yǒudiǎnr lěng.",
+"fa": "امروز کمی سرد است."
+},
+{
+"zh": "便宜一点儿吧。",
+"py": "Piányi yìdiǎnr ba.",
+"fa": "کمی ارزان‌تر کنید دیگر."
+}
+],
+"check": {
+"q": "«کمی گران است» کدام است؟",
+"options": [
+"有点儿贵。",
+"贵有点儿。",
+"一点儿贵。"
+],
+"optionsPy": [
+"yǒudiǎnr guì",
+"guì yǒudiǎnr",
+"yìdiǎnr guì"
+],
+"answer": 0,
+"why": "برای «کمی + صفت» از 有点儿 پیش از صفت استفاده می‌شود."
+}
+}
+],
+"dialogues": [
+{
+"id": "hello",
+"fa": "سلام و خداحافظی",
+"en": "Hello and goodbye",
+"lines": [
+{
+"who": "A",
+"zh": "你好！",
+"py": "Nǐ hǎo!",
+"fa": "سلام!"
+},
+{
+"who": "B",
+"zh": "你好！",
+"py": "Nǐ hǎo!",
+"fa": "سلام!"
+},
+{
+"who": "A",
+"zh": "再见！",
+"py": "Zàijiàn!",
+"fa": "خداحافظ!"
+},
+{
+"who": "B",
+"zh": "明天见！",
+"py": "Míngtiān jiàn!",
+"fa": "فردا می‌بینمت!"
+}
+],
+"check": {
+"q": "B کی دوباره A را می‌بیند؟",
+"options": [
+"فردا",
+"امروز",
+"هیچ‌وقت"
+],
+"answer": 0
+}
+},
+{
+"id": "name",
+"fa": "اسمت چیست؟",
+"en": "What is your name?",
+"lines": [
+{
+"who": "A",
+"zh": "你叫什么名字？",
+"py": "Nǐ jiào shénme míngzi?",
+"fa": "اسمت چیست؟"
+},
+{
+"who": "B",
+"zh": "我叫小文。你呢？",
+"py": "Wǒ jiào Xiǎo Wén. Nǐ ne?",
+"fa": "اسمم شیائو وِن است. تو چطور؟"
+},
+{
+"who": "A",
+"zh": "我叫大明。认识你很高兴。",
+"py": "Wǒ jiào Dà Míng. Rènshi nǐ hěn gāoxìng.",
+"fa": "اسمم دا مینگ است. از آشنایی‌ات خوشحالم."
+},
+{
+"who": "B",
+"zh": "我也很高兴。",
+"py": "Wǒ yě hěn gāoxìng.",
+"fa": "من هم خوشحالم."
+}
+],
+"check": {
+"q": "اسم B چیست؟",
+"options": [
+"شیائو وِن",
+"دا مینگ",
+"گفته نشد"
+],
+"answer": 0
+}
+},
+{
+"id": "thanks",
+"fa": "ممنون و ببخشید",
+"en": "Thanks and sorry",
+"lines": [
+{
+"who": "A",
+"zh": "谢谢你！",
+"py": "Xièxie nǐ!",
+"fa": "ممنونم!"
+},
+{
+"who": "B",
+"zh": "不客气。",
+"py": "Bú kèqi.",
+"fa": "خواهش می‌کنم."
+},
+{
+"who": "A",
+"zh": "对不起！",
+"py": "Duìbuqǐ!",
+"fa": "ببخشید!"
+},
+{
+"who": "B",
+"zh": "没关系。",
+"py": "Méi guānxi.",
+"fa": "اشکالی ندارد."
+}
+],
+"check": {
+"q": "پاسخ طبیعی به 对不起 چیست؟",
+"options": [
+"没关系",
+"不客气",
+"再见"
+],
+"answer": 0
+}
+},
+{
+"id": "family",
+"fa": "خانواده",
+"en": "Family",
+"lines": [
+{
+"who": "A",
+"zh": "你家有几口人？",
+"py": "Nǐ jiā yǒu jǐ kǒu rén?",
+"fa": "خانواده‌تان چند نفرند؟"
+},
+{
+"who": "B",
+"zh": "四口人：爸爸、妈妈、姐姐和我。",
+"py": "Sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+"fa": "چهار نفر: پدر، مادر، خواهر بزرگ‌تر و من."
+},
+{
+"who": "A",
+"zh": "你姐姐工作吗？",
+"py": "Nǐ jiějie gōngzuò ma?",
+"fa": "خواهرت کار می‌کند؟"
+},
+{
+"who": "B",
+"zh": "她是老师，在中学工作。",
+"py": "Tā shì lǎoshī, zài zhōngxué gōngzuò.",
+"fa": "معلم است و در دبیرستان کار می‌کند."
+}
+],
+"check": {
+"q": "خواهر B کجا کار می‌کند؟",
+"options": [
+"دبیرستان",
+"بیمارستان",
+"شرکت"
+],
+"answer": 0
+}
+},
+{
+"id": "time",
+"fa": "ساعت چند است؟",
+"en": "What time is it?",
+"lines": [
+{
+"who": "A",
+"zh": "现在几点？",
+"py": "Xiànzài jǐ diǎn?",
+"fa": "الان ساعت چند است؟"
+},
+{
+"who": "B",
+"zh": "八点半。",
+"py": "Bā diǎn bàn.",
+"fa": "هشت و نیم."
+},
+{
+"who": "A",
+"zh": "我九点上课，我们去学校吧！",
+"py": "Wǒ jiǔ diǎn shàngkè, wǒmen qù xuéxiào ba!",
+"fa": "ساعت نه کلاس دارم، بیا برویم مدرسه!"
+}
+],
+"check": {
+"q": "کلاس A ساعت چند است؟",
+"options": [
+"نه",
+"هشت و نیم",
+"هشت"
+],
+"answer": 0
+}
+},
+{
+"id": "shop",
+"fa": "خرید میوه",
+"en": "Buying fruit",
+"lines": [
+{
+"who": "A",
+"zh": "这个苹果多少钱？",
+"py": "Zhège píngguǒ duōshao qián?",
+"fa": "این سیب چند است؟"
+},
+{
+"who": "B",
+"zh": "五块。",
+"py": "Wǔ kuài.",
+"fa": "پنج یوان."
+},
+{
+"who": "A",
+"zh": "太贵了，便宜一点儿吧。",
+"py": "Tài guì le, piányi yìdiǎnr ba.",
+"fa": "خیلی گران است، کمی ارزان‌تر بدهید."
+},
+{
+"who": "B",
+"zh": "四块吧。你要几个？",
+"py": "Sì kuài ba. Nǐ yào jǐ ge?",
+"fa": "چهار یوان. چندتا می‌خواهید؟"
+},
+{
+"who": "A",
+"zh": "两个。",
+"py": "Liǎng ge.",
+"fa": "دوتا."
+}
+],
+"check": {
+"q": "قیمت آخر هر سیب چند است؟",
+"options": [
+"چهار یوان",
+"پنج یوان",
+"دو یوان"
+],
+"answer": 0
+}
+},
+{
+"id": "phone",
+"fa": "تلفن",
+"en": "On the phone",
+"lines": [
+{
+"who": "A",
+"zh": "喂，你好！请问，老师在家吗？",
+"py": "Wéi, nǐ hǎo! Qǐngwèn, lǎoshī zài jiā ma?",
+"fa": "الو، سلام! ببخشید، استاد خانه هستند؟"
+},
+{
+"who": "B",
+"zh": "他不在。他去医院了。",
+"py": "Tā bú zài. Tā qù yīyuàn le.",
+"fa": "نیستند. به بیمارستان رفته‌اند."
+},
+{
+"who": "A",
+"zh": "好，我下午再打电话。谢谢！",
+"py": "Hǎo, wǒ xiàwǔ zài dǎ diànhuà. Xièxie!",
+"fa": "باشد، بعدازظهر دوباره زنگ می‌زنم. ممنون!"
+}
+],
+"check": {
+"q": "استاد کجا رفته است؟",
+"options": [
+"بیمارستان",
+"مدرسه",
+"شرکت"
+],
+"answer": 0
+}
+},
+{
+"id": "food",
+"fa": "در رستوران",
+"en": "At a restaurant",
+"lines": [
+{
+"who": "A",
+"zh": "你想吃什么？",
+"py": "Nǐ xiǎng chī shénme?",
+"fa": "چه دوست داری بخوری؟"
+},
+{
+"who": "B",
+"zh": "我想吃饺子。你呢？",
+"py": "Wǒ xiǎng chī jiǎozi. Nǐ ne?",
+"fa": "دلم جیائوزی (پیراشکی آب‌پز) می‌خواهد. تو چطور؟"
+},
+{
+"who": "A",
+"zh": "我要一个米饭和一个菜。",
+"py": "Wǒ yào yí ge mǐfàn hé yí ge cài.",
+"fa": "من یک برنج و یک خوراک می‌خواهم."
+},
+{
+"who": "B",
+"zh": "喝什么？茶还是水？",
+"py": "Hē shénme? Chá háishi shuǐ?",
+"fa": "چه می‌نوشی؟ چای یا آب؟"
+},
+{
+"who": "A",
+"zh": "茶吧。",
+"py": "Chá ba.",
+"fa": "چای."
+}
+],
+"check": {
+"q": "A چه می‌نوشد؟",
+"options": [
+"چای",
+"آب",
+"شیر"
+],
+"answer": 0
+}
+},
+{
+"id": "weather",
+"fa": "هوا",
+"en": "The weather",
+"lines": [
+{
+"who": "A",
+"zh": "今天天气怎么样？",
+"py": "Jīntiān tiānqì zěnmeyàng?",
+"fa": "هوای امروز چطور است؟"
+},
+{
+"who": "B",
+"zh": "有点儿冷，下午可能下雨。",
+"py": "Yǒudiǎnr lěng, xiàwǔ kěnéng xià yǔ.",
+"fa": "کمی سرد است؛ شاید بعدازظهر باران بیاید."
+},
+{
+"who": "A",
+"zh": "那我不去商店了，在家看书。",
+"py": "Nà wǒ bú qù shāngdiàn le, zài jiā kàn shū.",
+"fa": "پس به مغازه نمی‌روم، در خانه کتاب می‌خوانم."
+}
+],
+"check": {
+"q": "A تصمیم می‌گیرد چه کند؟",
+"options": [
+"در خانه کتاب بخواند",
+"به مغازه برود",
+"به مدرسه برود"
+],
+"answer": 0
+}
+},
+{
+"id": "weekend",
+"fa": "برنامه‌ی یکشنبه",
+"en": "Sunday plans",
+"lines": [
+{
+"who": "A",
+"zh": "星期天你想做什么？",
+"py": "Xīngqītiān nǐ xiǎng zuò shénme?",
+"fa": "یکشنبه می‌خواهی چه کار کنی؟"
+},
+{
+"who": "B",
+"zh": "我想去看电影。你去吗？",
+"py": "Wǒ xiǎng qù kàn diànyǐng. Nǐ qù ma?",
+"fa": "می‌خواهم سینما بروم. تو می‌آیی؟"
+},
+{
+"who": "A",
+"zh": "好！几点？",
+"py": "Hǎo! Jǐ diǎn?",
+"fa": "باشه! ساعت چند؟"
+},
+{
+"who": "B",
+"zh": "下午两点，在电影院见。",
+"py": "Xiàwǔ liǎng diǎn, zài diànyǐngyuàn jiàn.",
+"fa": "ساعت دو بعدازظهر، دم سینما می‌بینمت."
+}
+],
+"check": {
+"q": "کجا همدیگر را می‌بینند؟",
+"options": [
+"سینما",
+"مدرسه",
+"فروشگاه"
+],
+"answer": 0
+}
+},
+{
+"id": "doctor",
+"fa": "در بیمارستان",
+"en": "At the hospital",
+"lines": [
+{
+"who": "A",
+"zh": "你怎么了？",
+"py": "Nǐ zěnme le?",
+"fa": "چه شده؟"
+},
+{
+"who": "B",
+"zh": "我病了，想睡觉。",
+"py": "Wǒ bìng le, xiǎng shuìjiào.",
+"fa": "مریض شده‌ام و خوابم می‌آید."
+},
+{
+"who": "A",
+"zh": "你去医院看病吧。",
+"py": "Nǐ qù yīyuàn kànbìng ba.",
+"fa": "برو بیمارستان پیش دکتر."
+},
+{
+"who": "B",
+"zh": "好，我明天去。",
+"py": "Hǎo, wǒ míngtiān qù.",
+"fa": "باشه، فردا می‌روم."
+}
+],
+"check": {
+"q": "B کی به بیمارستان می‌رود؟",
+"options": [
+"فردا",
+"الان",
+"امشب"
+],
+"answer": 0
+}
+},
+{
+"id": "taxi",
+"fa": "تاکسی",
+"en": "Taking a taxi",
+"lines": [
+{
+"who": "A",
+"zh": "你好，去哪儿？",
+"py": "Nǐ hǎo, qù nǎr?",
+"fa": "سلام، کجا می‌روید؟"
+},
+{
+"who": "B",
+"zh": "去电影院。要多少时间？",
+"py": "Qù diànyǐngyuàn. Yào duōshao shíjiān?",
+"fa": "سینما. چقدر طول می‌کشد؟"
+},
+{
+"who": "A",
+"zh": "二十分钟。",
+"py": "Èrshí fēnzhōng.",
+"fa": "بیست دقیقه."
+},
+{
+"who": "B",
+"zh": "好，谢谢！",
+"py": "Hǎo, xièxie!",
+"fa": "باشه، ممنون!"
+}
+],
+"check": {
+"q": "B کجا می‌رود؟",
+"options": [
+"سینما",
+"فرودگاه",
+"بیمارستان"
+],
+"answer": 0
+}
+},
+{
+"id": "school",
+"fa": "دوست تازه در مدرسه",
+"en": "A new classmate",
+"lines": [
+{
+"who": "A",
+"zh": "你是新同学吗？",
+"py": "Nǐ shì xīn tóngxué ma?",
+"fa": "هم‌کلاسی تازه‌ای؟"
+},
+{
+"who": "B",
+"zh": "是，我叫小文。你在哪个班？",
+"py": "Shì, wǒ jiào Xiǎo Wén. Nǐ zài nǎge bān?",
+"fa": "بله، اسمم شیائو وِن است. تو در کدام کلاسی؟"
+},
+{
+"who": "A",
+"zh": "我也在这个班。我们是同学了！",
+"py": "Wǒ yě zài zhège bān. Wǒmen shì tóngxué le!",
+"fa": "من هم در همین کلاسم. حالا هم‌کلاسی هستیم!"
+}
+],
+"check": {
+"q": "A و B چه نسبتی دارند؟",
+"options": [
+"هم‌کلاسی",
+"خواهر و برادر",
+"معلم و شاگرد"
+],
+"answer": 0
+}
+},
+{
+"id": "busy",
+"fa": "سرت شلوغ است؟",
+"en": "Are you busy?",
+"lines": [
+{
+"who": "A",
+"zh": "你忙吗？",
+"py": "Nǐ máng ma?",
+"fa": "سرت شلوغ است؟"
+},
+{
+"who": "B",
+"zh": "很忙。我天天都上班。你呢？",
+"py": "Hěn máng. Wǒ tiāntiān dōu shàngbān. Nǐ ne?",
+"fa": "خیلی. هر روز سر کار می‌روم. تو چطور؟"
+},
+{
+"who": "A",
+"zh": "我不太忙。",
+"py": "Wǒ bú tài máng.",
+"fa": "من خیلی سرم شلوغ نیست."
+}
+],
+"check": {
+"q": "B چند روز در هفته کار می‌کند؟",
+"options": [
+"هر روز",
+"هیچ روز",
+"فقط یکشنبه"
+],
+"answer": 0
+}
+}
+]
+}

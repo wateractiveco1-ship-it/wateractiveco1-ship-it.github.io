@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="./">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="چینی‌نگار: learn Mandarin Chinese in Persian.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF7EF">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="چینی‌نگار">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>چینی‌نگار · Mandarin World</title>
+  <meta name="claude:search" content="A Persian right-to-left mobile app for learning Mandarin Chinese: flashcards with spaced repetition, stroke-order writing practice, quizzes, pronunciation drills, sentences and a short story. Ink-and-gold design with a painted landscape, plus day, forest and picture themes. Similar to a vocabulary trainer or HSK study app.">
+  <style>html,body{margin:0;background:#FBF7EF}#boot{position:fixed;inset:0;display:grid;place-items:center;background:#FBF7EF}#boot i{width:26px;height:26px;border:2.5px solid #0E8A8633;border-top-color:#0E8A86;border-radius:50%;animation:r .8s linear infinite}@keyframes r{to{transform:rotate(1turn)}}</style>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="boot" role="progressbar" aria-label="در حال بارگذاری"><i></i></div>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script>addEventListener("flutter-first-frame",()=>document.getElementById("boot")?.remove())</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

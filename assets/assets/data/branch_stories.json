@@ -1,0 +1,1467 @@
+{
+"stories": [
+{
+"id": "first_day",
+"city": "beijing",
+"zh": "我在中国的第一天",
+"py": "Wǒ zài Zhōngguó de dì-yī tiān",
+"fa": "اولین روز من در چین",
+"en": "My first day in China",
+"level": "HSK 1–2",
+"intro": "تازه به پکن رسیده‌ای. دوستت لین شیائویو ساعت هفت شب در یک رستوران منتظرت است، ولی شارژ گوشی‌ات تمام شده. با چینی حرف بزن، تصمیم بگیر و خودت را به او برسان. هر انتخاب، ادامه‌ی داستان را عوض می‌کند.",
+"intro_en": "You have just landed in Beijing. Your friend Lin Xiaoyu is waiting for you at a restaurant at 7 pm, but your phone is almost dead. Speak Chinese, make decisions and get there. Every choice changes the story.",
+"note": "این یک شبیه‌سازی آموزشی است؛ مراحل واقعی فرودگاه، هتل و حمل‌ونقل ممکن است فرق داشته باشد.",
+"note_en": "This is an educational simulation; real airport, hotel and transport procedures may differ.",
+"cast": {
+"xy": {
+"zh": "林小雨",
+"py": "Lín Xiǎoyǔ",
+"fa": "لین شیائویو، دوست چینی تو",
+"en": "Lin Xiaoyu, your Chinese friend"
+},
+"staff": {
+"zh": "工作人员",
+"py": "gōngzuò rényuán",
+"fa": "کارمند فرودگاه",
+"en": "airport staff"
+},
+"clerk": {
+"zh": "售票员",
+"py": "shòupiàoyuán",
+"fa": "باجه‌ی بلیت مترو",
+"en": "ticket clerk"
+},
+"zhang": {
+"zh": "张师傅",
+"py": "Zhāng shīfu",
+"fa": "آقای ژانگ، راننده‌ی تاکسی",
+"en": "Mr Zhang, taxi driver"
+},
+"wang": {
+"zh": "小王",
+"py": "Xiǎo Wáng",
+"fa": "شیائو وانگ، پذیرش هتل",
+"en": "Xiao Wang, hotel reception"
+},
+"man": {
+"zh": "路人",
+"py": "lùrén",
+"fa": "رهگذر",
+"en": "passer-by"
+},
+"chen": {
+"zh": "陈阿姨",
+"py": "Chén āyí",
+"fa": "خانم چن، میوه‌فروش",
+"en": "Auntie Chen, fruit seller"
+},
+"waiter": {
+"zh": "服务员",
+"py": "fúwùyuán",
+"fa": "گارسون",
+"en": "waiter"
+},
+"me": {
+"zh": "我",
+"py": "wǒ",
+"fa": "تو",
+"en": "you"
+}
+},
+"start": "s1",
+"scenes": {
+"s1": {
+"image": "assets/stories/first_day/s1.webp",
+"align": [
+0,
+0
+],
+"place": "فرودگاه پکن",
+"place_en": "Beijing airport",
+"time": "16:00",
+"narr": "ساعت چهار بعدازظهر است. شارژ گوشی‌ات پنج درصد است. پیامی از شیائویو رسیده:",
+"narr_en": "It's 4 pm. Your phone battery is at five percent. A message from Xiaoyu:",
+"lines": [
+{
+"who": "xy",
+"zh": "欢迎来北京！我晚上七点在老北京饭馆等你。",
+"py": "Huānyíng lái Běijīng! Wǒ wǎnshang qī diǎn zài Lǎo Běijīng fànguǎn děng nǐ.",
+"fa": "به پکن خوش آمدی! ساعت هفت شب در رستوران «پکنِ قدیم» منتظرت هستم.",
+"en": "Welcome to Beijing! I'll wait for you at Old Beijing Restaurant at 7 tonight."
+}
+],
+"task": "اول باید به هتل بروی. از کارمند فرودگاه بپرس ایستگاه مترو کجاست.",
+"task_en": "First go to the hotel. Ask a member of staff where the metro station is.",
+"words": [
+[
+"地铁站",
+"dìtiězhàn",
+"ایستگاه مترو"
+],
+[
+"在哪儿",
+"zài nǎr",
+"کجاست"
+],
+[
+"请问",
+"qǐngwèn",
+"ببخشید، می‌شود بپرسم"
+]
+],
+"choices": [
+{
+"kind": "go",
+"zh": "请问，地铁站在哪儿？",
+"py": "Qǐngwèn, dìtiězhàn zài nǎr?",
+"fa": "ببخشید، ایستگاه مترو کجاست؟",
+"en": "Excuse me, where is the metro station?",
+"reply": [
+{
+"who": "staff",
+"zh": "一直往前走，在左边。",
+"py": "Yìzhí wǎng qián zǒu, zài zuǒbian.",
+"fa": "مستقیم برو جلو، سمت چپ است.",
+"en": "Go straight ahead, it is on the left."
+}
+],
+"next": "s2"
+},
+{
+"kind": "go",
+"zh": "地铁！地铁在哪儿？",
+"py": "Dìtiě! Dìtiě zài nǎr?",
+"fa": "مترو! مترو کجاست؟",
+"en": "Metro! Where is the metro?",
+"reply": [
+{
+"who": "staff",
+"zh": "……在那儿。",
+"py": "……Zài nàr.",
+"fa": "…آن‌جاست.",
+"en": "…Over there."
+}
+],
+"note": "فهمید، ولی با «请问» شروع کنی مؤدبانه‌تر است.",
+"note_en": "Understood, but starting with 请问 is more polite.",
+"good": false,
+"next": "s2"
+},
+{
+"kind": "wrong",
+"zh": "我是地铁站。",
+"py": "Wǒ shì dìtiězhàn.",
+"fa": "من ایستگاه مترو هستم.",
+"en": "I am the metro station.",
+"reply": [
+{
+"who": "staff",
+"zh": "啊？什么？",
+"py": "Á? Shénme?",
+"fa": "ها؟ چی؟",
+"en": "Huh? What?"
+}
+],
+"note": "این جمله یعنی «من ایستگاه مترو هستم»! برای پرسیدن جا بگو: «… 在哪儿？»",
+"note_en": "That means \"I am the metro station\"! To ask where, say \"… 在哪儿？\""
+}
+],
+"quiz": [
+{
+"zh": "小雨在哪儿等你？",
+"py": "Xiǎoyǔ zài nǎr děng nǐ?",
+"fa": "شیائویو کجا منتظرت است؟",
+"en": "Where is Xiaoyu waiting for you?",
+"answer": 0,
+"options": [
+{
+"zh": "老北京饭馆",
+"py": "Lǎo Běijīng fànguǎn",
+"fa": "رستوران پکن قدیم",
+"en": "Old Beijing Restaurant"
+},
+{
+"zh": "北京饭店",
+"py": "Běijīng Fàndiàn",
+"fa": "هتل پکن",
+"en": "Beijing Hotel"
+},
+{
+"zh": "地铁站",
+"py": "dìtiězhàn",
+"fa": "ایستگاه مترو",
+"en": "The metro station"
+}
+]
+}
+]
+},
+"s2": {
+"image": "assets/stories/first_day/s2.webp",
+"align": [
+0,
+0
+],
+"place": "خروجی فرودگاه",
+"place_en": "Airport exit",
+"time": "16:20",
+"narr": "کنار ورودی مترو، صف تاکسی هم هست. مترو ارزان است ولی باید راه را خودت پیدا کنی؛ تاکسی گران‌تر است ولی تا در هتل می‌برد.",
+"narr_en": "Next to the metro entrance there is a taxi queue. The metro is cheap but you must find the way yourself; a taxi costs more but takes you to the door.",
+"lines": [],
+"task": "تصمیم بگیر و بگو با چه می‌روی.",
+"task_en": "Decide, and say how you will go.",
+"words": [
+[
+"坐地铁",
+"zuò dìtiě",
+"با مترو رفتن"
+],
+[
+"打车",
+"dǎchē",
+"تاکسی گرفتن"
+]
+],
+"choices": [
+{
+"kind": "go",
+"zh": "我坐地铁去。",
+"py": "Wǒ zuò dìtiě qù.",
+"fa": "با مترو می‌روم.",
+"en": "I'll take the metro.",
+"reply": [],
+"set": [
+"metro"
+],
+"next": "s3m"
+},
+{
+"kind": "go",
+"zh": "我打车去。",
+"py": "Wǒ dǎchē qù.",
+"fa": "با تاکسی می‌روم.",
+"en": "I'll take a taxi.",
+"reply": [],
+"set": [
+"taxi"
+],
+"next": "s3t"
+}
+],
+"quiz": [
+{
+"zh": "你可以怎么去饭店？",
+"py": "Nǐ kěyǐ zěnme qù fàndiàn?",
+"fa": "با چه می‌توانی به هتل بروی؟",
+"en": "How can you get to the hotel?",
+"answer": 0,
+"options": [
+{
+"zh": "坐地铁或者打车",
+"py": "zuò dìtiě huòzhě dǎchē",
+"fa": "با مترو یا تاکسی",
+"en": "By metro or taxi"
+},
+{
+"zh": "坐飞机",
+"py": "zuò fēijī",
+"fa": "با هواپیما",
+"en": "By plane"
+},
+{
+"zh": "坐船",
+"py": "zuò chuán",
+"fa": "با قایق",
+"en": "By boat"
+}
+]
+}
+]
+},
+"s3m": {
+"image": "assets/stories/first_day/s3m.webp",
+"align": [
+0,
+0
+],
+"place": "ایستگاه مترو",
+"place_en": "Metro station",
+"time": "16:30",
+"narr": "به باجه‌ی بلیت می‌رسی. هتلت در محله‌ی وانگ‌فوجینگ است.",
+"narr_en": "You reach the ticket counter. Your hotel is in Wangfujing.",
+"lines": [
+{
+"who": "clerk",
+"zh": "你好，去哪儿？",
+"py": "Nǐ hǎo, qù nǎr?",
+"fa": "سلام، کجا می‌روی؟",
+"en": "Hello, where to?"
+}
+],
+"task": "یک بلیت تا وانگ‌فوجینگ بخر.",
+"task_en": "Buy one ticket to Wangfujing.",
+"words": [
+[
+"一张票",
+"yì zhāng piào",
+"یک بلیت"
+],
+[
+"王府井",
+"Wángfǔjǐng",
+"وانگ‌فوجینگ"
+],
+[
+"换",
+"huàn",
+"عوض کردن (خط)"
+]
+],
+"choices": [
+{
+"kind": "info",
+"zh": "多少钱一张？",
+"py": "Duōshao qián yì zhāng?",
+"fa": "هر بلیت چند است؟",
+"en": "How much is one ticket?",
+"reply": [
+{
+"who": "clerk",
+"zh": "看你去哪儿。",
+"py": "Kàn nǐ qù nǎr.",
+"fa": "بستگی دارد کجا بروی.",
+"en": "Depends where you go."
+}
+]
+},
+{
+"kind": "wrong",
+"zh": "我要两张票。",
+"py": "Wǒ yào liǎng zhāng piào.",
+"fa": "دو بلیت می‌خواهم.",
+"en": "I want two tickets.",
+"reply": [
+{
+"who": "clerk",
+"zh": "两张？你们几个人？",
+"py": "Liǎng zhāng? Nǐmen jǐ ge rén?",
+"fa": "دو تا؟ چند نفرید؟",
+"en": "Two? How many of you?"
+}
+],
+"note": "تو تنهایی؛ «一张» یعنی یک بلیت.",
+"note_en": "You are alone; 一张 means one ticket."
+},
+{
+"kind": "go",
+"zh": "我要一张票，去王府井。",
+"py": "Wǒ yào yì zhāng piào, qù Wángfǔjǐng.",
+"fa": "یک بلیت می‌خواهم، به وانگ‌فوجینگ.",
+"en": "One ticket to Wangfujing, please.",
+"reply": [
+{
+"who": "clerk",
+"zh": "好，五块。坐两站，然后换一号线。",
+"py": "Hǎo, wǔ kuài. Zuò liǎng zhàn, ránhòu huàn yī hào xiàn.",
+"fa": "باشه، پنج یوان. دو ایستگاه برو، بعد به خط ۱ عوض کن.",
+"en": "OK, five yuan. Two stops, then change to Line 1."
+}
+],
+"next": "s4"
+}
+],
+"quiz": [
+{
+"zh": "一张地铁票多少钱？",
+"py": "Yì zhāng dìtiě piào duōshao qián?",
+"fa": "یک بلیت مترو چند است؟",
+"en": "How much is one metro ticket?",
+"answer": 0,
+"options": [
+{
+"zh": "五块",
+"py": "wǔ kuài",
+"fa": "پنج یوان",
+"en": "Five yuan"
+},
+{
+"zh": "六块",
+"py": "liù kuài",
+"fa": "شش یوان",
+"en": "Six yuan"
+},
+{
+"zh": "十块",
+"py": "shí kuài",
+"fa": "ده یوان",
+"en": "Ten yuan"
+}
+]
+}
+]
+},
+"s3t": {
+"image": "assets/stories/first_day/s3t.webp",
+"align": [
+0,
+0
+],
+"place": "در تاکسی",
+"place_en": "In the taxi",
+"time": "16:30",
+"narr": "سوار تاکسی می‌شوی. شیائویو برایت در «هتل پکن» در وانگ‌فوجینگ اتاق رزرو کرده است.",
+"narr_en": "You get in a taxi. Xiaoyu booked you a room at the Beijing Hotel in Wangfujing.",
+"lines": [
+{
+"who": "zhang",
+"zh": "您好！去哪儿？",
+"py": "Nín hǎo! Qù nǎr?",
+"fa": "سلام! کجا می‌روید؟",
+"en": "Hello! Where to?"
+}
+],
+"task": "بگو کجا می‌روی.",
+"task_en": "Say where you are going.",
+"words": [
+[
+"北京饭店",
+"Běijīng Fàndiàn",
+"هتل پکن"
+],
+[
+"大概",
+"dàgài",
+"حدوداً"
+],
+[
+"一个小时",
+"yí ge xiǎoshí",
+"یک ساعت"
+]
+],
+"choices": [
+{
+"kind": "info",
+"zh": "多少钱？",
+"py": "Duōshao qián?",
+"fa": "چقدر می‌شود؟",
+"en": "How much?",
+"reply": [
+{
+"who": "zhang",
+"zh": "看你去哪儿。",
+"py": "Kàn nǐ qù nǎr.",
+"fa": "بستگی دارد کجا بروید.",
+"en": "Depends where you go."
+}
+]
+},
+{
+"kind": "wrong",
+"zh": "我不知道。",
+"py": "Wǒ bù zhīdào.",
+"fa": "نمی‌دانم.",
+"en": "I don't know.",
+"reply": [
+{
+"who": "zhang",
+"zh": "你不知道？那我们去哪儿呢？",
+"py": "Nǐ bù zhīdào? Nà wǒmen qù nǎr ne?",
+"fa": "نمی‌دانی؟ پس کجا برویم؟",
+"en": "You don't know? Then where are we going?"
+}
+],
+"note": "اسم هتل را بگو: 北京饭店.",
+"note_en": "Say the hotel name: 北京饭店."
+},
+{
+"kind": "go",
+"zh": "去北京饭店，在王府井。",
+"py": "Qù Běijīng Fàndiàn, zài Wángfǔjǐng.",
+"fa": "برویم هتل پکن، در وانگ‌فوجینگ.",
+"en": "To the Beijing Hotel, in Wangfujing.",
+"reply": [
+{
+"who": "zhang",
+"zh": "好的。大概一个小时，一百多块。",
+"py": "Hǎo de. Dàgài yí ge xiǎoshí, yìbǎi duō kuài.",
+"fa": "باشه. حدود یک ساعت، صد و خرده‌ای یوان.",
+"en": "OK. About an hour, a bit over a hundred yuan."
+}
+],
+"next": "s4"
+}
+],
+"quiz": [
+{
+"zh": "打车去饭店大概要多长时间？",
+"py": "Dǎchē qù fàndiàn dàgài yào duō cháng shíjiān?",
+"fa": "با تاکسی تا هتل حدوداً چقدر طول می‌کشد؟",
+"en": "About how long is the taxi ride to the hotel?",
+"answer": 0,
+"options": [
+{
+"zh": "一个小时",
+"py": "yí ge xiǎoshí",
+"fa": "یک ساعت",
+"en": "An hour"
+},
+{
+"zh": "十分钟",
+"py": "shí fēnzhōng",
+"fa": "ده دقیقه",
+"en": "Ten minutes"
+},
+{
+"zh": "三个小时",
+"py": "sān ge xiǎoshí",
+"fa": "سه ساعت",
+"en": "Three hours"
+}
+]
+}
+]
+},
+"s4": {
+"image": "assets/stories/first_day/s4.webp",
+"align": [
+0,
+0
+],
+"place": "پذیرش هتل",
+"place_en": "Hotel reception",
+"time": "17:40",
+"narr": "به هتل رسیدی. شیائویو به اسم تو اتاق رزرو کرده است.",
+"narr_en": "You reach the hotel. Xiaoyu booked a room in your name.",
+"lines": [
+{
+"who": "wang",
+"zh": "您好！欢迎！有预订吗？",
+"py": "Nín hǎo! Huānyíng! Yǒu yùdìng ma?",
+"fa": "سلام! خوش آمدید! رزرو دارید؟",
+"en": "Hello! Welcome! Do you have a booking?"
+}
+],
+"task": "جواب بده و پاسپورتت را بده.",
+"task_en": "Answer and hand over your passport.",
+"words": [
+[
+"预订",
+"yùdìng",
+"رزرو"
+],
+[
+"护照",
+"hùzhào",
+"پاسپورت"
+],
+[
+"房卡",
+"fángkǎ",
+"کارت اتاق"
+]
+],
+"choices": [
+{
+"kind": "wrong",
+"zh": "你好吗？",
+"py": "Nǐ hǎo ma?",
+"fa": "حالت خوب است؟",
+"en": "How are you?",
+"reply": [
+{
+"who": "wang",
+"zh": "我很好，谢谢！您有预订吗？",
+"py": "Wǒ hěn hǎo, xièxie! Nín yǒu yùdìng ma?",
+"fa": "خوبم، ممنون! رزرو دارید؟",
+"en": "I'm fine, thanks! Do you have a booking?"
+}
+],
+"note": "او پرسید رزرو داری یا نه. جواب «بله» می‌شود: 有.",
+"note_en": "She asked whether you have a booking. \"Yes\" here is 有."
+},
+{
+"kind": "go",
+"zh": "没有预订。",
+"py": "Méiyǒu yùdìng.",
+"fa": "رزرو ندارم.",
+"en": "I don't have a booking.",
+"reply": [
+{
+"who": "wang",
+"zh": "没关系，还有房间。请给我看一下护照。",
+"py": "Méi guānxi, hái yǒu fángjiān. Qǐng gěi wǒ kàn yíxià hùzhào.",
+"fa": "اشکالی ندارد، اتاق هست. لطفاً پاسپورتتان را نشان بدهید.",
+"en": "No problem, we have rooms. May I see your passport?"
+}
+],
+"note": "کار درست شد، ولی تو رزرو داشتی؛ حالا اتاق گران‌تری گرفتی.",
+"note_en": "It worked, but you did have a booking; now you got a pricier room.",
+"good": false,
+"next": "s5"
+},
+{
+"kind": "go",
+"zh": "有。这是我的护照。",
+"py": "Yǒu. Zhè shì wǒ de hùzhào.",
+"fa": "بله. این پاسپورت من است.",
+"en": "Yes. Here is my passport.",
+"reply": [
+{
+"who": "wang",
+"zh": "好的，您的房间是八零六，这是房卡。",
+"py": "Hǎo de, nín de fángjiān shì bā líng liù, zhè shì fángkǎ.",
+"fa": "بسیار خوب، اتاق شما ۸۰۶ است، این کارت اتاق است.",
+"en": "Thank you, your room is 806, here is the key card."
+}
+],
+"next": "s5"
+}
+],
+"quiz": [
+{
+"zh": "小王问你什么？",
+"py": "Xiǎo Wáng wèn nǐ shénme?",
+"fa": "شیائو وانگ از تو چه پرسید؟",
+"en": "What did Xiao Wang ask you?",
+"answer": 0,
+"options": [
+{
+"zh": "有没有预订",
+"py": "yǒu méiyǒu yùdìng",
+"fa": "رزرو داری یا نه",
+"en": "Whether you have a booking"
+},
+{
+"zh": "你叫什么名字",
+"py": "nǐ jiào shénme míngzi",
+"fa": "اسمت چیست",
+"en": "Your name"
+},
+{
+"zh": "你去哪儿",
+"py": "nǐ qù nǎr",
+"fa": "کجا می‌روی",
+"en": "Where you are going"
+}
+]
+}
+]
+},
+"s5": {
+"image": "assets/stories/first_day/s5.webp",
+"align": [
+0,
+0
+],
+"place": "لابی هتل",
+"place_en": "Hotel lobby",
+"time": "18:10",
+"narr": "ساعت شش است. گوشی‌ات خاموش شده و نمی‌دانی رستوران کجاست. پیش از رفتن یک چیز از پذیرش بخواه.",
+"narr_en": "It's six. Your phone has died and you don't know where the restaurant is. Ask reception for one thing before you leave.",
+"lines": [
+{
+"who": "wang",
+"zh": "还有什么需要吗？",
+"py": "Hái yǒu shénme xūyào ma?",
+"fa": "چیز دیگری لازم دارید؟",
+"en": "Anything else you need?"
+}
+],
+"task": "یکی را انتخاب کن؛ بعداً اثرش را می‌بینی.",
+"task_en": "Pick one; you will see what it changes later.",
+"words": [
+[
+"充电器",
+"chōngdiànqì",
+"شارژر"
+],
+[
+"怎么走",
+"zěnme zǒu",
+"چطور بروم"
+],
+[
+"路口",
+"lùkǒu",
+"تقاطع"
+]
+],
+"choices": [
+{
+"kind": "go",
+"zh": "你们有充电器吗？",
+"py": "Nǐmen yǒu chōngdiànqì ma?",
+"fa": "شارژر دارید؟",
+"en": "Do you have a charger?",
+"reply": [
+{
+"who": "wang",
+"zh": "有，给您。",
+"py": "Yǒu, gěi nín.",
+"fa": "بله، بفرمایید.",
+"en": "Yes, here you are."
+}
+],
+"note": "نیم ساعت گوشی را شارژ کردی؛ حالا نقشه داری.",
+"note_en": "You charged the phone for half an hour; now you have a map.",
+"set": [
+"charge"
+],
+"next": "s6"
+},
+{
+"kind": "go",
+"zh": "请问，老北京饭馆怎么走？",
+"py": "Qǐngwèn, Lǎo Běijīng fànguǎn zěnme zǒu?",
+"fa": "ببخشید، رستوران پکن قدیم را چطور بروم؟",
+"en": "Excuse me, how do I get to Old Beijing Restaurant?",
+"reply": [
+{
+"who": "wang",
+"zh": "出门往右走，过两个路口就到了，很近。",
+"py": "Chū mén wǎng yòu zǒu, guò liǎng ge lùkǒu jiù dào le, hěn jìn.",
+"fa": "از در که بیرون رفتید بپیچید راست، از دو تقاطع که رد شوید رسیده‌اید؛ خیلی نزدیک است.",
+"en": "Out the door, turn right, two crossings and you are there. Very close."
+}
+],
+"set": [
+"route"
+],
+"next": "s6"
+},
+{
+"kind": "go",
+"zh": "没事，我走了。",
+"py": "Méi shì, wǒ zǒu le.",
+"fa": "چیزی نیست، رفتم.",
+"en": "Nothing, I'm off.",
+"reply": [],
+"note": "بدون نقشه و بدون آدرس راه افتادی…",
+"note_en": "You left with no map and no directions…",
+"good": false,
+"next": "s6"
+}
+],
+"quiz": [
+{
+"zh": "你的手机怎么了？",
+"py": "Nǐ de shǒujī zěnme le?",
+"fa": "گوشی‌ات چه شده؟",
+"en": "What happened to your phone?",
+"answer": 0,
+"options": [
+{
+"zh": "没电了",
+"py": "méi diàn le",
+"fa": "شارژش تمام شده",
+"en": "The battery is dead"
+},
+{
+"zh": "丢了",
+"py": "diū le",
+"fa": "گم شده",
+"en": "It is lost"
+},
+{
+"zh": "在小雨那儿",
+"py": "zài Xiǎoyǔ nàr",
+"fa": "پیش شیائویو است",
+"en": "Xiaoyu has it"
+}
+]
+}
+]
+},
+"s6": {
+"image": "assets/world/street.webp",
+"align": [
+-0.4,
+0
+],
+"place": "خیابان وانگ‌فوجینگ",
+"place_en": "Wangfujing street",
+"time": "18:30",
+"route": [
+{
+"if": "route",
+"to": "s6a"
+},
+{
+"if": "charge",
+"to": "s6a"
+},
+{
+"to": "s6b"
+}
+]
+},
+"s6a": {
+"image": "assets/stories/first_day/s6a.webp",
+"align": [
+0,
+0
+],
+"place": "خیابان وانگ‌فوجینگ",
+"place_en": "Wangfujing street",
+"time": "18:30",
+"narr": "راه را پیدا کردی و هنوز وقت داری. کنار خیابان یک میوه‌فروشی هست.",
+"narr_en": "You found the way and still have time. There is a fruit shop by the road.",
+"lines": [],
+"task": "برای شیائویو چیزی می‌خری؟",
+"task_en": "Will you buy something for Xiaoyu?",
+"words": [
+[
+"水果",
+"shuǐguǒ",
+"میوه"
+],
+[
+"直接",
+"zhíjiē",
+"مستقیم"
+]
+],
+"choices": [
+{
+"kind": "go",
+"zh": "给小雨买点儿水果吧。",
+"py": "Gěi Xiǎoyǔ mǎi diǎnr shuǐguǒ ba.",
+"fa": "برای شیائویو کمی میوه بخرم.",
+"en": "Let's buy Xiaoyu some fruit.",
+"reply": [],
+"next": "s7"
+},
+{
+"kind": "go",
+"zh": "直接去饭馆。",
+"py": "Zhíjiē qù fànguǎn.",
+"fa": "مستقیم بروم رستوران.",
+"en": "Go straight to the restaurant.",
+"reply": [],
+"next": "s8"
+}
+],
+"quiz": [
+{
+"zh": "路边有什么店？",
+"py": "Lùbiān yǒu shénme diàn?",
+"fa": "کنار خیابان چه مغازه‌ای هست؟",
+"en": "What shop is by the road?",
+"answer": 0,
+"options": [
+{
+"zh": "水果店",
+"py": "shuǐguǒdiàn",
+"fa": "میوه‌فروشی",
+"en": "A fruit shop"
+},
+{
+"zh": "书店",
+"py": "shūdiàn",
+"fa": "کتاب‌فروشی",
+"en": "A bookshop"
+},
+{
+"zh": "咖啡店",
+"py": "kāfēidiàn",
+"fa": "کافه",
+"en": "A café"
+}
+]
+}
+]
+},
+"s6b": {
+"image": "assets/stories/first_day/s6b.webp",
+"align": [
+0,
+0
+],
+"place": "خیابانی ناآشنا",
+"place_en": "An unfamiliar street",
+"time": "18:40",
+"narr": "گم شدی! همه‌ی رستوران‌ها شبیه هم‌اند. از یک رهگذر بپرس.",
+"narr_en": "You are lost! All the restaurants look alike. Ask a passer-by.",
+"lines": [],
+"task": "از رهگذر راه رستوران را بپرس.",
+"task_en": "Ask the passer-by the way to the restaurant.",
+"words": [
+[
+"怎么走",
+"zěnme zǒu",
+"چطور بروم"
+],
+[
+"清楚",
+"qīngchu",
+"مطمئن، واضح"
+],
+[
+"水果店",
+"shuǐguǒdiàn",
+"میوه‌فروشی"
+]
+],
+"choices": [
+{
+"kind": "info",
+"zh": "现在几点？",
+"py": "Xiànzài jǐ diǎn?",
+"fa": "الان ساعت چند است؟",
+"en": "What time is it now?",
+"reply": [
+{
+"who": "man",
+"zh": "六点四十。",
+"py": "Liù diǎn sìshí.",
+"fa": "شش و چهل دقیقه.",
+"en": "Six forty."
+}
+]
+},
+{
+"kind": "wrong",
+"zh": "饭馆！饭馆！",
+"py": "Fànguǎn! Fànguǎn!",
+"fa": "رستوران! رستوران!",
+"en": "Restaurant! Restaurant!",
+"reply": [
+{
+"who": "man",
+"zh": "哪个饭馆？这儿的饭馆很多啊！",
+"py": "Nǎge fànguǎn? Zhèr de fànguǎn hěn duō a!",
+"fa": "کدام رستوران؟ این‌جا رستوران زیاد است!",
+"en": "Which restaurant? There are lots of restaurants here!"
+}
+],
+"note": "اسم رستوران را بگو و بپرس «…怎么走？».",
+"note_en": "Say the restaurant name and ask \"…怎么走？\"."
+},
+{
+"kind": "go",
+"zh": "请问，老北京饭馆怎么走？",
+"py": "Qǐngwèn, Lǎo Běijīng fànguǎn zěnme zǒu?",
+"fa": "ببخشید، رستوران پکن قدیم را چطور بروم؟",
+"en": "Excuse me, how do I get to Old Beijing Restaurant?",
+"reply": [
+{
+"who": "man",
+"zh": "老北京饭馆？我不太清楚。你问问那个水果店吧。",
+"py": "Lǎo Běijīng fànguǎn? Wǒ bú tài qīngchu. Nǐ wènwen nàge shuǐguǒdiàn ba.",
+"fa": "پکن قدیم؟ زیاد مطمئن نیستم. از آن میوه‌فروشی بپرس.",
+"en": "Old Beijing? I'm not sure. Ask that fruit shop."
+}
+],
+"set": [
+"lost"
+],
+"next": "s7"
+}
+],
+"quiz": [
+{
+"zh": "路人让你问谁？",
+"py": "Lùrén ràng nǐ wèn shéi?",
+"fa": "رهگذر گفت از کجا بپرسی؟",
+"en": "Who did the passer-by tell you to ask?",
+"answer": 0,
+"options": [
+{
+"zh": "那个水果店",
+"py": "nàge shuǐguǒdiàn",
+"fa": "آن میوه‌فروشی",
+"en": "That fruit shop"
+},
+{
+"zh": "饭店的工作人员",
+"py": "fàndiàn de gōngzuò rényuán",
+"fa": "کارمند هتل",
+"en": "The hotel staff"
+},
+{
+"zh": "出租车司机",
+"py": "chūzūchē sījī",
+"fa": "راننده‌ی تاکسی",
+"en": "A taxi driver"
+}
+]
+}
+]
+},
+"s7": {
+"image": "assets/stories/first_day/s7.webp",
+"align": [
+0,
+0
+],
+"place": "میوه‌فروشی خانم چن",
+"place_en": "Auntie Chen's fruit shop",
+"time": "18:45",
+"narr": "سیب‌های قرمز و براق جلوی مغازه چیده شده.",
+"narr_en": "Shiny red apples are piled at the front of the shop.",
+"lines": [
+{
+"who": "chen",
+"zh": "你好！要买什么？",
+"py": "Nǐ hǎo! Yào mǎi shénme?",
+"fa": "سلام! چه می‌خواهی بخری؟",
+"en": "Hello! What would you like?"
+}
+],
+"task": "قیمت را بپرس، اگر خواستی چانه بزن و بخر. (اگر گم شده‌ای، راه را هم بپرس.)",
+"task_en": "Ask the price, bargain if you like, and buy. (If you are lost, ask the way too.)",
+"words": [
+[
+"苹果",
+"píngguǒ",
+"سیب"
+],
+[
+"斤",
+"jīn",
+"جین (نیم کیلو)"
+],
+[
+"便宜",
+"piányi",
+"ارزان"
+],
+[
+"对面",
+"duìmiàn",
+"روبه‌رو"
+]
+],
+"choices": [
+{
+"kind": "info",
+"zh": "阿姨，请问老北京饭馆在哪儿？",
+"py": "Āyí, qǐngwèn Lǎo Běijīng fànguǎn zài nǎr?",
+"fa": "خانم، ببخشید رستوران پکن قدیم کجاست؟",
+"en": "Excuse me, where is Old Beijing Restaurant?",
+"reply": [
+{
+"who": "chen",
+"zh": "就在对面！你看，红色的门。",
+"py": "Jiù zài duìmiàn! Nǐ kàn, hóngsè de mén.",
+"fa": "همین روبه‌روست! ببین، همان در قرمز.",
+"en": "Right across the road! Look, the red door."
+}
+],
+"need": "lost",
+"set": [
+"found"
+]
+},
+{
+"kind": "info",
+"zh": "苹果多少钱一斤？",
+"py": "Píngguǒ duōshao qián yì jīn?",
+"fa": "سیب جینی چند است؟",
+"en": "How much are apples per jin?",
+"reply": [
+{
+"who": "chen",
+"zh": "六块一斤。",
+"py": "Liù kuài yì jīn.",
+"fa": "جینی شش یوان.",
+"en": "Six yuan a jin."
+}
+],
+"set": [
+"price"
+]
+},
+{
+"kind": "info",
+"zh": "太贵了，便宜一点儿吧！",
+"py": "Tài guì le, piányi yìdiǎnr ba!",
+"fa": "خیلی گران است، کمی ارزان‌تر بده!",
+"en": "Too expensive, a bit cheaper please!",
+"reply": [
+{
+"who": "chen",
+"zh": "好吧，五块一斤。",
+"py": "Hǎo ba, wǔ kuài yì jīn.",
+"fa": "باشه، جینی پنج یوان.",
+"en": "All right, five a jin."
+}
+],
+"need": "price",
+"set": [
+"cheap"
+]
+},
+{
+"kind": "go",
+"zh": "我要两斤苹果。",
+"py": "Wǒ yào liǎng jīn píngguǒ.",
+"fa": "دو جین سیب می‌خواهم.",
+"en": "Two jin of apples, please.",
+"reply": [
+{
+"who": "chen",
+"zh": "好的，一共十二块。",
+"py": "Hǎo de, yígòng shí'èr kuài.",
+"fa": "باشه، روی هم دوازده یوان.",
+"en": "OK, twelve yuan altogether.",
+"unless": "cheap"
+},
+{
+"who": "chen",
+"zh": "好的，一共十块。",
+"py": "Hǎo de, yígòng shí kuài.",
+"fa": "باشه، روی هم ده یوان.",
+"en": "OK, ten yuan altogether.",
+"if": "cheap"
+}
+],
+"set": [
+"gift"
+],
+"next": "s8",
+"block": "lost",
+"unblock": "found",
+"blocked": "اول بپرس رستوران کجاست؛ وگرنه باز هم گم می‌شوی.",
+"blocked_en": "Ask where the restaurant is first, or you will get lost again."
+},
+{
+"kind": "go",
+"zh": "不买了，谢谢。",
+"py": "Bù mǎi le, xièxie.",
+"fa": "نمی‌خرم، ممنون.",
+"en": "I won't buy, thanks.",
+"reply": [],
+"next": "s8",
+"block": "lost",
+"unblock": "found",
+"blocked": "اول بپرس رستوران کجاست؛ وگرنه باز هم گم می‌شوی.",
+"blocked_en": "Ask where the restaurant is first, or you will get lost again."
+}
+],
+"quiz": [
+{
+"zh": "水果店门口有什么？",
+"py": "Shuǐguǒdiàn ménkǒu yǒu shénme?",
+"fa": "جلوی میوه‌فروشی چه چیده شده؟",
+"en": "What is at the front of the fruit shop?",
+"answer": 0,
+"options": [
+{
+"zh": "红苹果",
+"py": "hóng píngguǒ",
+"fa": "سیب قرمز",
+"en": "Red apples"
+},
+{
+"zh": "香蕉",
+"py": "xiāngjiāo",
+"fa": "موز",
+"en": "Bananas"
+},
+{
+"zh": "西瓜",
+"py": "xīguā",
+"fa": "هندوانه",
+"en": "Watermelons"
+}
+]
+}
+]
+},
+"s8": {
+"image": "assets/stories/first_day/s8.webp",
+"align": [
+0,
+0
+],
+"place": "رستوران پکن قدیم",
+"place_en": "Old Beijing Restaurant",
+"time": "19:00",
+"narr": "شیائویو را می‌بینی که برایت دست تکان می‌دهد. یادت باشد: تو غذای تند نمی‌توانی بخوری.",
+"narr_en": "You see Xiaoyu waving at you. Remember: you can't eat spicy food.",
+"lines": [
+{
+"who": "xy",
+"zh": "你来了！路上顺利吗？",
+"py": "Nǐ lái le! Lùshang shùnlì ma?",
+"fa": "آمدی! راه خوب بود؟",
+"en": "You made it! Was the trip OK?"
+},
+{
+"who": "waiter",
+"zh": "你们好！要吃什么？",
+"py": "Nǐmen hǎo! Yào chī shénme?",
+"fa": "سلام! چه میل دارید؟",
+"en": "Hello! What would you like to eat?"
+}
+],
+"task": "غذا سفارش بده.",
+"task_en": "Order your food.",
+"words": [
+[
+"辣",
+"là",
+"تند"
+],
+[
+"菜",
+"cài",
+"غذا، خوراک"
+],
+[
+"随便",
+"suíbiàn",
+"هرچه شد"
+]
+],
+"choices": [
+{
+"kind": "info",
+"zh": "我要一碗米饭。",
+"py": "Wǒ yào yì wǎn mǐfàn.",
+"fa": "یک کاسه برنج می‌خواهم.",
+"en": "A bowl of rice, please.",
+"reply": [
+{
+"who": "waiter",
+"zh": "好的。菜呢？",
+"py": "Hǎo de. Cài ne?",
+"fa": "باشه. خوراک چه؟",
+"en": "Sure. And the dishes?"
+}
+]
+},
+{
+"kind": "go",
+"zh": "随便，都可以。",
+"py": "Suíbiàn, dōu kěyǐ.",
+"fa": "هرچه شد، همه خوب است.",
+"en": "Anything, all fine.",
+"reply": [
+{
+"who": "waiter",
+"zh": "好，那来一个麻辣火锅！",
+"py": "Hǎo, nà lái yí ge málà huǒguō!",
+"fa": "باشه، پس یک هات‌پات تند!",
+"en": "Right, then a spicy hotpot!"
+}
+],
+"note": "«随便» یعنی هرچه شد… و غذا خیلی تند بود!",
+"note_en": "随便 means \"whatever\"… and the food was very spicy!",
+"good": false,
+"set": [
+"spicy"
+],
+"next": "s9"
+},
+{
+"kind": "go",
+"zh": "我不能吃辣的，有不辣的菜吗？",
+"py": "Wǒ bù néng chī là de, yǒu bú là de cài ma?",
+"fa": "نمی‌توانم تند بخورم؛ غذای غیرتند دارید؟",
+"en": "I can't eat spicy food; do you have something mild?",
+"reply": [
+{
+"who": "waiter",
+"zh": "有，这个西红柿炒鸡蛋不辣。",
+"py": "Yǒu, zhège xīhóngshì chǎo jīdàn bú là.",
+"fa": "بله، این گوجه و تخم‌مرغ تند نیست.",
+"en": "Yes, this tomato and egg is not spicy."
+}
+],
+"next": "s9"
+}
+],
+"quiz": [
+{
+"zh": "你不能吃什么？",
+"py": "Nǐ bù néng chī shénme?",
+"fa": "تو چه چیزی نمی‌توانی بخوری؟",
+"en": "What can't you eat?",
+"answer": 0,
+"options": [
+{
+"zh": "辣的菜",
+"py": "là de cài",
+"fa": "غذای تند",
+"en": "Spicy food"
+},
+{
+"zh": "米饭",
+"py": "mǐfàn",
+"fa": "برنج",
+"en": "Rice"
+},
+{
+"zh": "鸡蛋",
+"py": "jīdàn",
+"fa": "تخم‌مرغ",
+"en": "Eggs"
+}
+]
+}
+]
+},
+"s9": {
+"image": "assets/stories/first_day/s9.webp",
+"align": [
+0,
+0
+],
+"place": "سر میز",
+"place_en": "At the table",
+"time": "20:00",
+"narr": "شام تمام شد. روز اولت در چین هم تقریباً تمام شده.",
+"narr_en": "Dinner is over. Your first day in China is nearly over too.",
+"lines": [
+{
+"who": "xy",
+"zh": "哇，苹果！谢谢你！",
+"py": "Wā, píngguǒ! Xièxie nǐ!",
+"fa": "وای، سیب! ممنونم!",
+"en": "Wow, apples! Thank you!",
+"if": "gift"
+},
+{
+"who": "xy",
+"zh": "你的脸好红！快喝点儿水！",
+"py": "Nǐ de liǎn hǎo hóng! Kuài hē diǎnr shuǐ!",
+"fa": "صورتت چقدر قرمز شده! زود کمی آب بخور!",
+"en": "Your face is so red! Drink some water, quick!",
+"if": "spicy"
+},
+{
+"who": "xy",
+"zh": "没关系，你找到了就好。",
+"py": "Méi guānxi, nǐ zhǎodào le jiù hǎo.",
+"fa": "اشکالی ندارد، همین که پیدا کردی خوب است.",
+"en": "Never mind, you found it, that's what matters.",
+"if": "lost"
+},
+{
+"who": "xy",
+"zh": "欢迎你来中国！",
+"py": "Huānyíng nǐ lái Zhōngguó!",
+"fa": "به چین خوش آمدی!",
+"en": "Welcome to China!"
+}
+],
+"task": "از شیائویو خداحافظی کن.",
+"task_en": "Say goodbye to Xiaoyu.",
+"words": [
+[
+"明天见",
+"míngtiān jiàn",
+"فردا می‌بینمت"
+],
+[
+"累",
+"lèi",
+"خسته"
+]
+],
+"choices": [
+{
+"kind": "go",
+"zh": "谢谢你，小雨！明天见！",
+"py": "Xièxie nǐ, Xiǎoyǔ! Míngtiān jiàn!",
+"fa": "ممنونم شیائویو! فردا می‌بینمت!",
+"en": "Thank you, Xiaoyu! See you tomorrow!",
+"reply": [
+{
+"who": "xy",
+"zh": "明天见！",
+"py": "Míngtiān jiàn!",
+"fa": "فردا می‌بینمت!",
+"en": "See you tomorrow!"
+}
+],
+"next": "end"
+},
+{
+"kind": "go",
+"zh": "我今天太累了。",
+"py": "Wǒ jīntiān tài lèi le.",
+"fa": "امروز خیلی خسته‌ام.",
+"en": "I'm so tired today.",
+"reply": [
+{
+"who": "xy",
+"zh": "快回去休息吧！明天见！",
+"py": "Kuài huíqu xiūxi ba! Míngtiān jiàn!",
+"fa": "زود برگرد استراحت کن! فردا می‌بینمت!",
+"en": "Go back and rest! See you tomorrow!"
+}
+],
+"next": "end"
+}
+],
+"quiz": [
+{
+"zh": "吃完饭，你们说什么？",
+"py": "Chīwán fàn, nǐmen shuō shénme?",
+"fa": "بعد از شام به هم چه می‌گویید؟",
+"en": "What do you say to each other after dinner?",
+"answer": 0,
+"options": [
+{
+"zh": "明天见",
+"py": "míngtiān jiàn",
+"fa": "فردا می‌بینمت",
+"en": "See you tomorrow"
+},
+{
+"zh": "你好",
+"py": "nǐ hǎo",
+"fa": "سلام",
+"en": "Hello"
+},
+{
+"zh": "对不起",
+"py": "duìbuqǐ",
+"fa": "ببخشید",
+"en": "Sorry"
+}
+]
+}
+]
+}
+},
+"endings": [
+{
+"id": "great",
+"max_mistakes": 0,
+"none": [
+"lost",
+"spicy"
+],
+"fa": "روز اولِ عالی",
+"en": "A perfect first day",
+"text": "همه‌جا مؤدبانه و درست حرف زدی، گم نشدی و غذای تند هم نخوردی. شیائویو می‌گوید چینی‌ات از چیزی که فکر می‌کرد بهتر است.",
+"text_en": "You spoke politely and correctly everywhere, never got lost and avoided the spicy food. Xiaoyu says your Chinese is better than she expected."
+},
+{
+"id": "good",
+"max_mistakes": 2,
+"not_all": [
+"lost",
+"spicy"
+],
+"fa": "روزِ پرماجرا با پایان خوش",
+"en": "An eventful day with a happy end",
+"text": "چند جا گیر کردی، ولی با چند جمله‌ی چینی کارت را پیش بردی و به شیائویو رسیدی.",
+"text_en": "You got stuck a few times, but a few Chinese sentences got you through to Xiaoyu."
+},
+{
+"id": "hard",
+"fa": "روز سخت، درس‌های زیاد",
+"en": "A hard day, lots learned",
+"text": "روز سختی بود! ولی حالا می‌دانی کجا باید «请问» بگویی، اسم جاها را دقیق بگویی و «随便» نگویی. دوباره امتحان کن و راه دیگری را برو.",
+"text_en": "A tough day! But now you know when to say 请问, to name places exactly, and not to say 随便. Try again and take another path."
+}
+]
+}
+]
+}

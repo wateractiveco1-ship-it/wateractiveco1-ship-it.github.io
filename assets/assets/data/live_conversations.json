@@ -1,0 +1,2317 @@
+{
+ "_about": "Living conversations: authored branching scenes. The learner answers with their own voice; the browser speech recognizer turns it into text, the app matches the text against accepted answers and key words, and the answer decides the next line. No language model is used and no pronunciation score is given. Voices: Kokoro-82M (Apache-2.0), one voice per character everywhere; model answers use the standard voice. Built by tool/build_live_conv.py.",
+ "model_voice": "zm_yunyang",
+ "levels": {
+  "beginner": {
+   "fa": "مبتدی",
+   "speed": 0.8,
+   "show_py": true,
+   "show_fa": true,
+   "show_model": true
+  },
+  "elementary": {
+   "fa": "پایه",
+   "speed": 0.9,
+   "show_py": true,
+   "show_fa": true,
+   "show_model": false
+  },
+  "intermediate": {
+   "fa": "متوسط",
+   "speed": 1.0,
+   "show_py": true,
+   "show_fa": false,
+   "show_model": false
+  },
+  "advanced": {
+   "fa": "پیشرفته",
+   "speed": 1.1,
+   "show_py": false,
+   "show_fa": false,
+   "show_model": false
+  }
+ },
+ "characters": {
+  "liwei": {
+   "zh": "李伟",
+   "py": "Lǐ Wěi",
+   "fa": "لی‌وِی",
+   "gender": "male",
+   "age_fa": "حدود ۲۸ سال",
+   "personality_fa": "دوستانه، کنجکاو، شوخ",
+   "style_fa": "آرام و گرم",
+   "voice": "zm_yunjian",
+   "look_fa": "کاپشن سبز، کوله‌پشتی، موی کوتاه"
+  },
+  "xiaoyu": {
+   "zh": "小雨",
+   "py": "Xiǎoyǔ",
+   "fa": "شیائویو",
+   "gender": "female",
+   "age_fa": "حدود ۲۵ سال",
+   "personality_fa": "پرانرژی و مهمان‌نواز",
+   "style_fa": "تند و شاد",
+   "voice": "zf_xiaoxiao",
+   "look_fa": "پالتوی کرم، کیف دوشی"
+  },
+  "waitress": {
+   "zh": "服务员",
+   "py": "fúwùyuán",
+   "fa": "پیشخدمت",
+   "gender": "female",
+   "age_fa": "جوان",
+   "personality_fa": "مؤدب و حرفه‌ای",
+   "style_fa": "روشن و مؤدب",
+   "voice": "zf_xiaobei",
+   "look_fa": "لباس فرم رستوران"
+  },
+  "xiaoli": {
+   "zh": "小丽",
+   "py": "Xiǎo Lì",
+   "fa": "شیائولی",
+   "gender": "female",
+   "age_fa": "حدود ۲۴ سال",
+   "personality_fa": "گرم و خوش‌خوراک",
+   "style_fa": "گرم و پرانرژی",
+   "voice": "zf_xiaoyi",
+   "look_fa": "بلوز روشن، موی بلند"
+  },
+  "seller": {
+   "zh": "老板",
+   "py": "lǎobǎn",
+   "fa": "میوه‌فروش",
+   "gender": "male",
+   "age_fa": "میان‌سال",
+   "personality_fa": "خوش‌برخورد، اهل چانه‌زدن",
+   "style_fa": "بلند و خندان",
+   "voice": "zm_yunxia",
+   "look_fa": "پیش‌بند، پشت دکه‌ی میوه"
+  },
+  "xiaoming": {
+   "zh": "小明",
+   "py": "Xiǎo Míng",
+   "fa": "شیائومینگ",
+   "gender": "male",
+   "age_fa": "حدود ۲۵ سال",
+   "personality_fa": "کمک‌کار و باهوش",
+   "style_fa": "دوستانه و روشن",
+   "voice": "zm_yunxi",
+   "look_fa": "پیراهن ساده، همراه تو در بازار"
+  },
+  "wang": {
+   "zh": "王小姐",
+   "py": "Wáng xiǎojiě",
+   "fa": "خانم وانگ",
+   "gender": "female",
+   "age_fa": "حدود ۳۰ سال",
+   "personality_fa": "دقیق و مهربان",
+   "style_fa": "آرام و رسمی",
+   "voice": "zf_xiaoni",
+   "look_fa": "لباس فرم پذیرش هتل، دستمال‌گردن"
+  }
+ },
+ "scenarios": [
+  {
+   "id": "street_meet",
+   "title_fa": "آشنایی در خیابان شانگهای",
+   "title_zh": "在上海街头认识新朋友",
+   "place_fa": "خیابانی در شانگهای",
+   "image": "assets/world/street.webp",
+   "learner_region": null,
+   "level": "beginner",
+   "cast": {
+    "liwei": [
+     0.22,
+     0.45,
+     0.06,
+     0.3
+    ],
+    "xiaoyu": [
+     0.29,
+     0.45,
+     0.05,
+     0.3
+    ]
+   },
+   "goal_fa": "با دو جوان چینی آشنا شو: سلام کن، خودت را معرفی کن، بگو از کجا آمده‌ای و چرا، و به دعوتشان جواب بده.",
+   "intro_fa": "کنار خط عابر پیاده ایستاده‌ای. یک پسر و یک دختر جوان چینی که از کنارت رد می‌شوند، با لبخند سراغت می‌آیند. تو نفر سوم این گفت‌وگو هستی.",
+   "vocab": [
+    [
+     "第一次",
+     "dì yī cì",
+     "اولین بار"
+    ],
+    [
+     "名字",
+     "míngzi",
+     "اسم"
+    ],
+    [
+     "认识",
+     "rènshi",
+     "آشنا شدن، شناختن"
+    ],
+    [
+     "哪国人",
+     "nǎ guó rén",
+     "اهل کدام کشور"
+    ],
+    [
+     "伊朗",
+     "Yīlǎng",
+     "ایران"
+    ],
+    [
+     "旅游",
+     "lǚyóu",
+     "گردش، سفر"
+    ],
+    [
+     "工作",
+     "gōngzuò",
+     "کار"
+    ],
+    [
+     "学习",
+     "xuéxí",
+     "درس خواندن"
+    ],
+    [
+     "一起",
+     "yìqǐ",
+     "با هم"
+    ],
+    [
+     "喝茶",
+     "hē chá",
+     "چای نوشیدن"
+    ],
+    [
+     "再见",
+     "zàijiàn",
+     "خداحافظ"
+    ]
+   ],
+   "grammar": [
+    {
+     "zh": "……吗？",
+     "fa": "با گذاشتن 吗 در آخر جمله‌ی خبری، آن را سؤالی بله/خیر می‌کنی: 你是第一次来吗？"
+    },
+    {
+     "zh": "A 还是 B？",
+     "fa": "برای سؤال «این یا آن؟»: 你来旅游还是工作？ جواب فقط یکی از دو گزینه است."
+    },
+    {
+     "zh": "我叫……",
+     "fa": "برای گفتن اسم: 我叫阿里。 (اسمم علی است)"
+    }
+   ],
+   "start": "s1",
+   "nodes": {
+    "s1": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "你好！你是第一次来上海吗？",
+     "py": "Nǐ hǎo! Nǐ shì dì yī cì lái Shànghǎi ma?",
+     "fa": "سلام! اولین باره که به شانگهای می‌آیی؟",
+     "next": "y1",
+     "audio": "assets/live/street_meet/s1.mp3"
+    },
+    "y1": {
+     "type": "you",
+     "prompt_fa": "بگو بله، اولین بار است (یا نه، قبلاً آمده‌ای).",
+     "hint_fa": "برای «بله» بگو 是的 و جمله را با 我第一次来 کامل کن.",
+     "wrong_fa": "سؤال درباره‌ی «اولین بار آمدن» است؛ جوابت باید بله یا نه باشد.",
+     "answers": [
+      {
+       "id": "yes",
+       "accept": [
+        "是的，我第一次来",
+        "是，我第一次来上海",
+        "对，第一次来",
+        "是的",
+        "是",
+        "对"
+       ],
+       "keys": [
+        [
+         "是的",
+         "是啊",
+         "对",
+         "第一次"
+        ]
+       ],
+       "no": [
+        "不是",
+        "没"
+       ],
+       "model": {
+        "zh": "是的，我第一次来。",
+        "py": "Shì de, wǒ dì yī cì lái.",
+        "fa": "بله، اولین باره که می‌آیم.",
+        "audio": "assets/live/street_meet/y1_yes.mp3"
+       },
+       "next": "s2y",
+       "note_fa": ""
+      },
+      {
+       "id": "no",
+       "accept": [
+        "不是，我来过",
+        "不是，我第二次来"
+       ],
+       "keys": [
+        [
+         "不是",
+         "来过",
+         "第二次"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "不是，我来过上海。",
+        "py": "Bú shì, wǒ láiguo Shànghǎi.",
+        "fa": "نه، قبلاً به شانگهای آمده‌ام.",
+        "audio": "assets/live/street_meet/y1_no.mp3"
+       },
+       "next": "s2n",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s2y": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "欢迎你！我叫小雨，他是李伟。你叫什么名字？",
+     "py": "Huānyíng nǐ! Wǒ jiào Xiǎoyǔ, tā shì Lǐ Wěi. Nǐ jiào shénme míngzi?",
+     "fa": "خوش آمدی! من شیائویو هستم، ایشان لی‌وِی است. اسم تو چیست؟",
+     "next": "y2",
+     "audio": "assets/live/street_meet/s2y.mp3"
+    },
+    "s2n": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "是吗？欢迎你再来！我叫小雨，他是李伟。你叫什么名字？",
+     "py": "Shì ma? Huānyíng nǐ zài lái! Wǒ jiào Xiǎoyǔ, tā shì Lǐ Wěi. Nǐ jiào shénme míngzi?",
+     "fa": "واقعاً؟ خوش آمدی که دوباره آمدی! من شیائویو هستم، ایشان لی‌وِی است. اسم تو چیست؟",
+     "next": "y2",
+     "audio": "assets/live/street_meet/s2n.mp3"
+    },
+    "y2": {
+     "type": "you",
+     "prompt_fa": "اسمت را بگو.",
+     "hint_fa": "بگو 我叫 و بعد اسمت را. اسم فارسی را هر طور که به چینی می‌گویی بگو.",
+     "wrong_fa": "از تو اسمت را پرسید؛ با 我叫…… جواب بده.",
+     "answers": [
+      {
+       "id": "name",
+       "accept": [
+        "我叫{name}",
+        "我的名字是{name}",
+        "我是{name}"
+       ],
+       "keys": [
+        [
+         "叫",
+         "名字",
+         "我是"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我叫阿里。",
+        "py": "Wǒ jiào Ālǐ.",
+        "fa": "اسمم علی است.",
+        "audio": "assets/live/street_meet/y2_name.mp3"
+       },
+       "next": "s3",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s3": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "很高兴认识你！你是哪国人？",
+     "py": "Hěn gāoxìng rènshi nǐ! Nǐ shì nǎ guó rén?",
+     "fa": "از آشنایی‌ات خیلی خوشحالم! اهل کدام کشوری؟",
+     "next": "y3",
+     "audio": "assets/live/street_meet/s3.mp3"
+    },
+    "y3": {
+     "type": "you",
+     "prompt_fa": "بگو ایرانی هستی.",
+     "hint_fa": "کشور + 人: 伊朗人 یعنی ایرانی. بگو 我是伊朗人。",
+     "wrong_fa": "پرسید اهل کجایی؛ جواب با 我是……人 یا 我从……来 است.",
+     "answers": [
+      {
+       "id": "iran",
+       "accept": [
+        "我是伊朗人",
+        "我从伊朗来",
+        "我来自伊朗"
+       ],
+       "keys": [
+        [
+         "伊朗"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我是伊朗人。",
+        "py": "Wǒ shì Yīlǎng rén.",
+        "fa": "من ایرانی هستم.",
+        "audio": "assets/live/street_meet/y3_iran.mp3"
+       },
+       "next": "s4",
+       "note_fa": ""
+      },
+      {
+       "id": "other",
+       "accept": [
+        "我是{name}人",
+        "我从{name}来"
+       ],
+       "keys": [
+        [
+         "人",
+         "来"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我是伊朗人。",
+        "py": "Wǒ shì Yīlǎng rén.",
+        "fa": "من ایرانی هستم.",
+        "audio": "assets/live/street_meet/y3_other.mp3"
+       },
+       "next": "s4b",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s4": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "伊朗！我很想去伊朗看看。你来上海旅游还是工作？",
+     "py": "Yīlǎng! Wǒ hěn xiǎng qù Yīlǎng kànkan. Nǐ lái Shànghǎi lǚyóu háishi gōngzuò?",
+     "fa": "ایران! خیلی دوست دارم بروم ایران را ببینم. برای گردش به شانگهای آمده‌ای یا کار؟",
+     "next": "y4",
+     "audio": "assets/live/street_meet/s4.mp3"
+    },
+    "s4b": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "欢迎你来中国！你来上海旅游还是工作？",
+     "py": "Huānyíng nǐ lái Zhōngguó! Nǐ lái Shànghǎi lǚyóu háishi gōngzuò?",
+     "fa": "به چین خوش آمدی! برای گردش به شانگهای آمده‌ای یا کار؟",
+     "next": "y4",
+     "audio": "assets/live/street_meet/s4b.mp3"
+    },
+    "y4": {
+     "type": "you",
+     "prompt_fa": "بگو برای گردش (یا کار، یا درس) آمده‌ای.",
+     "hint_fa": "یکی را انتخاب کن: 我来旅游 (گردش)، 我来工作 (کار)، 我来学习 (درس).",
+     "wrong_fa": "سؤال «گردش یا کار؟» بود؛ یکی از این دو (یا درس) را بگو.",
+     "answers": [
+      {
+       "id": "travel",
+       "accept": [
+        "我来旅游",
+        "旅游",
+        "我是来旅游的"
+       ],
+       "keys": [
+        [
+         "旅游",
+         "玩"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我来旅游。",
+        "py": "Wǒ lái lǚyóu.",
+        "fa": "برای گردش آمده‌ام.",
+        "audio": "assets/live/street_meet/y4_travel.mp3"
+       },
+       "next": "s5t",
+       "note_fa": ""
+      },
+      {
+       "id": "work",
+       "accept": [
+        "我来工作",
+        "工作",
+        "我是来工作的"
+       ],
+       "keys": [
+        [
+         "工作",
+         "出差"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我来工作。",
+        "py": "Wǒ lái gōngzuò.",
+        "fa": "برای کار آمده‌ام.",
+        "audio": "assets/live/street_meet/y4_work.mp3"
+       },
+       "next": "s5w",
+       "note_fa": ""
+      },
+      {
+       "id": "study",
+       "accept": [
+        "我来学习",
+        "我来学中文"
+       ],
+       "keys": [
+        [
+         "学习",
+         "学中文",
+         "留学"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我来学习中文。",
+        "py": "Wǒ lái xuéxí Zhōngwén.",
+        "fa": "برای یاد گرفتن چینی آمده‌ام.",
+        "audio": "assets/live/street_meet/y4_study.mp3"
+       },
+       "next": "s5s",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s5t": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "那太好了！你想去哪里看看？",
+     "py": "Nà tài hǎo le! Nǐ xiǎng qù nǎlǐ kànkan?",
+     "fa": "چه خوب! دوست داری کجا را ببینی؟",
+     "next": "y5t",
+     "audio": "assets/live/street_meet/s5t.mp3"
+    },
+    "y5t": {
+     "type": "you",
+     "prompt_fa": "بگو دوست داری به «وای‌تان» (ساحل رودخانه) بروی، یا بگو هنوز نمی‌دانی.",
+     "hint_fa": "بگو 我想去外滩 (wàitān) یا 我不知道.",
+     "wrong_fa": "پرسید کجا را می‌خواهی ببینی؛ با 我想去…… جواب بده.",
+     "answers": [
+      {
+       "id": "bund",
+       "accept": [
+        "我想去外滩",
+        "外滩"
+       ],
+       "keys": [
+        [
+         "外滩"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想去外滩。",
+        "py": "Wǒ xiǎng qù Wàitān.",
+        "fa": "می‌خواهم به وای‌تان بروم.",
+        "audio": "assets/live/street_meet/y5t_bund.mp3"
+       },
+       "next": "s6a",
+       "note_fa": ""
+      },
+      {
+       "id": "pearl",
+       "accept": [
+        "我想去东方明珠",
+        "东方明珠"
+       ],
+       "keys": [
+        [
+         "东方明珠",
+         "明珠"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想去东方明珠。",
+        "py": "Wǒ xiǎng qù Dōngfāng Míngzhū.",
+        "fa": "می‌خواهم به برج «مروارید شرق» بروم.",
+        "audio": "assets/live/street_meet/y5t_pearl.mp3"
+       },
+       "next": "s6b",
+       "note_fa": ""
+      },
+      {
+       "id": "dunno",
+       "accept": [
+        "我不知道",
+        "还没想好"
+       ],
+       "keys": [
+        [
+         "不知道",
+         "没想好"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我还不知道。",
+        "py": "Wǒ hái bù zhīdào.",
+        "fa": "هنوز نمی‌دانم.",
+        "audio": "assets/live/street_meet/y5t_dunno.mp3"
+       },
+       "next": "s6c",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s6a": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "外滩晚上很漂亮！",
+     "py": "Wàitān wǎnshang hěn piàoliang!",
+     "fa": "وای‌تان شب‌ها خیلی قشنگ است!",
+     "next": "s7",
+     "audio": "assets/live/street_meet/s6a.mp3"
+    },
+    "s6b": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "东方明珠很高，你可以坐地铁去。",
+     "py": "Dōngfāng Míngzhū hěn gāo, nǐ kěyǐ zuò dìtiě qù.",
+     "fa": "مروارید شرق خیلی بلند است؛ می‌توانی با مترو بروی.",
+     "next": "s7",
+     "audio": "assets/live/street_meet/s6b.mp3"
+    },
+    "s6c": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "没关系，外滩晚上很漂亮，你可以去看看。",
+     "py": "Méi guānxi, Wàitān wǎnshang hěn piàoliang, nǐ kěyǐ qù kànkan.",
+     "fa": "اشکالی ندارد؛ وای‌تان شب‌ها خیلی قشنگ است، می‌توانی بروی ببینی.",
+     "next": "s7",
+     "audio": "assets/live/street_meet/s6c.mp3"
+    },
+    "s5w": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "你做什么工作？",
+     "py": "Nǐ zuò shénme gōngzuò?",
+     "fa": "چه کاره‌ای؟",
+     "next": "y5w",
+     "audio": "assets/live/street_meet/s5w.mp3"
+    },
+    "y5w": {
+     "type": "you",
+     "prompt_fa": "شغلت را بگو.",
+     "hint_fa": "بگو 我是 + شغل: 老师 (معلم)، 医生 (پزشک)، 工程师 (مهندس)، 商人 (بازرگان).",
+     "wrong_fa": "پرسید چه کاره‌ای؛ با 我是…… شغلت را بگو.",
+     "answers": [
+      {
+       "id": "job",
+       "accept": [
+        "我是{name}"
+       ],
+       "keys": [
+        [
+         "我是",
+         "我做",
+         "老师",
+         "医生",
+         "工程师",
+         "商人"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我是工程师。",
+        "py": "Wǒ shì gōngchéngshī.",
+        "fa": "مهندس هستم.",
+        "audio": "assets/live/street_meet/y5w_job.mp3"
+       },
+       "next": "s6w",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s6w": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "很好！上海有很多公司。",
+     "py": "Hěn hǎo! Shànghǎi yǒu hěn duō gōngsī.",
+     "fa": "خیلی خوب! شانگهای شرکت‌های زیادی دارد.",
+     "next": "s7",
+     "audio": "assets/live/street_meet/s6w.mp3"
+    },
+    "s5s": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "真的吗？你学习中文多久了？",
+     "py": "Zhēn de ma? Nǐ xuéxí Zhōngwén duō jiǔ le?",
+     "fa": "واقعاً؟ چند وقت است چینی یاد می‌گیری؟",
+     "next": "y5s",
+     "audio": "assets/live/street_meet/s5s.mp3"
+    },
+    "y5s": {
+     "type": "you",
+     "prompt_fa": "بگو چند ماه است چینی یاد می‌گیری.",
+     "hint_fa": "بگو 我学习中文三个月了 (سه ماه است).",
+     "wrong_fa": "پرسید چند وقت است؛ جواب: 我学习中文 + مدت + 了.",
+     "answers": [
+      {
+       "id": "time",
+       "accept": [
+        "我学习中文{num}个月了",
+        "{num}个月",
+        "我学了{num}年",
+        "我学习中文{num}年了"
+       ],
+       "keys": [
+        [
+         "月",
+         "年",
+         "天",
+         "星期"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我学习中文三个月了。",
+        "py": "Wǒ xuéxí Zhōngwén sān ge yuè le.",
+        "fa": "سه ماه است که چینی یاد می‌گیرم.",
+        "audio": "assets/live/street_meet/y5s_time.mp3"
+       },
+       "next": "s6s",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s6s": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "你的中文很好！",
+     "py": "Nǐ de Zhōngwén hěn hǎo!",
+     "fa": "چینی‌ات خیلی خوب است!",
+     "next": "s7",
+     "audio": "assets/live/street_meet/s6s.mp3"
+    },
+    "s7": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "我们去喝茶，你想一起去吗？",
+     "py": "Wǒmen qù hē chá, nǐ xiǎng yìqǐ qù ma?",
+     "fa": "ما داریم می‌رویم چای بخوریم؛ دوست داری با ما بیایی؟",
+     "next": "y7",
+     "audio": "assets/live/street_meet/s7.mp3"
+    },
+    "y7": {
+     "type": "you",
+     "prompt_fa": "دعوت را قبول کن (یا با ادب رد کن).",
+     "hint_fa": "برای قبول: 好啊，一起去！ برای رد: 不了，谢谢。",
+     "wrong_fa": "تو را به چای دعوت کرد؛ بگو می‌آیی یا نه.",
+     "answers": [
+      {
+       "id": "yes",
+       "accept": [
+        "好啊，一起去",
+        "好的",
+        "我想去",
+        "好",
+        "可以"
+       ],
+       "keys": [
+        [
+         "好",
+         "想去",
+         "可以",
+         "一起"
+        ]
+       ],
+       "no": [
+        "不"
+       ],
+       "model": {
+        "zh": "好啊，一起去！",
+        "py": "Hǎo a, yìqǐ qù!",
+        "fa": "باشه، با هم برویم!",
+        "audio": "assets/live/street_meet/y7_yes.mp3"
+       },
+       "next": "s8y",
+       "note_fa": ""
+      },
+      {
+       "id": "no",
+       "accept": [
+        "不了，谢谢",
+        "对不起，我没有时间"
+       ],
+       "keys": [
+        [
+         "不",
+         "没有时间",
+         "下次"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "不了，谢谢。",
+        "py": "Bù le, xièxie.",
+        "fa": "نه، ممنون.",
+        "audio": "assets/live/street_meet/y7_no.mp3"
+       },
+       "next": "s8n",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s8y": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "太好了！走吧，茶馆很近。",
+     "py": "Tài hǎo le! Zǒu ba, cháguǎn hěn jìn.",
+     "fa": "عالی! برویم، چایخانه خیلی نزدیک است.",
+     "next": "y8",
+     "audio": "assets/live/street_meet/s8y.mp3"
+    },
+    "s8n": {
+     "type": "say",
+     "who": "liwei",
+     "zh": "没关系！有空再一起喝茶。",
+     "py": "Méi guānxi! Yǒu kòng zài yìqǐ hē chá.",
+     "fa": "اشکالی ندارد! هر وقت وقت داشتی با هم چای می‌خوریم.",
+     "next": "y8",
+     "audio": "assets/live/street_meet/s8n.mp3"
+    },
+    "y8": {
+     "type": "you",
+     "prompt_fa": "خداحافظی کن (یا تشکر کن).",
+     "hint_fa": "بگو 谢谢，再见！",
+     "wrong_fa": "آخر گفت‌وگوست؛ تشکر کن یا خداحافظی کن.",
+     "answers": [
+      {
+       "id": "bye",
+       "accept": [
+        "谢谢，再见",
+        "再见",
+        "好的，再见",
+        "拜拜"
+       ],
+       "keys": [
+        [
+         "再见",
+         "拜拜",
+         "谢谢"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "谢谢，再见！",
+        "py": "Xièxie, zàijiàn!",
+        "fa": "ممنون، خداحافظ!",
+        "audio": "assets/live/street_meet/y8_bye.mp3"
+       },
+       "next": "s9",
+       "note_fa": ""
+      }
+     ]
+    },
+    "s9": {
+     "type": "say",
+     "who": "xiaoyu",
+     "zh": "再见！欢迎你来上海！",
+     "py": "Zàijiàn! Huānyíng nǐ lái Shànghǎi!",
+     "fa": "خداحافظ! به شانگهای خوش آمدی!",
+     "next": "end",
+     "audio": "assets/live/street_meet/s9.mp3"
+    },
+    "end": {
+     "type": "end"
+    }
+   },
+   "practice_chars": "是的我第一次来不过上海叫阿里伊朗人旅游工作学习中文想去外滩东方明珠还知道程师三个月了好啊起谢再见"
+  },
+  {
+   "id": "restaurant_order",
+   "title_fa": "سفارش غذا در رستوران",
+   "title_zh": "在饭馆点菜",
+   "place_fa": "رستورانی در پکن",
+   "image": "assets/dialogues/restaurant.webp",
+   "learner_region": [
+    0.18,
+    0.55,
+    0.17,
+    0.45
+   ],
+   "level": "beginner",
+   "cast": {
+    "waitress": [
+     0.64,
+     0.5,
+     0.17,
+     0.44
+    ],
+    "xiaoli": [
+     0.4,
+     0.56,
+     0.13,
+     0.36
+    ]
+   },
+   "goal_fa": "با دوستت شیائولی به رستوران رفته‌ای: تعداد نفرها را بگو، غذا و نوشیدنی سفارش بده، تند بودن را مشخص کن و پول را بده.",
+   "intro_fa": "تو روی صندلی سمت چپ نشسته‌ای (جای تو در تصویر نشان داده شده). شیائولی روبه‌رویت است و پیشخدمت به سمت میزتان می‌آید.",
+   "vocab": [
+    [
+     "几位",
+     "jǐ wèi",
+     "چند نفر (مؤدبانه)"
+    ],
+    [
+     "菜单",
+     "càidān",
+     "منو"
+    ],
+    [
+     "饺子",
+     "jiǎozi",
+     "دامپلینگ"
+    ],
+    [
+     "米饭",
+     "mǐfàn",
+     "برنج"
+    ],
+    [
+     "面条",
+     "miàntiáo",
+     "رشته"
+    ],
+    [
+     "辣",
+     "là",
+     "تند"
+    ],
+    [
+     "茶",
+     "chá",
+     "چای"
+    ],
+    [
+     "水",
+     "shuǐ",
+     "آب"
+    ],
+    [
+     "果汁",
+     "guǒzhī",
+     "آب‌میوه"
+    ],
+    [
+     "好吃",
+     "hǎochī",
+     "خوشمزه"
+    ],
+    [
+     "买单",
+     "mǎidān",
+     "صورت‌حساب را دادن"
+    ],
+    [
+     "微信",
+     "Wēixìn",
+     "ویچت"
+    ],
+    [
+     "现金",
+     "xiànjīn",
+     "پول نقد"
+    ]
+   ],
+   "grammar": [
+    {
+     "zh": "想 + فعل",
+     "fa": "想 یعنی «می‌خواهم/دوست دارم»: 我想吃饺子。"
+    },
+    {
+     "zh": "要不要……？",
+     "fa": "سؤال با فعل مثبت + منفی: 要不要辣的？ (تند می‌خواهی یا نه؟)"
+    },
+    {
+     "zh": "数字 + 位",
+     "fa": "位 واحد مؤدبانه برای آدم‌هاست: 两位 (دو نفر)."
+    }
+   ],
+   "start": "r1",
+   "nodes": {
+    "r1": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "欢迎光临！请问几位？",
+     "py": "Huānyíng guānglín! Qǐngwèn jǐ wèi?",
+     "fa": "خوش آمدید! چند نفرید؟",
+     "next": "y1",
+     "audio": "assets/live/restaurant_order/r1.mp3"
+    },
+    "y1": {
+     "type": "you",
+     "prompt_fa": "بگو دو نفرید.",
+     "hint_fa": "عدد + 位: 两位 (دو نفر). برای «دو» در شمارش 两 می‌گویند، نه 二.",
+     "wrong_fa": "پرسید چند نفرید؛ عدد + 位 بگو.",
+     "answers": [
+      {
+       "id": "num",
+       "accept": [
+        "两位",
+        "我们两个人",
+        "两个人",
+        "两位，谢谢",
+        "{num}位",
+        "{num}个人"
+       ],
+       "keys": [
+        [
+         "位",
+         "个人",
+         "两"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "两位。",
+        "py": "Liǎng wèi.",
+        "fa": "دو نفر.",
+        "audio": "assets/live/restaurant_order/y1_num.mp3"
+       },
+       "next": "r2",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r2": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，这边请。这是菜单。",
+     "py": "Hǎo de, zhè biān qǐng. Zhè shì càidān.",
+     "fa": "بله، از این طرف بفرمایید. این منو است.",
+     "next": "r3",
+     "audio": "assets/live/restaurant_order/r2.mp3"
+    },
+    "r3": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "我想吃饺子。你想吃什么？",
+     "py": "Wǒ xiǎng chī jiǎozi. Nǐ xiǎng chī shénme?",
+     "fa": "من دامپلینگ می‌خواهم. تو چه می‌خواهی بخوری؟",
+     "next": "y2",
+     "audio": "assets/live/restaurant_order/r3.mp3"
+    },
+    "y2": {
+     "type": "you",
+     "prompt_fa": "بگو چه می‌خواهی بخوری.",
+     "hint_fa": "بگو 我想吃 + غذا: 饺子، 米饭 یا 面条.",
+     "wrong_fa": "پرسید چه می‌خواهی بخوری؛ با 我想吃…… جواب بده.",
+     "answers": [
+      {
+       "id": "jiaozi",
+       "accept": [
+        "我也想吃饺子",
+        "我想吃饺子",
+        "饺子"
+       ],
+       "keys": [
+        [
+         "饺子"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我也想吃饺子。",
+        "py": "Wǒ yě xiǎng chī jiǎozi.",
+        "fa": "من هم دامپلینگ می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y2_jiaozi.mp3"
+       },
+       "next": "r4a",
+       "note_fa": ""
+      },
+      {
+       "id": "rice",
+       "accept": [
+        "我想吃米饭",
+        "米饭",
+        "我想吃炒饭"
+       ],
+       "keys": [
+        [
+         "米饭",
+         "炒饭",
+         "饭"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想吃米饭。",
+        "py": "Wǒ xiǎng chī mǐfàn.",
+        "fa": "برنج می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y2_rice.mp3"
+       },
+       "next": "r4b",
+       "note_fa": ""
+      },
+      {
+       "id": "noodles",
+       "accept": [
+        "我想吃面条",
+        "面条"
+       ],
+       "keys": [
+        [
+         "面"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想吃面条。",
+        "py": "Wǒ xiǎng chī miàntiáo.",
+        "fa": "رشته می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y2_noodles.mp3"
+       },
+       "next": "r4c",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r4a": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "好，我们都吃饺子！",
+     "py": "Hǎo, wǒmen dōu chī jiǎozi!",
+     "fa": "باشه، هر دو دامپلینگ می‌خوریم!",
+     "next": "r5",
+     "audio": "assets/live/restaurant_order/r4a.mp3"
+    },
+    "r4b": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "好，饺子和米饭。",
+     "py": "Hǎo, jiǎozi hé mǐfàn.",
+     "fa": "باشه، دامپلینگ و برنج.",
+     "next": "r5",
+     "audio": "assets/live/restaurant_order/r4b.mp3"
+    },
+    "r4c": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "这里的面条也很好吃。",
+     "py": "Zhèlǐ de miàntiáo yě hěn hǎochī.",
+     "fa": "رشته‌های اینجا هم خیلی خوشمزه است.",
+     "next": "r5",
+     "audio": "assets/live/restaurant_order/r4c.mp3"
+    },
+    "r5": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "要不要辣的？",
+     "py": "Yào bu yào là de?",
+     "fa": "تند باشد یا نه؟",
+     "next": "y3",
+     "audio": "assets/live/restaurant_order/r5.mp3"
+    },
+    "y3": {
+     "type": "you",
+     "prompt_fa": "بگو تند نباشد (یا کمی تند باشد).",
+     "hint_fa": "برای «تند نه»: 不要辣。 برای «کمی تند»: 要一点辣。",
+     "wrong_fa": "پرسید تند می‌خواهی یا نه؛ بگو 不要辣 یا 要一点辣.",
+     "answers": [
+      {
+       "id": "mild",
+       "accept": [
+        "不要辣",
+        "不要辣的",
+        "不辣",
+        "不要"
+       ],
+       "keys": [
+        [
+         "不要",
+         "不辣"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "不要辣，谢谢。",
+        "py": "Bú yào là, xièxie.",
+        "fa": "تند نباشد، ممنون.",
+        "audio": "assets/live/restaurant_order/y3_mild.mp3"
+       },
+       "next": "r6a",
+       "note_fa": ""
+      },
+      {
+       "id": "spicy",
+       "accept": [
+        "要一点辣",
+        "要一点儿辣",
+        "要辣的",
+        "微辣",
+        "要"
+       ],
+       "keys": [
+        [
+         "要",
+         "微辣",
+         "一点"
+        ]
+       ],
+       "no": [
+        "不"
+       ],
+       "model": {
+        "zh": "要一点辣。",
+        "py": "Yào yìdiǎn là.",
+        "fa": "کمی تند باشد.",
+        "audio": "assets/live/restaurant_order/y3_spicy.mp3"
+       },
+       "next": "r6b",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r6a": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，不放辣椒。喝点儿什么？我们有茶，也有果汁。",
+     "py": "Hǎo de, bú fàng làjiāo. Hē diǎnr shénme? Wǒmen yǒu chá, yě yǒu guǒzhī.",
+     "fa": "بله، فلفل نمی‌ریزیم. چه می‌نوشید؟ چای داریم، آب‌میوه هم داریم.",
+     "next": "y4",
+     "audio": "assets/live/restaurant_order/r6a.mp3"
+    },
+    "r6b": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，少放一点儿辣。喝点儿什么？我们有茶，也有果汁。",
+     "py": "Hǎo de, shǎo fàng yìdiǎnr là. Hē diǎnr shénme? Wǒmen yǒu chá, yě yǒu guǒzhī.",
+     "fa": "بله، کمی تند می‌کنیم. چه می‌نوشید؟ چای داریم، آب‌میوه هم داریم.",
+     "next": "y4",
+     "audio": "assets/live/restaurant_order/r6b.mp3"
+    },
+    "y4": {
+     "type": "you",
+     "prompt_fa": "نوشیدنی سفارش بده.",
+     "hint_fa": "بگو 我要 + نوشیدنی: 茶، 水 یا 果汁.",
+     "wrong_fa": "پرسید چه می‌نوشی؛ با 我要…… یا 我喝…… جواب بده.",
+     "answers": [
+      {
+       "id": "tea",
+       "accept": [
+        "我要茶",
+        "我喝茶",
+        "茶",
+        "来一壶茶"
+       ],
+       "keys": [
+        [
+         "茶"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我要一壶茶。",
+        "py": "Wǒ yào yì hú chá.",
+        "fa": "یک قوری چای می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y4_tea.mp3"
+       },
+       "next": "r7a",
+       "note_fa": ""
+      },
+      {
+       "id": "water",
+       "accept": [
+        "我要水",
+        "我喝水",
+        "水"
+       ],
+       "keys": [
+        [
+         "水"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我要一杯水。",
+        "py": "Wǒ yào yì bēi shuǐ.",
+        "fa": "یک لیوان آب می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y4_water.mp3"
+       },
+       "next": "r7b",
+       "note_fa": ""
+      },
+      {
+       "id": "juice",
+       "accept": [
+        "我要果汁",
+        "果汁"
+       ],
+       "keys": [
+        [
+         "果汁"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我要一杯果汁。",
+        "py": "Wǒ yào yì bēi guǒzhī.",
+        "fa": "یک لیوان آب‌میوه می‌خواهم.",
+        "audio": "assets/live/restaurant_order/y4_juice.mp3"
+       },
+       "next": "r7c",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r7a": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "我也喝茶。",
+     "py": "Wǒ yě hē chá.",
+     "fa": "من هم چای می‌خورم.",
+     "next": "r8",
+     "audio": "assets/live/restaurant_order/r7a.mp3"
+    },
+    "r7b": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，两杯水。",
+     "py": "Hǎo de, liǎng bēi shuǐ.",
+     "fa": "بله، دو لیوان آب.",
+     "next": "r8",
+     "audio": "assets/live/restaurant_order/r7b.mp3"
+    },
+    "r7c": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，一杯果汁。",
+     "py": "Hǎo de, yì bēi guǒzhī.",
+     "fa": "بله، یک لیوان آب‌میوه.",
+     "next": "r8",
+     "audio": "assets/live/restaurant_order/r7c.mp3"
+    },
+    "r8": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "嗯，这里的饺子真好吃！你觉得呢？",
+     "py": "Ńg, zhèlǐ de jiǎozi zhēn hǎochī! Nǐ juéde ne?",
+     "fa": "اوم، دامپلینگ اینجا واقعاً خوشمزه است! تو چه فکر می‌کنی؟",
+     "next": "y5",
+     "audio": "assets/live/restaurant_order/r8.mp3"
+    },
+    "y5": {
+     "type": "you",
+     "prompt_fa": "بگو غذا خیلی خوشمزه است.",
+     "hint_fa": "بگو 很好吃！",
+     "wrong_fa": "نظرت را درباره‌ی غذا پرسید؛ بگو 很好吃.",
+     "answers": [
+      {
+       "id": "good",
+       "accept": [
+        "很好吃",
+        "真好吃",
+        "对，很好吃",
+        "非常好吃"
+       ],
+       "keys": [
+        [
+         "好吃",
+         "不错",
+         "喜欢"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "很好吃！",
+        "py": "Hěn hǎochī!",
+        "fa": "خیلی خوشمزه است!",
+        "audio": "assets/live/restaurant_order/y5_good.mp3"
+       },
+       "next": "r9",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r9": {
+     "type": "say",
+     "who": "xiaoli",
+     "zh": "我们买单吧。你叫一下服务员。",
+     "py": "Wǒmen mǎidān ba. Nǐ jiào yíxià fúwùyuán.",
+     "fa": "بیا حساب کنیم. پیشخدمت را صدا کن.",
+     "next": "y6",
+     "audio": "assets/live/restaurant_order/r9.mp3"
+    },
+    "y6": {
+     "type": "you",
+     "prompt_fa": "پیشخدمت را صدا کن و بگو می‌خواهید حساب کنید.",
+     "hint_fa": "بگو 服务员，买单！",
+     "wrong_fa": "باید پیشخدمت را صدا کنی و 买单 بگویی.",
+     "answers": [
+      {
+       "id": "bill",
+       "accept": [
+        "服务员，买单",
+        "服务员，我们买单",
+        "买单",
+        "结账"
+       ],
+       "keys": [
+        [
+         "买单",
+         "结账"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "服务员，买单！",
+        "py": "Fúwùyuán, mǎidān!",
+        "fa": "ببخشید، صورت‌حساب لطفاً!",
+        "audio": "assets/live/restaurant_order/y6_bill.mp3"
+       },
+       "next": "r10",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r10": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "一共八十五块。微信还是现金？",
+     "py": "Yígòng bāshíwǔ kuài. Wēixìn háishi xiànjīn?",
+     "fa": "روی‌هم هشتاد و پنج یوآن. ویچت یا نقد؟",
+     "next": "y7",
+     "audio": "assets/live/restaurant_order/r10.mp3"
+    },
+    "y7": {
+     "type": "you",
+     "prompt_fa": "بگو با ویچت (یا نقد) پرداخت می‌کنی.",
+     "hint_fa": "بگو 微信 یا 现金.",
+     "wrong_fa": "پرسید ویچت یا نقد؛ یکی را بگو.",
+     "answers": [
+      {
+       "id": "wechat",
+       "accept": [
+        "微信",
+        "用微信",
+        "我用微信",
+        "支付宝"
+       ],
+       "keys": [
+        [
+         "微信",
+         "支付宝",
+         "扫码"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我用微信。",
+        "py": "Wǒ yòng Wēixìn.",
+        "fa": "با ویچت می‌دهم.",
+        "audio": "assets/live/restaurant_order/y7_wechat.mp3"
+       },
+       "next": "r11a",
+       "note_fa": ""
+      },
+      {
+       "id": "cash",
+       "accept": [
+        "现金",
+        "我用现金",
+        "给你现金"
+       ],
+       "keys": [
+        [
+         "现金",
+         "钱"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我用现金。",
+        "py": "Wǒ yòng xiànjīn.",
+        "fa": "نقد می‌دهم.",
+        "audio": "assets/live/restaurant_order/y7_cash.mp3"
+       },
+       "next": "r11b",
+       "note_fa": ""
+      }
+     ]
+    },
+    "r11a": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，请扫这里。谢谢光临！",
+     "py": "Hǎo de, qǐng sǎo zhèlǐ. Xièxie guānglín!",
+     "fa": "بله، لطفاً اینجا را اسکن کنید. ممنون که آمدید!",
+     "next": "end",
+     "audio": "assets/live/restaurant_order/r11a.mp3"
+    },
+    "r11b": {
+     "type": "say",
+     "who": "waitress",
+     "zh": "好的，收您一百，找您十五块。谢谢光临！",
+     "py": "Hǎo de, shōu nín yìbǎi, zhǎo nín shíwǔ kuài. Xièxie guānglín!",
+     "fa": "بله، صد یوآن گرفتم، پانزده یوآن بقیه‌ی پولتان. ممنون که آمدید!",
+     "next": "end",
+     "audio": "assets/live/restaurant_order/r11b.mp3"
+    },
+    "end": {
+     "type": "end"
+    }
+   },
+   "practice_chars": "两位我也想吃饺子米饭面条不要辣谢一点壶茶杯水果汁很好服务员买单用微信现金"
+  },
+  {
+   "id": "market_buy",
+   "title_fa": "خرید از بازار میوه",
+   "title_zh": "在水果市场买水果",
+   "place_fa": "بازار میوه",
+   "image": "assets/dialogues/market.webp",
+   "learner_region": [
+    0.35,
+    0.4,
+    0.12,
+    0.3
+   ],
+   "level": "beginner",
+   "cast": {
+    "seller": [
+     0.72,
+     0.37,
+     0.19,
+     0.33
+    ],
+    "xiaoming": [
+     0.18,
+     0.52,
+     0.17,
+     0.46
+    ]
+   },
+   "goal_fa": "میوه انتخاب کن، مقدار بگو، با کمک دوستت شیائومینگ چانه بزن و پول را بده.",
+   "intro_fa": "جای تو کنار شیائومینگ است (در تصویر نشان داده شده). فروشنده‌ی دکه‌ی میوه به شما سلام می‌کند.",
+   "vocab": [
+    [
+     "苹果",
+     "píngguǒ",
+     "سیب"
+    ],
+    [
+     "香蕉",
+     "xiāngjiāo",
+     "موز"
+    ],
+    [
+     "西瓜",
+     "xīguā",
+     "هندوانه"
+    ],
+    [
+     "斤",
+     "jīn",
+     "نیم کیلو"
+    ],
+    [
+     "块",
+     "kuài",
+     "یوآن (محاوره)"
+    ],
+    [
+     "贵",
+     "guì",
+     "گران"
+    ],
+    [
+     "便宜",
+     "piányi",
+     "ارزان"
+    ],
+    [
+     "甜",
+     "tián",
+     "شیرین"
+    ],
+    [
+     "付钱",
+     "fù qián",
+     "پول دادن"
+    ]
+   ],
+   "grammar": [
+    {
+     "zh": "数字 + 斤 / 个",
+     "fa": "برای مقدار: 两斤 (دو جین، یک کیلو)، 一个 (یکی)."
+    },
+    {
+     "zh": "便宜一点儿",
+     "fa": "صفت + 一点儿 یعنی «کمی …تر»: 便宜一点儿 (کمی ارزان‌تر)."
+    },
+    {
+     "zh": "能不能……？",
+     "fa": "درخواست مؤدبانه: 能不能便宜一点儿？"
+    }
+   ],
+   "start": "m1",
+   "nodes": {
+    "m1": {
+     "type": "say",
+     "who": "seller",
+     "zh": "你好！你想买点儿什么？",
+     "py": "Nǐ hǎo! Nǐ xiǎng mǎi diǎnr shénme?",
+     "fa": "سلام! چه می‌خواهی بخری؟",
+     "next": "y1",
+     "audio": "assets/live/market_buy/m1.mp3"
+    },
+    "y1": {
+     "type": "you",
+     "prompt_fa": "بگو چه میوه‌ای می‌خواهی.",
+     "hint_fa": "بگو 我想买 + میوه: 苹果، 香蕉 یا 西瓜.",
+     "wrong_fa": "پرسید چه می‌خواهی بخری؛ با 我想买…… جواب بده.",
+     "answers": [
+      {
+       "id": "apple",
+       "accept": [
+        "我想买苹果",
+        "苹果",
+        "我要苹果"
+       ],
+       "keys": [
+        [
+         "苹果"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想买苹果。",
+        "py": "Wǒ xiǎng mǎi píngguǒ.",
+        "fa": "می‌خواهم سیب بخرم.",
+        "audio": "assets/live/market_buy/y1_apple.mp3"
+       },
+       "next": "m2a",
+       "note_fa": ""
+      },
+      {
+       "id": "banana",
+       "accept": [
+        "我想买香蕉",
+        "香蕉",
+        "我要香蕉"
+       ],
+       "keys": [
+        [
+         "香蕉"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想买香蕉。",
+        "py": "Wǒ xiǎng mǎi xiāngjiāo.",
+        "fa": "می‌خواهم موز بخرم.",
+        "audio": "assets/live/market_buy/y1_banana.mp3"
+       },
+       "next": "m2b",
+       "note_fa": ""
+      },
+      {
+       "id": "melon",
+       "accept": [
+        "我想买西瓜",
+        "西瓜",
+        "我要西瓜"
+       ],
+       "keys": [
+        [
+         "西瓜"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我想买西瓜。",
+        "py": "Wǒ xiǎng mǎi xīguā.",
+        "fa": "می‌خواهم هندوانه بخرم.",
+        "audio": "assets/live/market_buy/y1_melon.mp3"
+       },
+       "next": "m2c",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m2a": {
+     "type": "say",
+     "who": "seller",
+     "zh": "我的苹果很甜，八块一斤。你要几斤？",
+     "py": "Wǒ de píngguǒ hěn tián, bā kuài yì jīn. Nǐ yào jǐ jīn?",
+     "fa": "سیب‌های من خیلی شیرین‌اند، جینی هشت یوآن. چند جین می‌خواهی؟",
+     "next": "y2",
+     "audio": "assets/live/market_buy/m2a.mp3"
+    },
+    "m2b": {
+     "type": "say",
+     "who": "seller",
+     "zh": "香蕉六块一斤。你要几斤？",
+     "py": "Xiāngjiāo liù kuài yì jīn. Nǐ yào jǐ jīn?",
+     "fa": "موز جینی شش یوآن. چند جین می‌خواهی؟",
+     "next": "y2",
+     "audio": "assets/live/market_buy/m2b.mp3"
+    },
+    "m2c": {
+     "type": "say",
+     "who": "seller",
+     "zh": "西瓜很大，二十块一个。你要几个？",
+     "py": "Xīguā hěn dà, èrshí kuài yí ge. Nǐ yào jǐ ge?",
+     "fa": "هندوانه‌ها خیلی بزرگ‌اند، دانه‌ای بیست یوآن. چندتا می‌خواهی؟",
+     "next": "y2",
+     "audio": "assets/live/market_buy/m2c.mp3"
+    },
+    "y2": {
+     "type": "you",
+     "prompt_fa": "مقدار را بگو.",
+     "hint_fa": "عدد + 斤 یا 个: 两斤 (دو جین)، 一个 (یکی).",
+     "wrong_fa": "پرسید چقدر می‌خواهی؛ عدد + 斤 یا 个 بگو.",
+     "answers": [
+      {
+       "id": "amount",
+       "accept": [
+        "我要{num}斤",
+        "{num}斤",
+        "我要{num}个",
+        "{num}个"
+       ],
+       "keys": [
+        [
+         "斤",
+         "个"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我要两斤。",
+        "py": "Wǒ yào liǎng jīn.",
+        "fa": "دو جین می‌خواهم.",
+        "audio": "assets/live/market_buy/y2_amount.mp3"
+       },
+       "next": "m3",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m3": {
+     "type": "say",
+     "who": "xiaoming",
+     "zh": "有点儿贵。你问问他能不能便宜一点儿。",
+     "py": "Yǒudiǎnr guì. Nǐ wènwen tā néng bu néng piányi yìdiǎnr.",
+     "fa": "کمی گران است. از او بپرس می‌تواند کمی ارزان‌تر بدهد.",
+     "next": "y3",
+     "audio": "assets/live/market_buy/m3.mp3"
+    },
+    "y3": {
+     "type": "you",
+     "prompt_fa": "چانه بزن: بپرس ارزان‌تر می‌دهد؟",
+     "hint_fa": "بگو 老板，能便宜一点儿吗？",
+     "wrong_fa": "شیائومینگ گفت چانه بزن؛ درباره‌ی 便宜 (ارزان) بپرس.",
+     "answers": [
+      {
+       "id": "bargain",
+       "accept": [
+        "老板，能便宜一点儿吗",
+        "能便宜一点儿吗",
+        "便宜一点儿吧",
+        "太贵了，便宜一点儿",
+        "能不能便宜一点儿"
+       ],
+       "keys": [
+        [
+         "便宜",
+         "贵"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "老板，能便宜一点儿吗？",
+        "py": "Lǎobǎn, néng piányi yìdiǎnr ma?",
+        "fa": "آقا، می‌شود کمی ارزان‌تر بدهید؟",
+        "audio": "assets/live/market_buy/y3_bargain.mp3"
+       },
+       "next": "m4",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m4": {
+     "type": "say",
+     "who": "seller",
+     "zh": "好吧，给你便宜两块。",
+     "py": "Hǎo ba, gěi nǐ piányi liǎng kuài.",
+     "fa": "باشه، دو یوآن برایت کم می‌کنم.",
+     "next": "y4",
+     "audio": "assets/live/market_buy/m4.mp3"
+    },
+    "y4": {
+     "type": "you",
+     "prompt_fa": "قبول کن و تشکر کن.",
+     "hint_fa": "بگو 好的，谢谢！",
+     "wrong_fa": "فروشنده تخفیف داد؛ قبول کن و تشکر کن.",
+     "answers": [
+      {
+       "id": "ok",
+       "accept": [
+        "好的，谢谢",
+        "谢谢老板",
+        "好，我买了",
+        "谢谢"
+       ],
+       "keys": [
+        [
+         "好",
+         "谢谢",
+         "买"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "好的，谢谢老板！",
+        "py": "Hǎo de, xièxie lǎobǎn!",
+        "fa": "باشه، ممنون آقا!",
+        "audio": "assets/live/market_buy/y4_ok.mp3"
+       },
+       "next": "m5",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m5": {
+     "type": "say",
+     "who": "seller",
+     "zh": "你怎么付钱？微信还是现金？",
+     "py": "Nǐ zěnme fù qián? Wēixìn háishi xiànjīn?",
+     "fa": "چطور پول می‌دهی؟ ویچت یا نقد؟",
+     "next": "y5",
+     "audio": "assets/live/market_buy/m5.mp3"
+    },
+    "y5": {
+     "type": "you",
+     "prompt_fa": "بگو چطور پرداخت می‌کنی.",
+     "hint_fa": "بگو 微信 یا 现金.",
+     "wrong_fa": "پرسید چطور پول می‌دهی؛ ویچت یا نقد.",
+     "answers": [
+      {
+       "id": "wechat",
+       "accept": [
+        "微信",
+        "用微信",
+        "我用微信",
+        "支付宝"
+       ],
+       "keys": [
+        [
+         "微信",
+         "支付宝",
+         "扫码"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我用微信。",
+        "py": "Wǒ yòng Wēixìn.",
+        "fa": "با ویچت می‌دهم.",
+        "audio": "assets/live/market_buy/y5_wechat.mp3"
+       },
+       "next": "m6",
+       "note_fa": ""
+      },
+      {
+       "id": "cash",
+       "accept": [
+        "现金",
+        "我用现金"
+       ],
+       "keys": [
+        [
+         "现金",
+         "钱"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我用现金。",
+        "py": "Wǒ yòng xiànjīn.",
+        "fa": "نقد می‌دهم.",
+        "audio": "assets/live/market_buy/y5_cash.mp3"
+       },
+       "next": "m6",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m6": {
+     "type": "say",
+     "who": "seller",
+     "zh": "好的，谢谢！欢迎再来！",
+     "py": "Hǎo de, xièxie! Huānyíng zài lái!",
+     "fa": "خیلی خب، ممنون! باز هم بیا!",
+     "next": "y6",
+     "audio": "assets/live/market_buy/m6.mp3"
+    },
+    "y6": {
+     "type": "you",
+     "prompt_fa": "خداحافظی کن.",
+     "hint_fa": "بگو 再见！",
+     "wrong_fa": "آخر خرید است؛ خداحافظی کن.",
+     "answers": [
+      {
+       "id": "bye",
+       "accept": [
+        "再见",
+        "谢谢，再见",
+        "老板再见",
+        "拜拜"
+       ],
+       "keys": [
+        [
+         "再见",
+         "拜拜",
+         "谢谢"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "老板再见！",
+        "py": "Lǎobǎn zàijiàn!",
+        "fa": "خداحافظ آقا!",
+        "audio": "assets/live/market_buy/y6_bye.mp3"
+       },
+       "next": "m7",
+       "note_fa": ""
+      }
+     ]
+    },
+    "m7": {
+     "type": "say",
+     "who": "xiaoming",
+     "zh": "不错！你的中文越来越好了！",
+     "py": "Búcuò! Nǐ de Zhōngwén yuè lái yuè hǎo le!",
+     "fa": "آفرین! چینی‌ات روزبه‌روز بهتر می‌شود!",
+     "next": "end",
+     "audio": "assets/live/market_buy/m7.mp3"
+    },
+    "end": {
+     "type": "end"
+    }
+   },
+   "practice_chars": "我想买苹果香蕉西瓜要两斤老板能便宜一点儿吗好的谢用微信现金再见"
+  },
+  {
+   "id": "hotel_checkin",
+   "title_fa": "پذیرش هتل",
+   "title_zh": "在酒店办理入住",
+   "place_fa": "پذیرش یک هتل",
+   "image": "assets/world/hotel.webp",
+   "learner_region": [
+    0.52,
+    0.55,
+    0.12,
+    0.45
+   ],
+   "level": "elementary",
+   "cast": {
+    "wang": [
+     0.19,
+     0.45,
+     0.1,
+     0.28
+    ]
+   },
+   "goal_fa": "در هتل پذیرش شو: بگو رزرو داری، مدرک بده، تعداد شب‌ها را تأیید کن و رمز اینترنت را بپرس.",
+   "intro_fa": "تو همان مسافری هستی که جلوی پیشخوان ایستاده (جای تو در تصویر نشان داده شده). این یک شبیه‌سازی آموزشی است: هتل، اتاق و ساعت‌ها خیالی‌اند و اپ هیچ اطلاعات گذرنامه‌ای نمی‌گیرد.",
+   "vocab": [
+    [
+     "预订",
+     "yùdìng",
+     "رزرو"
+    ],
+    [
+     "护照",
+     "hùzhào",
+     "گذرنامه"
+    ],
+    [
+     "住",
+     "zhù",
+     "اقامت کردن"
+    ],
+    [
+     "天",
+     "tiān",
+     "روز"
+    ],
+    [
+     "房间",
+     "fángjiān",
+     "اتاق"
+    ],
+    [
+     "房卡",
+     "fángkǎ",
+     "کارت اتاق"
+    ],
+    [
+     "早饭",
+     "zǎofàn",
+     "صبحانه"
+    ],
+    [
+     "密码",
+     "mìmǎ",
+     "رمز"
+    ],
+    [
+     "不客气",
+     "bú kèqi",
+     "خواهش می‌کنم"
+    ]
+   ],
+   "grammar": [
+    {
+     "zh": "……，对吗？",
+     "fa": "برای تأیید گرفتن: 您住三天，对吗？ (سه روز می‌مانید، درست است؟)"
+    },
+    {
+     "zh": "……是多少？",
+     "fa": "برای پرسیدن عدد یا رمز: WiFi密码是多少？"
+    },
+    {
+     "zh": "您",
+     "fa": "您 شکل مؤدبانه‌ی 你 است؛ کارکنان هتل با آن حرف می‌زنند."
+    }
+   ],
+   "start": "h1",
+   "nodes": {
+    "h1": {
+     "type": "say",
+     "who": "wang",
+     "zh": "您好！欢迎光临。请问您有预订吗？",
+     "py": "Nín hǎo! Huānyíng guānglín. Qǐngwèn nín yǒu yùdìng ma?",
+     "fa": "سلام! خوش آمدید. ببخشید، رزرو دارید؟",
+     "next": "y1",
+     "audio": "assets/live/hotel_checkin/h1.mp3"
+    },
+    "y1": {
+     "type": "you",
+     "prompt_fa": "بگو رزرو داری (یا نداری).",
+     "hint_fa": "برای «بله»: 有，我订了房间。 برای «نه»: 没有。",
+     "wrong_fa": "پرسید رزرو داری؛ بگو 有 یا 没有.",
+     "answers": [
+      {
+       "id": "yes",
+       "accept": [
+        "有，我订了房间",
+        "有",
+        "我有预订",
+        "有预订"
+       ],
+       "keys": [
+        [
+         "有",
+         "订了"
+        ]
+       ],
+       "no": [
+        "没有",
+        "没订"
+       ],
+       "model": {
+        "zh": "有，我订了房间。",
+        "py": "Yǒu, wǒ dìngle fángjiān.",
+        "fa": "بله، اتاق رزرو کرده‌ام.",
+        "audio": "assets/live/hotel_checkin/y1_yes.mp3"
+       },
+       "next": "h2a",
+       "note_fa": ""
+      },
+      {
+       "id": "no",
+       "accept": [
+        "没有",
+        "没有预订",
+        "我没订"
+       ],
+       "keys": [
+        [
+         "没有",
+         "没订"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "没有。",
+        "py": "Méiyǒu.",
+        "fa": "نه، ندارم.",
+        "audio": "assets/live/hotel_checkin/y1_no.mp3"
+       },
+       "next": "h2b",
+       "note_fa": ""
+      }
+     ]
+    },
+    "h2a": {
+     "type": "say",
+     "who": "wang",
+     "zh": "好的，请给我看一下您的护照。",
+     "py": "Hǎo de, qǐng gěi wǒ kàn yíxià nín de hùzhào.",
+     "fa": "بسیار خب، لطفاً گذرنامه‌تان را نشانم بدهید.",
+     "next": "y2",
+     "audio": "assets/live/hotel_checkin/h2a.mp3"
+    },
+    "h2b": {
+     "type": "say",
+     "who": "wang",
+     "zh": "没关系，我们还有房间。您住几天？",
+     "py": "Méi guānxi, wǒmen hái yǒu fángjiān. Nín zhù jǐ tiān?",
+     "fa": "اشکالی ندارد، هنوز اتاق داریم. چند روز می‌مانید؟",
+     "next": "y1b",
+     "audio": "assets/live/hotel_checkin/h2b.mp3"
+    },
+    "y1b": {
+     "type": "you",
+     "prompt_fa": "بگو چند روز می‌مانی.",
+     "hint_fa": "عدد + 天: 三天 (سه روز).",
+     "wrong_fa": "پرسید چند روز می‌مانی؛ عدد + 天 بگو.",
+     "answers": [
+      {
+       "id": "days",
+       "accept": [
+        "我住{num}天",
+        "{num}天"
+       ],
+       "keys": [
+        [
+         "天"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "我住三天。",
+        "py": "Wǒ zhù sān tiān.",
+        "fa": "سه روز می‌مانم.",
+        "audio": "assets/live/hotel_checkin/y1b_days.mp3"
+       },
+       "next": "h2a",
+       "note_fa": ""
+      }
+     ]
+    },
+    "y2": {
+     "type": "you",
+     "prompt_fa": "گذرنامه را بده و بگو «بفرمایید».",
+     "hint_fa": "بگو 好的，给您。",
+     "wrong_fa": "گذرنامه خواست؛ بگو 给您 (بفرمایید).",
+     "answers": [
+      {
+       "id": "give",
+       "accept": [
+        "好的，给您",
+        "给您",
+        "给你",
+        "这是我的护照"
+       ],
+       "keys": [
+        [
+         "给",
+         "护照",
+         "这是"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "好的，给您。",
+        "py": "Hǎo de, gěi nín.",
+        "fa": "بله، بفرمایید.",
+        "audio": "assets/live/hotel_checkin/y2_give.mp3"
+       },
+       "next": "h3",
+       "note_fa": ""
+      }
+     ]
+    },
+    "h3": {
+     "type": "say",
+     "who": "wang",
+     "zh": "谢谢。您住三天，对吗？",
+     "py": "Xièxie. Nín zhù sān tiān, duì ma?",
+     "fa": "ممنون. سه روز می‌مانید، درست است؟",
+     "next": "y3",
+     "audio": "assets/live/hotel_checkin/h3.mp3"
+    },
+    "y3": {
+     "type": "you",
+     "prompt_fa": "تأیید کن (یا بگو درست نیست).",
+     "hint_fa": "برای تأیید: 对。 برای رد: 不对，我住两天。",
+     "wrong_fa": "پرسید سه روز درست است؛ بگو 对 یا 不对.",
+     "answers": [
+      {
+       "id": "yes",
+       "accept": [
+        "对",
+        "对的",
+        "是的",
+        "没错"
+       ],
+       "keys": [
+        [
+         "对",
+         "是",
+         "没错"
+        ]
+       ],
+       "no": [
+        "不对",
+        "不是"
+       ],
+       "model": {
+        "zh": "对。",
+        "py": "Duì.",
+        "fa": "درست است.",
+        "audio": "assets/live/hotel_checkin/y3_yes.mp3"
+       },
+       "next": "h4",
+       "note_fa": ""
+      },
+      {
+       "id": "no",
+       "accept": [
+        "不对，我住{num}天",
+        "不对",
+        "不是"
+       ],
+       "keys": [
+        [
+         "不对",
+         "不是"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "不对，我住两天。",
+        "py": "Bú duì, wǒ zhù liǎng tiān.",
+        "fa": "نه، دو روز می‌مانم.",
+        "audio": "assets/live/hotel_checkin/y3_no.mp3"
+       },
+       "next": "h3b",
+       "note_fa": ""
+      }
+     ]
+    },
+    "h3b": {
+     "type": "say",
+     "who": "wang",
+     "zh": "不好意思，我改一下。好了。",
+     "py": "Bù hǎoyìsi, wǒ gǎi yíxià. Hǎo le.",
+     "fa": "ببخشید، الان درستش می‌کنم. انجام شد.",
+     "next": "h4",
+     "audio": "assets/live/hotel_checkin/h3b.mp3"
+    },
+    "h4": {
+     "type": "say",
+     "who": "wang",
+     "zh": "您的房间是八零六，在八楼。这是房卡。早饭在二楼。",
+     "py": "Nín de fángjiān shì bā líng liù, zài bā lóu. Zhè shì fángkǎ. Zǎofàn zài èr lóu.",
+     "fa": "اتاق شما هشتصد و شش است، طبقه‌ی هشتم. این کارت اتاق است. صبحانه طبقه‌ی دوم است.",
+     "next": "y4",
+     "audio": "assets/live/hotel_checkin/h4.mp3"
+    },
+    "y4": {
+     "type": "you",
+     "prompt_fa": "رمز اینترنت بی‌سیم را بپرس.",
+     "hint_fa": "بگو WiFi密码是多少？",
+     "wrong_fa": "می‌خواهی رمز اینترنت را بپرسی: ……密码是多少？",
+     "answers": [
+      {
+       "id": "wifi",
+       "accept": [
+        "WiFi密码是多少",
+        "无线网密码是多少",
+        "请问WiFi密码是多少",
+        "密码是多少"
+       ],
+       "keys": [
+        [
+         "密码"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "请问，WiFi密码是多少？",
+        "py": "Qǐngwèn, WiFi mìmǎ shì duōshao?",
+        "fa": "ببخشید، رمز وای‌فای چند است؟",
+        "audio": "assets/live/hotel_checkin/y4_wifi.mp3"
+       },
+       "next": "h5",
+       "note_fa": ""
+      }
+     ]
+    },
+    "h5": {
+     "type": "say",
+     "who": "wang",
+     "zh": "密码在房卡后面。",
+     "py": "Mìmǎ zài fángkǎ hòumiàn.",
+     "fa": "رمز پشت کارت اتاق است.",
+     "next": "y5",
+     "audio": "assets/live/hotel_checkin/h5.mp3"
+    },
+    "y5": {
+     "type": "you",
+     "prompt_fa": "تشکر کن.",
+     "hint_fa": "بگو 谢谢！",
+     "wrong_fa": "کارت و رمز را گرفتی؛ تشکر کن.",
+     "answers": [
+      {
+       "id": "thanks",
+       "accept": [
+        "谢谢",
+        "好的，谢谢",
+        "谢谢您",
+        "非常感谢"
+       ],
+       "keys": [
+        [
+         "谢",
+         "感谢"
+        ]
+       ],
+       "no": [],
+       "model": {
+        "zh": "好的，谢谢！",
+        "py": "Hǎo de, xièxie!",
+        "fa": "بسیار خب، ممنون!",
+        "audio": "assets/live/hotel_checkin/y5_thanks.mp3"
+       },
+       "next": "h6",
+       "note_fa": ""
+      }
+     ]
+    },
+    "h6": {
+     "type": "say",
+     "who": "wang",
+     "zh": "不客气，祝您住得愉快！",
+     "py": "Bú kèqi, zhù nín zhù de yúkuài!",
+     "fa": "خواهش می‌کنم، اقامت خوبی داشته باشید!",
+     "next": "end",
+     "audio": "assets/live/hotel_checkin/h6.mp3"
+    },
+    "end": {
+     "type": "end"
+    }
+   },
+   "practice_chars": "有我订了房间没住三天好的给您对不两请问密码是多少谢"
+  }
+ ]
+}
